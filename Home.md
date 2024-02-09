@@ -1,6 +1,6 @@
 # 🌿📱**Welcome to Botellas de Amor Movil App  - Your Recycling Companion!** 🌍♻️
 
-###  Embark on a journey of sustainability with Botellas de Amor, the mobile app revolutionizing the way we engage with recycling, including the innovative world of Ecobriks. Dive into our wiki pages to uncover the app's features and the technical marvels that drive its mission.
+**Embark on a journey of sustainability with Botellas de Amor, the mobile app revolutionizing the way we engage with recycling, including the innovative world of Ecobriks. Dive into our wiki pages to uncover the app's features and the technical marvels that drive its mission.**
 
 ## Discover a wealth of information on Botellas de Amor:
 
