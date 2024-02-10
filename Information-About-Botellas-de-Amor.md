@@ -1,7 +1,7 @@
 # About Botellas de Amor 📖
 
 
-# Idea Botellas de Amor Movil App 📲
+# Idea Botellas de Amor App 📲
 
 
 # Product Vision Board 👀
