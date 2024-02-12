@@ -8,8 +8,8 @@ Section provides a concise record of each week's discussions, decisions, and act
 **Manuel Arango Gómez**
 | Questions | Answer |
 |-----------|-----------|
-| What are you going to do this week?   | We make a vision, product vision and investigate about Acentos Library    |
-| Are there any obstacles in the way?    | Nothing   |
+| What are you going to do this week?   |     |
+| Are there any obstacles in the way?    |  |
 
 ***
 
