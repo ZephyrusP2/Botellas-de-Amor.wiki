@@ -67,4 +67,12 @@
 
 ## Class Diagram
 
-![Class Diagram](https://github.com/msosav/Botellas-de-Amor/assets/85181687/49364fab-a8b6-48cb-90c0-52f6c6f0313c)
+<p align="center">
+  <img src="https://github.com/msosav/Botellas-de-Amor/assets/85181687/49364fab-a8b6-48cb-90c0-52f6c6f0313c" />
+</p>
+
+## Architecture Diagram
+
+<p align="center">
+  <img src="https://github.com/msosav/Botellas-de-Amor/assets/85181687/0f37ad90-75ee-4de8-ae3b-7fbe38c2e34a" />
+</p>
