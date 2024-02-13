@@ -6,9 +6,67 @@
 
 # Product Vision Board
 
+<details>
+<summary>Vision board info (if it isn't visible in the image)</summary>
+<br/>
 
-![Botellas de Amor](https://github.com/msosav/Botellas-de-Amor/assets/85181687/bb825644-8861-4691-b171-ea729ae2109a)
+**Vision**
 
+Botellas de Amor is a mobile application designed to inspire, inform and facilitate active participation in the initiative of using plastic bottles and wrappers for the production of Eco Bricks. This application seeks to let all users know how they can make an impact in an act of love for the environment and for people, seeing reflected there their footprint of support in which they have contributed.
+
+**Target Group**
+
+*Who are the target customers and users?*
+
+- All people interested in learning more about Botellas de Amor.
+- Institutions and/or organizations that want to be part of Botellas de Amor.
+- All people interested in recycling bottles and contributing to the care of the environment.
+- People who have a sustainable lifestyle or habits.
+
+**Needs**
+
+*What problem does the product solve?
+What benefit does it provide?*
+
+- Educate users on how they can contribute.
+- Show users the nearest ECOBOT machines.
+- Inform users of the process of creating Botellas de Amor (Eco bricks).
+- Register users who wish to participate in volunteer work.
+- Show the person the nearest collection points where you can take your Botellas de Amor.
+- Report to users the support footprint to which they have contributed.
+- Link an institution and/or organization for the collection of Botellas de Amor.
+- Show users the projects currently being worked on.
+- To make the foundation better known in different countries.
+
+**Product**
+
+*What product is it?
+What makes it stand out?
+Is it feasible to develop the product?*
+
+- Mobile Application.
+- Valuable information about the foundation.
+- User-friendly application.
+- A familiar design for all users.
+- The foundation will be able to reach more people, organizations and/or institutions.
+- People will be able to learn how to fill Botellas de Amor.
+
+**Business Objectives**
+
+*How will the product be?
+How will it benefit users?*
+
+- Locate the nearest collection points or ECOBOT machines in a more efficient way.
+- Easy registration for institutions and/or organizations.
+- To make known what is the due process for the elaboration of Botellas de Amor.
+- Easy registration for institutions and/or organizations.
+- Easy registration for volunteers.
+- Motivate users to recycle more.
+
+<br/>
+</details>
+
+![Vision board](https://github.com/msosav/Botellas-de-Amor/assets/85181687/f63060cb-2c2f-466b-96c3-a7bca1f08d5b)
 
 # Requirements
 
