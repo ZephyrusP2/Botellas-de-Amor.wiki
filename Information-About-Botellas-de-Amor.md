@@ -12,8 +12,6 @@
 
 # Requirements 📋
 
-
-
 * **RF1**:	The system should provide the user with the ability to create an Account selecting the type of user and then entering the name, username, country, city, email, and password verifying that the email does exist, the password must have more than 8 characters.
 
 * **RF2**:	The system should provide the user with the ability to log into the system using their email or username and the password	which must match the information with which user registered.
@@ -63,3 +61,10 @@
 * **RF24**:	The system should provide the Collection Point Operator with the ability to see the information of a client, such as their name and amount of contribution to the carbon footprint checking the user information, like username and an especial ID.
 
 * **RF25**:	The system should provide the Collection Point Operator with the ability to login into the system with the username and id given by the administrator checking that the username and the password matches the one assigned by the administrator.
+
+
+# Diagrams 
+
+## Class Diagram
+
+![Class Diagram](https://github.com/msosav/Botellas-de-Amor/assets/85181687/49364fab-a8b6-48cb-90c0-52f6c6f0313c)
