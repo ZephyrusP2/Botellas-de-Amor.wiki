@@ -1,16 +1,16 @@
-# About Botellas de Amor 📖
+# About Botellas de Amor
 
 
-# Idea Botellas de Amor App 📲
+# Idea Botellas de Amor App
 
 
-# Product Vision Board 👀
+# Product Vision Board
 
 
 ![Botellas de Amor](https://github.com/msosav/Botellas-de-Amor/assets/85181687/bb825644-8861-4691-b171-ea729ae2109a)
 
 
-# Requirements 📋
+# Requirements
 
 * **RF1**:	The system should provide the user with the ability to create an Account selecting the type of user and then entering the name, username, country, city, email, and password verifying that the email does exist, the password must have more than 8 characters.
 
