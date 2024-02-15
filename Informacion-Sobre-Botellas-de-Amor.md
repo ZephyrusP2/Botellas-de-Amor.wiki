@@ -71,55 +71,55 @@ Botellas de Amor es una aplicación móvil diseñada para inspirar, informar y f
 
 # Requirements
 
-* **RF1**:	The system should provide the user with the ability to create an Account selecting the type of user and then entering the name, username, country, city, email, and password verifying that the email does exist, the password must have more than 8 characters.
+* **RF1**: El sistema debe proporcionar al usuario la capacidad de crear una cuenta seleccionando el tipo de usuario y luego ingresando el nombre, nombre de usuario, país, ciudad, correo electrónico y contraseña, verificando que el correo electrónico exista y que la contraseña tenga más de 8 caracteres.
 
-* **RF2**:	The system should provide the user with the ability to log into the system using their email or username and the password	which must match the information with which user registered.
+* **RF2**: El sistema debe proporcionar al usuario la capacidad de iniciar sesión en el sistema utilizando su correo electrónico o nombre de usuario y la contraseña, la cual debe coincidir con la información con la que el usuario se registró.
 
-* **RF3**:	The system should provide the user with the ability to see in the application all the information about Botellas de amor foundation which must be clear and concise for users.
+* **RF3**: El sistema debe proporcionar al usuario la capacidad de ver en la aplicación toda la información sobre la fundación Botellas de Amor, la cual debe ser clara y concisa para los usuarios.
 
-* **RF4**:	The system should provide the user with the ability to see in the application	 video tutorials on how to fill the botellas de amor which must be clear and concise for users.
+* **RF4**: El sistema debe proporcionar al usuario la capacidad de ver en la aplicación tutoriales en video sobre cómo llenar las botellas de amor, los cuales deben ser claros y concisos para los usuarios.
 
-* **RF5**:	The system should provide the user with the ability to see in the application	 the nearest collection points verifying the user's current location.
+* **RF5**: El sistema debe proporcionar al usuario la capacidad de ver en la aplicación los puntos de recolección más cercanos verificando la ubicación actual del usuario.
 
-* **RF6**:	The system should provide the user with the ability to see in the application	 a map with the nearest collection points verifying the user's current location.
+* **RF6**: El sistema debe proporcionar al usuario la capacidad de ver en la aplicación un mapa con los puntos de recolección más cercanos, verificando la ubicación actual del usuario.
 
-* **RF7**:	The system should provide the user with the ability to select	in the map the collection point you want to go to verifying the user's current location.
+* **RF7**: El sistema debe proporcionar al usuario la capacidad de seleccionar en el mapa el punto de recolección al que desea ir, verificando la ubicación actual del usuario.
 
-* **RF8**:	The system should provide the user with the ability to see the percentage, the amount, and the weight	 in which they have contributed to the carbon footprint verifying the quantity and total weight of bottles provided.
+* **RF8**: El sistema debe proporcionar al usuario la capacidad de ver el porcentaje, la cantidad y el peso en el que han contribuido a la huella de carbono, verificando la cantidad y el peso total de las botellas proporcionadas.
 
-* **RF9**:	The system should provide the user with the ability to see the number of bottles monthly that collects Botellas de amor verifying the quantity and total weight of bottles provided for all the customers.
+* **RF9**: El sistema debe proporcionar al usuario la capacidad de ver el número de botellas mensuales que recoge Botellas de Amor, verificando la cantidad y el peso total de las botellas proporcionadas por todos los clientes.
 
-* **RF10**:	The system should provide the user with the ability to see which are the ten organizations, entities and people who have contributed the most to the carbon footprint verifying the quantity and total weight of bottles provided of each.
+* **RF10**: El sistema debe proporcionar al usuario la capacidad de ver cuáles son las diez organizaciones, entidades y personas que han contribuido más a la huella de carbono, verificando la cantidad y el peso total de las botellas proporcionadas por cada uno.
 
-* **RF11**:	The system should provide the user with the ability to see the projection of what my support for the carbon footprint would be according to the year that the user chooses checking the number of botellas de amor the user carries weekly or monthly.
+* **RF11**: El sistema debe proporcionar al usuario la capacidad de ver la proyección de cuál sería su apoyo a la huella de carbono según el año que el usuario elija, verificando la cantidad de botellas de amor que el usuario lleva semanal o mensualmente.
 
-* **RF12**:	The system should provide the user with the ability to request the collection of love bottles	only if the user type is an organization	entering the date, pickup time, pickup location, quantity, and weight.
+* **RF12**: El sistema debe proporcionar al usuario la capacidad de solicitar la recolección de botellas de amor solo si el tipo de usuario es una organización, ingresando la fecha, la hora de recogida, la ubicación de recogida, la cantidad y el peso.
 
-* **RF13**:	The system should provide the user with the ability to see in the application profile	a special ID, which you must use at the collection points to register your contribution.
+* **RF13**: El sistema debe proporcionar al usuario la capacidad de ver en el perfil de la aplicación un ID especial, que debe usarse en los puntos de recolección para registrar su contribución.
 
-* **RF14**:	The system should provide the user with the ability to see the projects that Botellas de amor is currently carrying out	checking project status.
+* **RF14**: El sistema debe proporcionar al usuario la capacidad de ver los proyectos que Botellas de Amor está llevando a cabo actualmente, verificando el estado del proyecto.
 
-* **RF15**:	The system should provide the user with the ability to select the project you want to support with your bottles of love checking project status and the availability.
+* **RF15**: El sistema debe proporcionar al usuario la capacidad de seleccionar el proyecto que desea apoyar con sus botellas de amor, verificando el estado y la disponibilidad del proyecto.
 
-* **RF16**:	The system should provide the Administrator with the ability to see which are all the organizations, entities and the people who have contributed the most to the carbon footprint verifying the quantity and total weight of bottles provided of each.
+* **RF16**: El sistema debe proporcionar al administrador la capacidad de ver cuáles son todas las organizaciones, entidades y personas que han contribuido más a la huella de carbono, verificando la cantidad y el peso total de las botellas proporcionadas por cada uno.
 
-* **RF17**:	The system should provide the Administrator with the ability to see the operator that have access to the operator panel which must match the information with which operator registered.
+* **RF17**: El sistema debe proporcionar al administrador la capacidad de ver los operadores que tienen acceso al panel de operadores, que debe coincidir con la información con la que se registró el operador.
 
-* **RF18**:	The system should provide the Administrator with the ability to add	new operators into the system entering the first name, last name, ID number, username and password verifying that the password must have more than 8 characters.
+* **RF18**: El sistema debe proporcionar al administrador la capacidad de agregar nuevos operadores al sistema, ingresando el primer nombre, apellido, número de identificación, nombre de usuario y contraseña, verificando que la contraseña tenga más de 8 caracteres.
 
-* **RF19**:	The system should provide the Administrator with the ability to add, delete or edit collection points entering country, city, address, and photo of the collection point verifying that the address exists.
+* **RF19**: El sistema debe proporcionar al administrador la capacidad de agregar, eliminar o editar puntos de recolección, ingresando país, ciudad, dirección y foto del punto de recolección, verificando que la dirección exista.
 
-* **RF20**:	The system should provide the Administrator with the ability to add, delete or edit projects entering the name, goal, and an image of the project.
+* **RF20**: El sistema debe proporcionar al administrador la capacidad de agregar, eliminar o editar proyectos, ingresando el nombre, objetivo e imagen del proyecto.
 
-* **RF21**:	The system should provide the Administrator with the ability to see	a future projection of the number of bottles that can be collected each year verifying the number of bottles delivered each day and month.
+* **RF21**: El sistema debe proporcionar al administrador la capacidad de ver una proyección futura del número de botellas que se pueden recolectar cada año, verificando la cantidad de botellas entregadas cada día y mes.
 
-* **RF22**:	The system should provide the Administrator with the ability to see a future projection of the number of collaborators they will have at the end of each year checking the number of users who use the application.
+* **RF22**: El sistema debe proporcionar al administrador la capacidad de ver una proyección futura del número de colaboradores que tendrán al final de cada año, verificando el número de usuarios que utilizan la aplicación.
 
-* **RF23**:	The system should provide the Collection Point Operator with the ability to register into the system the quantity and weight of bottles that a user takes to the collection point checking the user information, like username and an especial ID.
+* **RF23**: El sistema debe proporcionar al operador del punto de recolección la capacidad de registrar en el sistema la cantidad y el peso de las botellas que un usuario lleva al punto de recolección, verificando la información del usuario, como el nombre de usuario y un ID especial.
 
-* **RF24**:	The system should provide the Collection Point Operator with the ability to see the information of a client, such as their name and amount of contribution to the carbon footprint checking the user information, like username and an especial ID.
+* **RF24**: El sistema debe proporcionar al operador del punto de recolección la capacidad de ver la información de un cliente, como su nombre y la cantidad de contribución a la huella de carbono, verificando la información del usuario, como el nombre de usuario y un ID especial.
 
-* **RF25**:	The system should provide the Collection Point Operator with the ability to login into the system with the username and id given by the administrator checking that the username and the password matches the one assigned by the administrator.
+* **RF25**: El sistema debe proporcionar al operador del punto de recolección la capacidad de iniciar sesión en el sistema con el nombre de usuario y el ID proporcionados por el administrador, verificando que el nombre de usuario y la contraseña coincidan con los asignados por el administrador.
 
 
 # Diagrams 
