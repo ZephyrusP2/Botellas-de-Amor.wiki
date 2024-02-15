@@ -34,7 +34,7 @@
 ## Seccion 1. Alcance
 
 ## Seccion 2. Descripción de componentes
-### Estilos Arquitectónicos Usados
-### Vista Lógica - Diagrama de Clases de Diseño
-### Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
-### Modelo C4
+### 2.1 Estilos Arquitectónicos Usados
+### 2.2 Vista Lógica - Diagrama de Clases de Diseño
+### 2.3 Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
+### 2.4 Modelo C4
