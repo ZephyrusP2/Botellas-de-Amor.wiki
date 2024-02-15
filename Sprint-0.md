@@ -40,7 +40,7 @@
 ### 2.4 Modelo C4
 
 
-# Plan de Prueba.📋🕒
+# 3. Plan de Prueba 📋🕒
 
 ## Sección 1. Introducción
 
