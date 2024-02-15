@@ -1,18 +1,21 @@
-# 🌿📱**Welcome to Botellas de Amor Movil App  - Your Recycling Companion!** 🌍♻️
+# 🌿📱¡Bienvenido a la aplicación móvil Botellas de Amor - Tu Compañero de Reciclaje! 🌍♻️
 
-**Embark on a journey of sustainability with Botellas de Amor, the mobile app revolutionizing the way we engage with recycling, including the innovative world of Ecobriks. Dive into our wiki pages to uncover the app's features and the technical marvels that drive its mission.**
+**Embárcate en un viaje hacia la sostenibilidad con Botellas de Amor, la aplicación móvil que está revolucionando la forma en que nos involucramos con el reciclaje, incluido el innovador mundo de los Ecobriks. Sumérgete en nuestras páginas wiki para descubrir las características de la aplicación y las maravillas técnicas que impulsan su misión.**
 
-## Discover a wealth of information on Botellas de Amor:
+## Descubre una gran cantidad de información sobre Botellas de Amor:
 
-🌐 **Recycling Insights:** Uncover the secrets of effective bottle recycling and explore the fascinating realm of Ecobriks. Learn about their impact on sustainable construction and how your contributions can make a difference.
+🌐 **Perspicacias sobre Reciclaje:** Descubre los secretos del reciclaje efectivo de botellas y explora el fascinante mundo de los Ecobriks. Aprende sobre su impacto en la construcción sostenible y cómo tus contribuciones pueden marcar la diferencia.
 
-📍 **Locate Recycling Points:** Navigate the map to find the nearest recycling points and ECOBOTS, facilitating your seamless integration into sustainable practices.
+📍 **Localiza Puntos de Reciclaje:** Navega por el mapa para encontrar los puntos de reciclaje y ECOBOTS más cercanos, facilitando tu integración sin problemas en prácticas sostenibles.
 
-📊 **Carbon Footprint Score:** Witness the positive environmental impact of your efforts and earn a carbon footprint score. Track your journey towards a greener, more sustainable lifestyle. Plus, here's the exciting part – redeem your earned points for discounts and exclusive gifts as a token of appreciation for your dedication to environmental well-being.
+📊 **Puntuación de Huella de Carbono:** Observa el impacto ambiental positivo de tus esfuerzos y gana una puntuación de huella de carbono. Sigue tu camino hacia un estilo de vida más verde y sostenible. Además, aquí está la parte emocionante: canjea tus puntos ganados por descuentos y regalos exclusivos como muestra de agradecimiento por tu dedicación al bienestar ambiental.
 
-🧱 **Ecobrik Adventure:** Join the Ecobrik movement! Explore how these innovative building blocks contribute to eco-friendly construction projects and be inspired to create positive change.
+🧱 **Aventura Ecoladrillos:** ¡Únete al movimiento Ecoladrillos! Explora cómo estos innovadores bloques de construcción contribuyen a proyectos de construcción ecológicos y siéntete inspirado para crear un cambio positivo.
 
-**To start your eco-conscious adventure with Botellas de Amor and Ecobriks, tap into our wiki.**
+**Para comenzar tu aventura eco consciente con Botellas de Amor, sumérgete en nuestra wiki.**
 
-**Thank you for being a part of the Botellas de Amor community. Together, let's build a sustainable future, one bottle and Ecobrik at a time. 🌎💚🔄**
+**Gracias por ser parte de la comunidad de Botellas de Amor. Juntos, construyamos un futuro sostenible, una botella y un Ecobrik a la vez. 🌎💚🔄**
+
+
+
 
