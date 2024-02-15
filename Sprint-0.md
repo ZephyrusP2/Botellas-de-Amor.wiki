@@ -1,8 +1,10 @@
-# Definición del Producto
+# Definición del Producto 📱♻
 
-##  Sección 1. Generalidades del proyecto 
+## Sección 1. Generalidades del proyecto 
 
 ### 1.1  Descripción del problema y su solución (software)
+
+
 ### 1.2  Personas y roles del proyecto
 
 | Persona | Contacto | Rol|
