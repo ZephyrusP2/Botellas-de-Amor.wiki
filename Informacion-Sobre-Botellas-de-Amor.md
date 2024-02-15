@@ -7,66 +7,67 @@
 # Product Vision Board
 
 <details>
-<summary>Vision board info (if it isn't visible in the image)</summary>
+<summary>Tablero Vision del producto (Por si no es visible en la imagen)</summary>
 <br/>
 
-**Vision**
+**Visión**
 
-Botellas de Amor is a mobile application designed to inspire, inform and facilitate active participation in the initiative of using plastic bottles and wrappers for the production of Eco Bricks. This application seeks to let all users know how they can make an impact in an act of love for the environment and for people, seeing reflected there their footprint of support in which they have contributed.
+Botellas de Amor es una aplicación móvil diseñada para inspirar, informar y facilitar la participación activa en la iniciativa de utilizar botellas de plástico y envoltorios para la producción de Eco Bricks. Esta aplicación busca que todos los usuarios sepan cómo pueden tener un impacto en un acto de amor por el medio ambiente y por las personas, viendo reflejada allí su huella de apoyo en la que han contribuido.
 
-**Target Group**
+**Grupo Objetivo**
 
-*Who are the target customers and users?*
+*¿Quiénes son los clientes y usuarios objetivo?*
 
-- All people interested in learning more about Botellas de Amor.
-- Institutions and/or organizations that want to be part of Botellas de Amor.
-- All people interested in recycling bottles and contributing to the care of the environment.
-- People who have a sustainable lifestyle or habits.
+* Todas las personas interesadas en aprender más sobre Botellas de Amor.
+* Instituciones y/o organizaciones que deseen ser parte de Botellas de Amor.
+* Todas las personas interesadas en reciclar botellas y contribuir al cuidado del medio ambiente.
+* Personas que llevan un estilo de vida o hábitos sostenibles.
 
-**Needs**
+**Necesidades**
 
-*What problem does the product solve?
-What benefit does it provide?*
+*¿Qué problema resuelve el producto?*
+*¿Qué beneficio proporciona?*
 
-- Educate users on how they can contribute.
-- Show users the nearest ECOBOT machines.
-- Inform users of the process of creating Botellas de Amor (Eco bricks).
-- Register users who wish to participate in volunteer work.
-- Show the person the nearest collection points where you can take your Botellas de Amor.
-- Report to users the support footprint to which they have contributed.
-- Link an institution and/or organization for the collection of Botellas de Amor.
-- Show users the projects currently being worked on.
-- To make the foundation better known in different countries.
+* Educar a los usuarios sobre cómo pueden contribuir.
+* Mostrar a los usuarios las máquinas ECOBOT más cercanas.
+* Informar a los usuarios sobre el proceso de creación de Botellas de Amor (Eco bricks).
+* Registrar a usuarios que deseen participar en trabajo voluntario.
+* Mostrar a la persona los puntos de recolección más cercanos donde pueden llevar sus Botellas de Amor.
+* Informar a los usuarios sobre la huella de apoyo a la que han contribuido.
+* Vincular a una institución y/o organización para la recolección de Botellas de Amor.
+* Mostrar a los usuarios los proyectos en los que se está trabajando actualmente.
+* Dar a conocer la fundación en diferentes países.
 
-**Product**
 
-*What product is it?
-What makes it stand out?
-Is it feasible to develop the product?*
+**Producto**
 
-- Mobile Application.
-- Valuable information about the foundation.
-- User-friendly application.
-- A familiar design for all users.
-- The foundation will be able to reach more people, organizations and/or institutions.
-- People will be able to learn how to fill Botellas de Amor.
+*¿Qué producto es?
+¿Qué lo hace destacar?
+¿Es factible desarrollar el producto?*
 
-**Business Objectives**
+* Aplicación móvil.
+* Información valiosa sobre la fundación.
+* Aplicación fácil de usar.
+* Un diseño familiar para todos los usuarios.
+* La fundación podrá llegar a más personas, organizaciones y/o instituciones.
+* Las personas podrán aprender cómo llenar Botellas de Amor.
 
-*How will the product be?
-How will it benefit users?*
 
-- Locate the nearest collection points or ECOBOT machines in a more efficient way.
-- Easy registration for institutions and/or organizations.
-- To make known what is the due process for the elaboration of Botellas de Amor.
-- Easy registration for institutions and/or organizations.
-- Easy registration for volunteers.
-- Motivate users to recycle more.
+**Objetivos Empresariales**
+
+*¿Cómo será el producto?
+¿Cómo beneficiará a los usuarios?*
+
+* Localizar de manera más eficiente los puntos de recolección o máquinas ECOBOT más cercanos.
+* Registro fácil para instituciones y/o organizaciones.
+* Dar a conocer el proceso necesario para la elaboración de Botellas de Amor.
+* Registro sencillo para voluntarios.
+* Motivar a los usuarios a reciclar más.
 
 <br/>
 </details>
 
-![Vision board](https://github.com/msosav/Botellas-de-Amor/assets/85181687/f63060cb-2c2f-466b-96c3-a7bca1f08d5b)
+![Tablero de Vision](https://github.com/msosav/Botellas-de-Amor/assets/140736786/1a8669b8-aa02-43ba-a85d-5970ea5c07ac)
 
 # Requirements
 
