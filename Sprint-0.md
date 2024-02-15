@@ -27,3 +27,14 @@
 
 ## Sección 4. Sprint Backlog
 ## Sección 5. Prototipos Iniciales
+
+
+# 2. Arquitectura 🌐🧠
+
+## Seccion 1. Alcance
+
+## Seccion 2. Descripción de componentes
+### Estilos Arquitectónicos Usados
+### Vista Lógica - Diagrama de Clases de Diseño
+### Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
+### Modelo C4
