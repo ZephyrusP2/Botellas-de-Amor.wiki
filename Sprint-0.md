@@ -31,10 +31,43 @@
 
 # 2. Arquitectura 🌐🧠
 
-## Seccion 1. Alcance
+## Sección 1. Alcance
 
-## Seccion 2. Descripción de componentes
+## Sección 2. Descripción de componentes
 ### 2.1 Estilos Arquitectónicos Usados
 ### 2.2 Vista Lógica - Diagrama de Clases de Diseño
 ### 2.3 Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
 ### 2.4 Modelo C4
+
+
+# Plan de Prueba.📋🕒
+
+## Sección 1. Introducción
+
+### 1.1 Propósito
+### 1.2 Ámbito
+### 1.3 Definiciones, acrónimos y abreviaturas
+
+
+## Sección 2. Requerimientos de las pruebas
+
+
+## Sección 3. Estrategia de prueba
+
+### 3.1 Tipos de pruebas y técnicas
+### 3.2 Herramientas
+
+## Sección 4. Recursos
+
+### 4.1 Recursos hardware
+### 4.2 Recursos software
+### 4.3 Herramientas de soporte
+### 4.4 Configuración de entornos de prueba
+### 4.5 Recursos Humanos
+
+## Sección 5. Actividades de Pruebas
+
+## Sección 4. Resultados de las Pruebas
+
+## Sección 4. Tareas de la etapa de prueba
+
