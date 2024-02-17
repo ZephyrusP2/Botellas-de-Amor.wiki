@@ -26,6 +26,8 @@ Para abordar esta problemática, el equipo zephyrus busca desarrollar una aplica
 
 ### 1.3  Público objetivo y contexto
 
+
+
 ### 1.4  Descripción del proceso de interacción
 ### 1.5  Glosario de Términos
 
