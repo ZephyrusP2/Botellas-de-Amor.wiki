@@ -115,11 +115,11 @@ Botellas de Amor es una aplicación móvil diseñada para inspirar, informar y f
 
 * **RF22**: El sistema debe proporcionar al administrador la capacidad de ver una proyección futura del número de colaboradores que tendrán al final de cada año, verificando el número de usuarios que utilizan la aplicación.
 
-* **RF23**: El sistema debe proporcionar al operador del punto de recolección la capacidad de registrar en el sistema la cantidad y el peso de las botellas que un usuario lleva al punto de recolección, verificando la información del usuario, como el nombre de usuario y un ID especial.
+* **RF23**: El sistema debe proporcionar al operador de recolección la capacidad de registrar en el sistema la cantidad y el peso de las botellas que un usuario lleva al punto de recolección, verificando la información del usuario, como el nombre de usuario y un ID especial.
 
-* **RF24**: El sistema debe proporcionar al operador del punto de recolección la capacidad de ver la información de un cliente, como su nombre y la cantidad de contribución a la huella de carbono, verificando la información del usuario, como el nombre de usuario y un ID especial.
+* **RF24**: El sistema debe proporcionar al operador de recolección la capacidad de ver la información de un cliente, como su nombre y la cantidad de contribución a la huella de carbono, verificando la información del usuario, como el nombre de usuario y un ID especial.
 
-* **RF25**: El sistema debe proporcionar al operador del punto de recolección la capacidad de iniciar sesión en el sistema con el nombre de usuario y el ID proporcionados por el administrador, verificando que el nombre de usuario y la contraseña coincidan con los asignados por el administrador.
+* **RF25**: El sistema debe proporcionar al operador de recolección la capacidad de iniciar sesión en el sistema con el nombre de usuario y el ID proporcionados por el administrador, verificando que el nombre de usuario y la contraseña coincidan con los asignados por el administrador.
 
 
 
