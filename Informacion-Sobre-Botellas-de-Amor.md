@@ -121,7 +121,7 @@ Botellas de Amor es una aplicación móvil diseñada para inspirar, informar y f
 
 * **RF25**: El sistema debe proporcionar al operador del punto de recolección la capacidad de iniciar sesión en el sistema con el nombre de usuario y el ID proporcionados por el administrador, verificando que el nombre de usuario y la contraseña coincidan con los asignados por el administrador.
 
-* **RF25**: El sistema debe proporcionar a la organización la posibilidad de agendar una cita para recolección de las botellas, verificando la fecha y la hora y la disponibilidad.
+
 
 # Diagrams 
 
