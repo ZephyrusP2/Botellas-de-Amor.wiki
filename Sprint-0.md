@@ -12,9 +12,6 @@ Adicionalmente, Botellas de Amor enfrenta desafíos en la gestión de de datos r
 
 Para abordar esta problemática, el equipo zephyrus busca desarrollar una aplicación móvil la cual estar diseñada para inspirar, informar y facilitar la participación activa en la iniciativa de aprovechar las botellas y envolturas plásticas para la producción de eco ladrillos. Esta aplicación tiene como objetivo dar a conocer a todos los usuarios la manera en la que pueden impactar en un acto de amor por el ambiente. Con esta aplicación buscamos que todos los usuarios aparte de que conozcan la fundación también logren de una manera más sencilla informarse sobre cómo pueden aportar con sus eco ladrillos y ver cuáles son los proyectos en los que se están trabajando actualmente La aplicación también proporcionará un mapa que muestra los puntos de acopio más cercanos a la ubicación actual del usuario, permitiéndoles seleccionar uno y recibir indicaciones para llegar. También, se busca generar un interés especial en cada uno de los usuarios al revelar la huella de carbono en la que han aportado hasta el momento. Esta se manejará como un puntaje el cual aumentara a medida que contribuyan con sus botellas de amor, y de esta manera se brindara la posibilidad de visualizar quienes son las personas y organizaciones que lideran en donaciones de botellas de amor hasta la fecha.
 
-<span style="color:red;">Este texto está en rojo.</span>
-
-
 
 ### 1.2  Personas y roles del proyecto
 
