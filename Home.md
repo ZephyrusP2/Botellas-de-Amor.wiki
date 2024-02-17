@@ -1,6 +1,6 @@
 # 🌿📱¡Bienvenido a la aplicación móvil Botellas de Amor - Tu Compañero de Reciclaje! 🌍♻️
 
-**Embárcate en un viaje hacia la sostenibilidad con Botellas de Amor, la aplicación móvil que está revolucionando la forma en que nos involucramos con el reciclaje, incluido el innovador mundo de los Ecobriks. Sumérgete en nuestras páginas wiki para descubrir las características de la aplicación y las maravillas técnicas que impulsan su misión.**
+**Embárcate en un viaje hacia la sostenibilidad con Botellas de Amor, la aplicación móvil que está revolucionando la forma en que nos involucramos con el reciclaje, incluido el innovador mundo de los Ecoladrillos. Sumérgete en nuestras páginas wiki para descubrir las características de la aplicación y las maravillas técnicas que impulsan su misión.**
 
 ## Descubre una gran cantidad de información sobre Botellas de Amor:
 
