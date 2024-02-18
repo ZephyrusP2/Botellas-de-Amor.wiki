@@ -1,4 +1,0 @@
-- [Inicio](https://github.com/msosav/Botellas-de-Amor/wiki)
-- [Entregables]()
-- [Guía de estilo de programación]()
-- [Reglas de programación]()
