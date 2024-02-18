@@ -18,11 +18,11 @@ Para abordar esta problemática, el equipo zephyrus busca desarrollar una aplica
 | Persona | Contacto | Rol|
 |-----------|-----------|-----------|
 | Manuel Arango Gómez | marangog3@eafit.edu.co  | Scrum Master |
-| David Gonzáles Tamayo | dgonzalez2@eafit.edu.co | Programador |
+| Sergio Córdoba Muriel | sacordobam@eafit.edu.co | Tester |
+| David González Tamayo | dgonzalez2@eafit.edu.co | Programador |
 | Miguel Jaramillo Arenas | mjaramil20@eafit.edu.co | UX |
 | Miguel Sosa Villegas | msosav@eafit.edu.co | Arquitecto |
 | Nicolas Tovar Almanza | ntovara@eafit.edu.co | Programador |
-| Sergio Córdova  | sacordobam@eafit.edu.co | Tester |
 
 ### 1.3  Público objetivo y contexto
 
