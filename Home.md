@@ -16,6 +16,18 @@
 
 **Gracias por ser parte de la comunidad de Botellas de Amor. Juntos, construyamos un futuro sostenible, una botella y un Ecobrik a la vez. 🌎💚🔄**
 
+## Integrantes
 
+- Manuel Arango
+- Sergio Córdoba
+- David Gonzalez
+- Miguel Jaramillo
+- Miguel Sosa
+- Nicolás Tovar
 
+## Enlaces relevantes
+
+- [Entregables]()
+- [Guía de estilo de programación]()
+- [Reglas de programación]()
 
