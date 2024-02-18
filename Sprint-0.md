@@ -1,6 +1,6 @@
 # 1. Definición del Producto 📱♻
 
-## Sección 1. Generalidades del proyecto 
+## Sección 1. Generalidades del proyecto
 
 ### 1.1  Descripción del problema y su solución (software)
 
@@ -40,6 +40,8 @@ Para abordar esta problemática, el equipo zephyrus busca desarrollar una aplica
 
 
 ### 1.4  Descripción del proceso de interacción
+
+
 ### 1.5  Glosario de Términos
 
 ## Sección 2. Determinación de necesidades
