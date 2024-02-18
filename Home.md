@@ -20,7 +20,7 @@
 
 - Manuel Arango
 - Sergio Córdoba
-- David Gonzalez
+- David González
 - Miguel Jaramillo
 - Miguel Sosa
 - Nicolás Tovar
