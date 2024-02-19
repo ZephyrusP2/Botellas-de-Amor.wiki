@@ -30,7 +30,6 @@ Para abordar esta problemática, el equipo zephyrus busca desarrollar una aplica
 * Deberán de registrarse a la aplicación, donde se les pedirán unos datos personales y se les asignaran id único, luego del registro podrán ver: la información a cerca de la fundación, videos donde se explicara el proceso de realización de los Ecoladrillos, tendrán acceso a un mapa donde se mostraran los puntos de acopio mas cercanos a su ubicación actual según el tipo de usuario, abra apartados donde lograran ver su puntaje que se relaciona con la huella de carbono que llevan hasta el momento, con la posibilidad de ver el ranking de los usuarios individuales, familias y organizaciones que mas han aportado con sus donaciones. Si el usuario es una organización, la aplicación le permitirá agendar una fecha de recolección de las botellas. Por ultimo se les mostrara la proyección de cuál sería su apoyo a la huella de carbono según el año que el usuario elija.
 
 
-
 **Operadores de recolección**
 * Se les asignara un usuario y una contraseña la cual será entregada por un administrador, permitiéndoles tener acceso a una pagina web, donde deberán pedirle al usuario el id único el cual fue generado posterior al registro, para luego asignar la cantidad o peso de las botellas entregadas por el usuario.
 
@@ -53,11 +52,17 @@ Para abordar esta problemática, el equipo zephyrus busca desarrollar una aplica
 ## Sección 5. Prototipos Iniciales
 
 
-# 2. Arquitectura 🌐🧠
+# 2. Arquitectura 🌐🧠 (v 1.0)
 
 ## Sección 1. Alcance
 
 ## Sección 2. Descripción de componentes
+
+- **Backend:** Contendrá toda la lógica del negocio, la conexión con la base de datos y todo el procesamiento de los datos. Será Django el framework que se usará.
+
+- **Frontend**
+  - *Vista de administrador:* Desde esta, se manejará la parte de adición de puntos de disposición.
+
 ### 2.1 Estilos Arquitectónicos Usados
 ### 2.2 Vista Lógica - Diagrama de Clases de Diseño
 ### 2.3 Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
