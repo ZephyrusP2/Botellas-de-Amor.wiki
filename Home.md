@@ -27,7 +27,7 @@
 
 ## Enlaces relevantes
 
-- [Entregables](https://github.com/msosav/Botellas-de-Amor/wiki/Entregables)
+- [Entregables](https://github.com/msosav/Botellas-de-Amor/wiki/Entregable-1)
 - [Guía de estilo de programación](https://github.com/msosav/Botellas-de-Amor/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
 - [Reglas de programación](https://github.com/msosav/Botellas-de-Amor/wiki/Reglas-de-programaci%C3%B3n)
 
