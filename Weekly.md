@@ -1,77 +1,77 @@
 # Weekly Reports 📋
-Section provides a concise record of each week's discussions, decisions, and action items. It ensures transparency, accountability, and easy reference for team members and stakeholders, fostering effective communication and progress tracking.
+La sección proporciona un registro conciso de las discusiones, decisiones y acciones de cada semana. Garantiza transparencia, responsabilidad y una fácil referencia para los miembros del equipo y las partes interesadas, fomentando una comunicación efectiva y un seguimiento del progreso.
 
 # Weekly Reports Sprint 1 📅
 
-## Week 1 
+## Semana 1 
 
 **Manuel Arango Gómez**
-| Questions | Answer |
+| Preguntas | Respuestas |
 |-----------|-----------|
-| What are you going to do this week?   |     |
-| Are there any obstacles in the way?    |  |
+| ¿Qué harás esta semana?   |     |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 ***
 
 **Nicolas Tovar Almanza**
 
-| Questions | Answer |
+| Preguntas | Respuestas |
 |-----------|-----------|
-| What are you going to do this week?   |  |
-| Are there any obstacles in the way?    |   |
+| ¿Qué harás esta semana?   |     |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 
 ***
 
 **David Gonzalez Tamayo**
 
-| Questions | Answer |
+| Preguntas | Respuestas |
 |-----------|-----------|
-| What are you going to do this week?   |  |
-| Are there any obstacles in the way?    |   |
+| ¿Qué harás esta semana?   |     |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 ***
 
 **Miguel Jaramillo Arenas**
 
-| Questions | Answer |
+| Preguntas | Respuestas |
 |-----------|-----------|
-| What are you going to do this week?   |  |
-| Are there any obstacles in the way?    |   |
+| ¿Qué harás esta semana?   |     |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 
 ***
 
 **Miguel Sosa Villegas**
 
-| Questions | Answer |
+| Preguntas | Respuestas |
 |-----------|-----------|
-| What are you going to do this week?   |  |
-| Are there any obstacles in the way?    |   |
+| ¿Qué harás esta semana?   |     |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 
 ***
 
 **Sergio Cordoba**
 
-| Questions | Answer |
+| Preguntas | Respuestas |
 |-----------|-----------|
-| What are you going to do this week?   |  |
-| Are there any obstacles in the way?    |   |
+| ¿Qué harás esta semana?   |     |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 
-# Sprint retrospective 1️⃣ 
+# Retrospectiva de Sprint 1️⃣
 
-## 1. Establish the objective of the meeting 
-
-
-## 2. Collect team feedback
-
-### What went well in the last sprint?
+## 1. Establecer el objetivo de la reunión
 
 
-### What went wrong?
+## 2. Recopile comentarios del equipo
 
-### What did we learn?
+### ¿Qué salió bien en el último sprint?
 
-### What should we do differently next time?
+
+### ¿Qué salió mal?
+
+### ¿Qué aprendimos?
+
+### ¿Qué deberíamos hacer diferente la próxima vez?
