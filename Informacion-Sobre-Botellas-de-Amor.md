@@ -1,7 +1,7 @@
-# About Botellas de Amor
+# Sobre Botellas de Amor
 
 
-# Idea Botellas de Amor App
+# Botellas de Amor App Idea
 
 
 # Product Vision Board
@@ -69,7 +69,7 @@ Botellas de Amor es una aplicación móvil diseñada para inspirar, informar y f
 
 ![Tablero de Vision](https://github.com/msosav/Botellas-de-Amor/assets/140736786/1a8669b8-aa02-43ba-a85d-5970ea5c07ac)
 
-# Requirements
+# Requisitos
 
 * **RF1**: El sistema debe proporcionar al usuario la capacidad de crear una cuenta seleccionando el tipo de usuario y luego ingresando el nombre, nombre de usuario, país, ciudad, correo electrónico y contraseña, verificando que el correo electrónico exista y que la contraseña tenga más de 8 caracteres.
 
@@ -123,9 +123,9 @@ Botellas de Amor es una aplicación móvil diseñada para inspirar, informar y f
 
 
 
-# Diagrams 
+# Diagramas
 
-## Class Diagram
+## Diagrama de clases
 
 <p align="center">
   <img src="https://github.com/msosav/Botellas-de-Amor/assets/85181687/49364fab-a8b6-48cb-90c0-52f6c6f0313c" />
