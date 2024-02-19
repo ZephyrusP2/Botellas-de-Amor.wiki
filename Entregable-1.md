@@ -61,9 +61,48 @@ Para abordar esta problemática, el equipo zephyrus busca desarrollar una aplica
 - **Backend:** Contendrá toda la lógica del negocio, la conexión con la base de datos y todo el procesamiento de los datos. Será Django el framework que se usará.
 
 - **Frontend**
-  - *Vista de administrador:* Desde esta, se manejará la parte de adición de puntos de disposición.
+
+  - *Vista de administrador:* Manejará la parte de adición de puntos de disposición, la visualización de datos relevantes con respecto a las estadísticas de recolección y podrá controlar los kilos que entrega cada persona. Será React la librería que se usará.
+
+  - *Aplicación:* Manejará la parte de la cuenta de botellas por usuarios, además de los usuarios que más han reciclado. Será React Native el framework que se usará.
 
 ### 2.1 Estilos Arquitectónicos Usados
+
+<table>
+  <tr align="left">
+    <th>Tipo de aplicación</th>
+    <td>Móvil y Web</td>
+  </tr>
+  <tr align="left">
+    <th>Estilo arquitectónico</th>
+    <td>
+      <ul>
+        <li>SOA</li>
+        <li>Cliente Servidor</li>
+        <li>Orientada a Objetos</li>
+      </ul>
+    </td>
+  </tr>
+  <tr align="left">
+    <th>Lenguaje de programación</th>
+    <td>Python y JavaScript</td>
+  </tr>
+  <tr align="left">
+    <th>Aspectos técnicos</th>
+    <td>La base de datos será relacional (SQLite3), se usarán modelos de clusterización</td>
+  </tr>
+  <tr align="left">
+    <th>Frameworks</th>
+    <td>
+      <ul>
+        <li>Django</li>
+        <li>React</li>
+        <li>React Native</li>
+      </ul>
+  </td>
+  </tr>
+</table>
+
 ### 2.2 Vista Lógica - Diagrama de Clases de Diseño
 ### 2.3 Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
 ### 2.4 Modelo C4
