@@ -75,11 +75,68 @@ Para abordar esta problemática, el equipo zephyrus busca desarrollar una aplica
 * **_Proyecciones:_** Estimaciones futuras basadas en datos actuales, utilizadas para prever el rendimiento o resultados futuros, como el número de colaboradores al final del año o la cantidad de botellas que se pueden recolectar en una fecha determinada.
 
 ## Sección 2. Determinación de necesidades
-## Sección 3: User Story Mapping y backlog de producto
+
+| Sesión | Sesión #1 - Fecha: |
+| ------------ | ------------ |
+| Descripción técnica usada   |     |
+| Registro (Evidencia)   |  |
+| Conflictos Presentados   |     |
+| Tema tratado en la sesión  |     |
+| Implicados en la sesión   |     |
+
+
+| Sesión | Sesión #2 - Fecha: |
+| ------------ | ------------ |
+| Descripción técnica usada   |     |
+| Registro (Evidencia)   |   |
+| Conflictos Presentados   |     |
+| Tema tratado en la sesión  |     |
+| Implicados en la sesión   |     |
+
+
+### Sección 2.2  Exploración de antecedentes y aplicaciones similares
+
+
+<br>
+
+* _**Recycle!**_
+
+https://play.google.com/store/apps/details?id=mobi.inthepocket.fostplus.recyclage&hl=en
+
+![Recycle!](https://github.com/msosav/Botellas-de-Amor/assets/140736786/f20d0e86-9f3c-4599-9ae8-ca01b2c1007a)
+
+**_Descripción:_** Esta aplicación proporciona información necesaria sobre reciclaje, horarios de recogida, elementos reciclables, avisos fotográficos de peligros potenciales así como novedades y noticias. Con esta aplicación, es sencillo encontrar los puntos de recogida de tu zona: de baterías y aparatos electrónicos, parques de reciclaje, tiendas de segunda mano, etc. Así como sus horarios de apertura y cierre.
+
+**_Factor diferencia:_** La aplicación Botellas de Amor, contara con un mejor sistema de manejo de ubicación de los puntos de acopio de reciclaje, brindando al usuario la capacidad presionar un botón, el cual le mostrara como llegar a el punto de acopio. Además motivara al usuario de una mejor manera ya que podrá ver cual a sido su aporte a la huella de plástico.
+
+
+<br>
+
+* **_RECICLOS: tu app para reciclar_**
+
+https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl=US
+
+![RECICLOS tu app para reciclar](https://github.com/msosav/Botellas-de-Amor/assets/140736786/21a45767-9a41-4018-905c-3b56fe04effb)
+
+**_Descripción:_** ¡La app de reciclaje que PREMIA por reciclar! Localiza tu contenedor amarillo de RECICLOS más cercano y acumula puntos al reciclar. ¡Consigue fantásticos regalos y gana premios mientras colaboras con el medioambiente!.
+
+**_Factor diferencia:_** La aplicación Botellas de Amor, contara con un elemento visual, el cual se encargara de mostrarle al usuario no solo por medio de números si no también por medio de imagen, una proporción de la cantidad que ha aportado a la huella de plástico, logrando incentivar de una mejor manera a los usuarios. Además se contara con una analítica de datos mucho mas robusta, la cual permitirá mantener informado al usuario sobre su aporte y se mostraran proyecciones de este mismo.
+
+
+
+## Sección 3. User Story Mapping y backlog de producto
+
+
+
+
 ### 3.1 Story mapping
+
+
 ### 3.2 Backlog de producto
 
 ## Sección 4. Sprint Backlog
+
+
 ## Sección 5. Prototipos Iniciales
 
 
