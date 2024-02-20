@@ -40,6 +40,7 @@ Para abordar esta problemática, el equipo zephyrus busca desarrollar una aplica
 
 ### 1.4  Descripción del proceso de interacción
 
+![Diagrama de Flujos](https://github.com/msosav/Botellas-de-Amor/assets/140736786/36bb0461-9c66-44db-960d-9feafee153fb)
 
 ### 1.5  Glosario de Términos
 
