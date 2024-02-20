@@ -44,6 +44,36 @@ Para abordar esta problemática, el equipo zephyrus busca desarrollar una aplica
 
 ### 1.5  Glosario de Términos
 
+* **_Aplicación Móvil:_** Una aplicación diseñada para dispositivos móviles como teléfonos inteligentes o tabletas, que proporciona funcionalidades específicas y servicios a los usuarios a través de una interfaz interactiva.
+
+* **_Puntos de Acopio:_** Ubicaciones designadas donde los usuarios pueden entregar sus botellas de plástico u otros materiales reciclables para su posterior procesamiento o reutilización.
+
+* **_coladrillos:_** Bloques construidos a partir de botellas de plástico rellenadas con desechos plásticos, utilizados en la construcción sostenible de viviendas, parques infantiles y mobiliario.
+
+* **_Base de Datos:_** Un sistema organizado para almacenar y gestionar datos, permitiendo la recuperación eficiente de información. En este contexto, puede referirse al almacenamiento de datos relacionados con donantes, operadores y otros aspectos relevantes.
+
+* **_Aplicación Web:_** Un programa informático accesible a través de un navegador web, que brinda funcionalidades y servicios similares a los de una aplicación móvil, pero se ejecuta en un navegador en lugar de en un dispositivo móvil.
+
+* **_Responsive:_** Un diseño web o de aplicación que se adapta y presenta de manera óptima en diferentes dispositivos y tamaños de pantalla, brindando una experiencia de usuario consistente.
+
+* **_Administrador:_** Una persona con privilegios especiales dentro de un sistema o plataforma, encargada de gestionar y supervisar aspectos clave, como la incorporación de operadores, control de puntos de acopio, y manejo de información.
+
+* **_Usuario:_** Un individuo registrado en la aplicación móvil, con acceso a funciones específicas según su perfil, como la visualización de información, el registro de botellas, y la participación en iniciativas.
+
+* **_Operadores de Recolección:_** Personas autorizadas encargadas de recibir las botellas de los usuarios en los puntos de acopio y registrar la cantidad o peso de los materiales entregados.
+
+* **_Reciclar:_** Proceso de recolección, procesamiento y transformación de materiales usados o desechados en nuevos productos, con el objetivo de reducir la generación de residuos y minimizar el impacto ambiental.
+
+* **_Fundación:_** Una organización sin fines de lucro dedicada a llevar a cabo actividades benéficas, sociales o medioambientales, como Botellas de Amor en este caso.
+
+* **_Organización:_** Entidad conformada por individuos con un propósito común, que puede ser con fines de lucro o sin fines de lucro. En este contexto, se refiere a las entidades que contribuyen a Botellas de Amor.
+
+* **_Huella de Carbono:_** La medida total de emisiones de gases de efecto invernadero, expresada en unidades de dióxido de carbono equivalente, asociada con las acciones de un individuo, organización o evento.
+
+* **_Estadísticas:_** Datos numéricos y métricas que ofrecen información cuantitativa sobre diferentes aspectos, como la cantidad de botellas recicladas, el puntaje de huella de carbono, entre otros.
+
+* **_Proyecciones:_** Estimaciones futuras basadas en datos actuales, utilizadas para prever el rendimiento o resultados futuros, como el número de colaboradores al final del año o la cantidad de botellas que se pueden recolectar en una fecha determinada.
+
 ## Sección 2. Determinación de necesidades
 ## Sección 3: User Story Mapping y backlog de producto
 ### 3.1 Story mapping
