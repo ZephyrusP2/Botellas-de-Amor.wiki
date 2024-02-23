@@ -3,7 +3,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 # Weekly Reports Sprint 0 📅
 
-## Semana 1 
+## Semana 5
 
 **Manuel Arango Gómez**
 | Preguntas | Respuestas |
@@ -60,122 +60,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 | ¿Tienes algún obstáculo en el camino?    |  |
 
 
-## Semana 2
-
-**Manuel Arango Gómez**
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-***
-
-**Nicolas Tovar Almanza**
-
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-
-***
-
-**David Gonzalez Tamayo**
-
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-***
-
-**Miguel Jaramillo Arenas**
-
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-
-***
-
-**Miguel Sosa Villegas**
-
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-
-***
-
-**Sergio Cordoba**
-
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-
-
-## Semana 3 
-
-**Manuel Arango Gómez**
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-***
-
-**Nicolas Tovar Almanza**
-
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-
-***
-
-**David Gonzalez Tamayo**
-
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-***
-
-**Miguel Jaramillo Arenas**
-
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-
-***
-
-**Miguel Sosa Villegas**
-
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-
-***
-
-**Sergio Cordoba**
-
-| Preguntas | Respuestas |
-|-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
-
-## Semana 4 
+## Semana 6
 
 **Manuel Arango Gómez**
 | Preguntas | Respuestas |
