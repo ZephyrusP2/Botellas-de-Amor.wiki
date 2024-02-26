@@ -173,11 +173,21 @@ https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl
   </tr>
   <tr align="left">
     <th>Lenguaje de programación</th>
-    <td>Python y JavaScript</td>
+    <td>
+      <ul>
+        <li>Python (Backend)</li>
+        <li>Javascript (App y Admin)</li>
+      </ul>
+    </td>
   </tr>
   <tr align="left">
     <th>Aspectos técnicos</th>
-    <td>La base de datos será relacional (SQLite3), se usarán modelos de clusterización</td>
+    <td>
+      <ul>
+        <li>La base de datos será relacional (SQLite3)</li>
+        <li>Se usarán modelos de clusterización</li>
+      </ul>
+    </td>
   </tr>
   <tr align="left">
     <th>Frameworks</th>
@@ -192,6 +202,9 @@ https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl
 </table>
 
 ### 2.2 Vista Lógica - Diagrama de Clases de Diseño
+
+![Diagrama de clases](https://github.com/msosav/Botellas-de-Amor/assets/85181687/30925739-ec74-40b4-86c4-914016bb16a3)
+
 ### 2.3 Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
 ### 2.4 Modelo C4
 
