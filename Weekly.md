@@ -1,7 +1,7 @@
-# Weekly Reports 📋
+# Reportes Semanales 📋
 La sección proporciona un registro conciso de las discusiones, decisiones y acciones de cada semana. Garantiza transparencia, responsabilidad y una fácil referencia para los miembros del equipo y las partes interesadas, fomentando una comunicación efectiva y un seguimiento del progreso.
 
-# Weekly Reports Sprint 0 📅
+# Reportes Semanales Sprint 0 📅
 
 ## Semana 1
 
