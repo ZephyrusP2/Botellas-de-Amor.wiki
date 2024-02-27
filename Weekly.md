@@ -3,7 +3,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 # Weekly Reports Sprint 0 📅
 
-## Semana 5
+## Semana 1
 
 **Manuel Arango Gómez**
 | Preguntas | Respuestas |
@@ -59,12 +59,13 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 | ¿Qué harás esta semana?   |     |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
-
-## Semana 6
+<br><br>
+## Semana 2
 
 **Manuel Arango Gómez**
 | Preguntas | Respuestas |
 |-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |     |
 | ¿Qué harás esta semana?   |     |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
@@ -74,6 +75,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |     |
 | ¿Qué harás esta semana?   |     |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
@@ -84,6 +86,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |     |
 | ¿Qué harás esta semana?   |     |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
@@ -93,6 +96,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |     |
 | ¿Qué harás esta semana?   |     |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
@@ -103,6 +107,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |     |
 | ¿Qué harás esta semana?   |     |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
@@ -113,6 +118,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |     |
 | ¿Qué harás esta semana?   |     |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
