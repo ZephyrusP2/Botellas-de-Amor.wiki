@@ -3,13 +3,13 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 # Reportes Semanales Sprint 0 📅
 
-## Semana 1
+## Semana 3
 
 **Manuel Arango Gómez**
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué harás esta semana?   |  Reunión con los dueños de la fundación Botellas de amor   |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
 
 ***
 
@@ -17,8 +17,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué harás esta semana?   |  Reunión con los dueños de la fundación Botellas de amor   |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
 
 
 ***
@@ -27,8 +28,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué harás esta semana?   |  Reunión con los dueños de la fundación Botellas de amor   |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
 
 ***
 
@@ -46,8 +48,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué harás esta semana?   |  Reunión con los dueños de la fundación Botellas de amor   |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
 
 
 ***
@@ -56,18 +59,19 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué harás esta semana?   |  Reunión con los dueños de la fundación Botellas de amor   |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
 
 <br><br>
-## Semana 2
+## Semana 4
 
 **Manuel Arango Gómez**
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |     |
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué hiciste la semana pasada?   |  Nos reunimos con los dueños de botellas de amor y definimos la solución al problema   |
+| ¿Qué harás esta semana?   |  Realizaremos el Visión Board y comenzaremos a analizar cual seria el producto mínimo viable  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
 
 ***
 
@@ -75,9 +79,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |     |
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué hiciste la semana pasada?   |  Nos reunimos con los dueños de botellas de amor y definimos la solución al problema   |
+| ¿Qué harás esta semana?   |  Realizaremos el Visión Board y comenzaremos a analizar cual seria el producto mínimo viable  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
 
 
 ***
@@ -86,9 +90,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |     |
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué hiciste la semana pasada?   |  Nos reunimos con los dueños de botellas de amor y definimos la solución al problema   |
+| ¿Qué harás esta semana?   |  Realizaremos el Visión Board y comenzaremos a analizar cual seria el producto mínimo viable  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
 
 ***
 
@@ -96,9 +100,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |     |
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué hiciste la semana pasada?   |  Nos reunimos con los dueños de botellas de amor y definimos la solución al problema   |
+| ¿Qué harás esta semana?   |  Realizaremos el Visión Board y comenzaremos a analizar cual seria el producto mínimo viable  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
 
 
 ***
@@ -107,9 +111,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |     |
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué hiciste la semana pasada?   |  Nos reunimos con los dueños de botellas de amor y definimos la solución al problema   |
+| ¿Qué harás esta semana?   |  Realizaremos el Visión Board y comenzaremos a analizar cual seria el producto mínimo viable  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
 
 
 ***
@@ -118,12 +122,140 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |     |
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué hiciste la semana pasada?   |  Nos reunimos con los dueños de botellas de amor y definimos la solución al problema   |
+| ¿Qué harás esta semana?   |  Realizaremos el Visión Board y comenzaremos a analizar cual seria el producto mínimo viable  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
 
 
-# Retrospectiva de Sprint 1️⃣
+
+<br><br>
+## Semana 5
+
+**Manuel Arango Gómez**
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Definimos nuestro producto mínimo viable y realizamos el visión board   |
+| ¿Qué harás esta semana?   |  Comenzare con la realización del documento de entrega de Definición del Producto |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+***
+
+**Nicolas Tovar Almanza**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Definimos nuestro producto mínimo viable y realizamos el visión board   |
+| ¿Qué harás esta semana?   |  Comenzare con el diseño de los Mockups de la aplicación  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+
+***
+
+**David Gonzalez Tamayo**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Definimos nuestro producto mínimo viable y realizamos el visión board   |
+| ¿Qué harás esta semana?   | Comenzare con la realización de documento de entrega del Plan de pruebas |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+***
+
+**Miguel Jaramillo Arenas**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Definimos nuestro producto mínimo viable y realizamos el visión board   |
+| ¿Qué harás esta semana?   |  Comenzare con el diseño de los Mockups de la aplicación  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+
+***
+
+**Miguel Sosa Villegas**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Definimos nuestro producto mínimo viable y realizamos el visión board   |
+| ¿Qué harás esta semana?   |  Comenzare con la realización de el documento de Base de Arquitectura  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+
+***
+
+**Sergio Cordoba**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Definimos nuestro producto mínimo viable y realizamos el visión board   |
+| ¿Qué harás esta semana?   | Comenzare con la realización de documento de entrega del Plan de pruebas |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+
+<br><br>
+## Semana 6
+
+**Manuel Arango Gómez**
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en el documento de entrega de Definición del Producto  |
+| ¿Qué harás esta semana?   |  Finalizare el documento de entrega de Definición del Producto |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+***
+
+**Nicolas Tovar Almanza**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en la realización de los Mockups  |
+| ¿Qué harás esta semana?   |  Finalizare el diseño de los Mockups  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+
+***
+
+**David Gonzalez Tamayo**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en el documento de entrega de Plan de Pruebas   |
+| ¿Qué harás esta semana?   | Finalizare la entrega del documento de Plan de Prueba |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+***
+
+**Miguel Jaramillo Arenas**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en la realización de los Mockups  |
+| ¿Qué harás esta semana?   |  Finalizare el diseño de los Mockups  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+
+***
+
+**Miguel Sosa Villegas**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en la realización de la entrega del documento de Base de Arquitectura  |
+| ¿Qué harás esta semana?   |  Finalizare el documento de entrega de Base de Arquitectura |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+
+***
+
+**Sergio Cordoba**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en el documento de entrega de Plan de Pruebas   |
+| ¿Qué harás esta semana?   | Finalizare la entrega del documento de Plan de Prueba |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+# Retrospectiva de Sprint 0️⃣
 
 ## 1. Establecer el objetivo de la reunión
 
