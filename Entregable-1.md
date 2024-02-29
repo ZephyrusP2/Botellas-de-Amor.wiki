@@ -204,9 +204,12 @@ https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl
 
 ### 2.2 Vista Lógica - Diagrama de Clases de Diseño
 
-![Diagrama de clases](https://github.com/msosav/Botellas-de-Amor/assets/85181687/30925739-ec74-40b4-86c4-914016bb16a3)
+![Diagrama de clases](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/0f9599e4-f5ff-4a59-9a8a-f6c1fa779e95)
 
 ### 2.3 Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
+
+![Diagrama entidad-relacion](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/f3107c75-5ecb-489f-b605-af905d46858d)
+
 ### 2.4 Modelo C4
 
 
