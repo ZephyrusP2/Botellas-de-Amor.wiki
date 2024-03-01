@@ -18,7 +18,7 @@ Además que cada uno de los commits tendrán una descripción más detallada de 
 
 Los verbos (acción) que se usarán seran los siguientes:
 
-- Add: Cuando se añade un pedazo de código o un archivo nuevo. Ej `Add projects form` o `Add .gitignore`
-- Implement: Cuando se implementa una funcionalidad. Ej `Implement user CRUD`
-- Fix: Cuando se hizo algún tipo de arreglo. Ej `Fix api values` o `Fix button color`
+- *Add:* Cuando se añade un pedazo de código o un archivo nuevo. Ej `Add projects form` o `Add .gitignore`
+- *Implement:* Cuando se implementa una funcionalidad. Ej `Implement user CRUD`
+- *Fix:* Cuando se hizo algún tipo de arreglo. Ej `Fix api values` o `Fix button color`
 -
