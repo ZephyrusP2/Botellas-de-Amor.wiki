@@ -38,8 +38,8 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué harás esta semana?   |     |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué harás esta semana?   |  Reunión con los dueños de la fundación Botellas de amor   |
+| ¿Tienes algún obstáculo en el camino?    | Ninguno |
 
 
 ***
