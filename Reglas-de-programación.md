@@ -38,8 +38,6 @@ Para asignar una rama a una *issue*, sigue estos pasos:
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/31792665-7676-46a3-b67b-796b05a30ec7" />
 </p>
 
-![Paso 1]()
-
 2. En el apartado de desarrollo, haz clic en *Create a branch for this issue or link a pull request*.
 
 <p align="center">
@@ -55,3 +53,5 @@ Para asignar una rama a una *issue*, sigue estos pasos:
 4. Si es una `task`, primero crea una *issue* para esa tarea. En el comentario de la *issue*, haz clic en el punto y selecciona *Convert to issue*.
 
 5. Luego, sigue el mismo proceso del paso 3, pero con la rama de la historia de usuario como la rama objetivo.
+
+**IMPORTANTE:** Las pull request que se hacen a la rama main tienen que ser revisada por el arquitecto (Miguel Sosa), para comprobar que se haya cumplido con los lineamientos acá escritos.
