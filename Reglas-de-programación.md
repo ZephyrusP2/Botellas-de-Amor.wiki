@@ -1,5 +1,3 @@
-# Reglas de Programación
-
 ## Reglas para el Repositorio
 
 ### Reglas Generales
