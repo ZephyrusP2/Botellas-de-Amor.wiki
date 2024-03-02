@@ -1,3 +1,5 @@
+**IMPORTANTE:** Este documento proporciona información sobre la implementación de formateadores y su uso. Se ha decidido incorporar GitHub Actions para ejecutar estos formateadores de forma automática.
+
 ## Django
 
 ### black
