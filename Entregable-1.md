@@ -13,6 +13,7 @@ Adicionalmente, Botellas de Amor se enfrenta a desafíos en la gestión de datos
 
 Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplicación móvil la cual estar diseñada para inspirar, informar y facilitar la participación activa en la iniciativa de aprovechar las botellas y envolturas plásticas para la producción de eco ladrillos. Esta aplicación tiene como objetivo dar a conocer a todos los usuarios la manera en la que pueden impactar en un acto de amor por el ambiente. Con esta aplicación buscamos que todos los usuarios aparte de que conozcan la fundación también logren de una manera más sencilla informarse sobre cómo pueden aportar con sus eco ladrillos y ver cuáles son los proyectos en los que se están trabajando actualmente La aplicación también proporcionará un mapa que muestra los puntos de acopio más cercanos a la ubicación actual del usuario, permitiéndoles seleccionar uno y recibir indicaciones para llegar. También, se busca generar un interés especial en cada uno de los usuarios al revelar la huella de carbono en la que han aportado hasta el momento. Esta se manejará como un puntaje el cual aumentara a medida que contribuyan con sus botellas de amor, y de esta manera se brindara la posibilidad de visualizar quienes son las personas y organizaciones que lideran en donaciones de botellas de amor hasta la fecha.
 
+<br>
 
 ### 1.2  Personas y roles del proyecto
 
@@ -24,6 +25,8 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 | Miguel Jaramillo Arenas | mjaramil20@eafit.edu.co | UX |
 | Miguel Sosa Villegas | msosav@eafit.edu.co | Arquitecto |
 | Nicolas Tovar Almanza | ntovara@eafit.edu.co | Programador |
+
+<br>
 
 ### 1.3  Público objetivo y contexto
 
@@ -38,10 +41,13 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 **Administradores**
 * Contaran con una pagina web, donde tendrán la posibilidad de agregar nuevos operadores de recolección, podrán ver la información de cada operador, agregar o eliminar puntos de acopio o proyectos, ver una proyección a futuro del numero de colaboradores que tendrá al final del año o el numero de botellas que se pueden llegar a recolectar en una fecha asignada.
 
+<br>
 
 ### 1.4  Descripción del proceso de interacción
 
 ![Diagrama de Flujos](https://github.com/msosav/Botellas-de-Amor/assets/140736786/36bb0461-9c66-44db-960d-9feafee153fb)
+
+<br>
 
 ### 1.5  Glosario de Términos
 
@@ -75,28 +81,37 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 
 * **_Proyecciones:_** Estimaciones futuras basadas en datos actuales, utilizadas para prever el rendimiento o resultados futuros, como el número de colaboradores al final del año o la cantidad de botellas que se pueden recolectar en una fecha determinada.
 
+<br>
+<br>
+
 ## Sección 2. Determinación de necesidades
 
-| Sesión | Sesión #1 - Fecha: |
+| Sesión | Sesión #1 - Fecha: Febrero  10 del 2024 |
 | ------------ | ------------ |
-| Descripción técnica usada   |     |
-| Registro (Evidencia)   |  |
-| Conflictos Presentados   |     |
-| Tema tratado en la sesión  |     |
-| Implicados en la sesión   |     |
+| Descripción técnica usada   |  Entrevista frente a frente con el cliente: La técnica más común para reunir requerimientos es sentarte con los clientes y preguntarles que es lo que necesitan. |
+| Registro (Evidencia)   | ![image](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/018b5f20-536d-4f7e-b99f-62bc9f805df2)  ![Captura de pantalla 2024-03-02 103846](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/cb8ea403-7aa5-4898-b1b7-5c7631d6b92f) |
+| Conflictos Presentados   |   Ninguno, la reunión fluyo con normalidad y se logro el objetivo de conocer las necesidades del cliente  |
+| Tema tratado en la sesión  |   Definir cuales son las necesidades del cliente y definir cuales serian los requisitos con los que la solución deberá de cumplir  |
+| Implicados en la sesión   |   Manuel Arango Gómez, Sergio Córdoba Muriel, David González Tamayo, Miguel Jaramillo Arenas, Miguel Sosa Villegas, Nicolas Tovar Almanza, Kelly Rodriguez (PO)   |
 
+<br>
 
-| Sesión | Sesión #2 - Fecha: |
+***
+
+<br>
+
+| Sesión | Sesión #2 - Fecha: Febrero 20 del 2024|
 | ------------ | ------------ |
-| Descripción técnica usada   |     |
-| Registro (Evidencia)   |   |
-| Conflictos Presentados   |     |
-| Tema tratado en la sesión  |     |
-| Implicados en la sesión   |     |
+| Descripción técnica usada   | Se hizo uso del Brainstorming el cual es una técnica de pensamiento creativo para aportar nuevas ideas y resolver problemas. Los equipos utilizan este método de ideación para fomentar nuevas formas de pensar y generar soluciones colectivamente.  |
+| Registro (Evidencia)   | ![Botellas de Amor - Brainstorming](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/c2a20743-1902-43be-ba6d-179fdafd98bf)  ![1111](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/d8cfa931-5f15-48d6-9f82-589acc3b841e) |
+| Conflictos Presentados   |   Ninguno, todos los integrantes del equipo realizaron a tiempo y con muy buenas ideas el brainstorming  |
+| Tema tratado en la sesión  |  Se hablaron, sobre las ideas y las historias de usuario que debería de tener nuestro proyecto, para lograr desarrollar el producto mínimo viable  |
+| Implicados en la sesión   | Manuel Arango Gómez, Sergio Córdoba Muriel, David González Tamayo, Miguel Jaramillo Arenas, Miguel Sosa Villegas y Nicolas Tovar Almanza |
 
+
+<br>
 
 ### Sección 2.2  Exploración de antecedentes y aplicaciones similares
-
 
 <br>
 
@@ -124,6 +139,8 @@ https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl
 **_Factor diferencia:_** La aplicación Botellas de Amor, contara con un elemento visual, el cual se encargara de mostrarle al usuario no solo por medio de números si no también por medio de imagen, una proporción de la cantidad que ha aportado a la huella de plástico, logrando incentivar de una mejor manera a los usuarios. Además se contara con una analítica de datos mucho mas robusta, la cual permitirá mantener informado al usuario sobre su aporte y se mostraran proyecciones de este mismo.
 
 
+<br>
+<br>
 
 ## Sección 3. User Story Mapping y backlog de producto
 
@@ -135,16 +152,29 @@ https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl
 
 ### 3.2 Backlog de producto
 
+<br>
+<br>
+
+
 ## Sección 4. Sprint Backlog
 
 
+<br>
+<br>
+
 ## Sección 5. Prototipos Iniciales
 
+
+<br>
+<br>
+<br>
 
 # 2. Arquitectura 🌐🧠 (v 1.0)
 
 ## Sección 1. Alcance
 
+
+<br>
 ## Sección 2. Descripción de componentes
 
 - **Backend:** Contendrá toda la lógica del negocio, la conexión con la base de datos y todo el procesamiento de los datos. Será Django el framework que se usará.
@@ -213,7 +243,15 @@ https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl
 ### 2.4 Modelo C4
 
 
+<br>
+<br>
 # 3. Plan de Prueba 📋🕒
+
+
+
+<br>
+<br>
+<br>
 
 ## Sección 1. Introducción
 
@@ -221,15 +259,21 @@ https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl
 ### 1.2 Ámbito
 ### 1.3 Definiciones, acrónimos y abreviaturas
 
+<br>
+<br>
 
 ## Sección 2. Requerimientos de las pruebas
 
-
+<br>
+<br>
 ## Sección 3. Estrategia de prueba
 
 ### 3.1 Tipos de pruebas y técnicas
 ### 3.2 Herramientas
 
+
+<br>
+<br>
 ## Sección 4. Recursos
 
 ### 4.1 Recursos hardware
@@ -238,8 +282,18 @@ https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl
 ### 4.4 Configuración de entornos de prueba
 ### 4.5 Recursos Humanos
 
+
+<br>
+<br>
 ## Sección 5. Actividades de Pruebas
 
-## Sección 4. Resultados de las Pruebas
 
-## Sección 4. Tareas de la etapa de prueba
+<br>
+<br>
+## Sección 6. Resultados de las Pruebas
+
+
+
+<br>
+<br>
+## Sección 7. Tareas de la etapa de prueba
