@@ -55,3 +55,44 @@ Para asignar una rama a una *issue*, sigue estos pasos:
 5. Luego, sigue el mismo proceso del paso 3, pero con la rama de la historia de usuario como la rama objetivo.
 
 **IMPORTANTE:** Las pull request que se hacen a la rama main tienen que ser revisada por el arquitecto (Miguel Sosa), para comprobar que se haya cumplido con los lineamientos acá escritos.
+
+## Django
+
+### Reglas generales
+
+- Las variables deben nombrarse en snake_case, por ejemplo, `bottles_recycled`.
+- Todas las funciones deben incluir un docstring que explique brevemente su propósito, parámetros y retornos.
+  ```python
+  def show_bottle(id):
+    """
+    Show bottle details
+    :param id: bottle id
+    :return: bottle details
+    """
+    app_data = {}
+    ...
+    return app_data
+  ```
+- Los nombres de las clases deben estar en PascalCase, como por ejemplo, `class ProjectManager`.
+- Los nombres de las funciones deben estar en snake_case, como por ejemplo, `def show_bottle`.
+
+### Reglas para los modelos
+
+- Los nombres de los atributos en los modelos deben estar en snake_case, por ejemplo, `birth_date = models...`.
+- Se deben crear campos para los atributos `created_at` y `updated_at` para un mejor seguimiento de los objetos en la base de datos.
+- Los atributos deben ser coherentes con el diagrama de clases y el diagrama entidad-relación.
+
+### Reglas para las vistas
+
+- No se permite el uso de `print()` en ninguna parte del código.
+
+### Reglas para las urls
+
+- Cada aplicación de Django debe tener su propio archivo de URLs para que las URLs del proyecto utilicen ese conjunto de rutas.
+  ```python
+  urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('api/', include('api.urls')),
+  ]
+  ```
+- Cada URL debe estar vinculada a una función de una vista, por ejemplo, `path('signup/', views.signup, name='signup')`.
