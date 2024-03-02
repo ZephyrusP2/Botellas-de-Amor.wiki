@@ -140,6 +140,19 @@ https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl
 
 
 <br>
+
+* IRECYCLE
+
+https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US
+
+![Captura de pantalla 2024-03-02 105248](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/dfc4e9d1-0c3e-43d9-be69-3eb8ae1f772f)
+
+
+**_Descripción:_** Este producto es una parte importante del sistema de servicio de la plataforma, utilizado principalmente por inspectores de proveedores y empresas de reciclaje. Sus principales escenarios de uso incluyen navegar y publicar información, y completar procesos de envío y recepción en línea para mejorar la eficiencia del reciclaje.
+
+**_Factor diferencia:_** La aplicación Botellas de Amor, busca brindar a los usuarios un navegador mas interactivo donde podrán identificar los puntos de acopio mas cercanos y tendrá la posibilidad de ver cual es la ruta para llegar al punto de acopio, además a las organizaciones se les dará la posibilidad de agendar en la misma aplicación fechas de recolección.
+
+<br>
 <br>
 
 ## Sección 3. User Story Mapping y backlog de producto
