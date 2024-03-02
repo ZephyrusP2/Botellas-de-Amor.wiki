@@ -96,3 +96,48 @@ Para asignar una rama a una *issue*, sigue estos pasos:
   ]
   ```
 - Cada URL debe estar vinculada a una función de una vista, por ejemplo, `path('signup/', views.signup, name='signup')`.
+
+## React
+
+### Reglas generales
+
+- Utilizar camelCase para nombres de variables, por ejemplo, `bottlesRecycled`.
+- Los nombres de las clases deben estar en PascalCase, como por ejemplo, `class ProjectManager`.
+- Los nombres de las funciones deben estar en camelCase, por ejemplo, `function showBottle()`.
+- Se debe utilizar Bootstrap para que la aplicación sea responsive.
+
+### Reglas para los componentes
+
+- Los componentes deben ir en la carpeta *src/components*.
+- Los componentes deben ser modulares y centrados en una sola responsabilidad.
+- Los componentes deben tener un nombre claro y conciso que refleje su propósito.
+- Los componentes se deben nombrar en PascalCase, como por ejemplo `AddUser`.
+- Los archivos se deben nombrar en PascalCase, como por ejemplo `AddUser.jsx`.
+- Todos se trabajarán con JSX para facilitar la implementación.
+
+### Reglas para los servicios
+
+- Los servicios deben ir en la carpeta *src/services*.
+- Se usará axios para manejar las conexiones http.
+
+### Reglas para el routing
+
+- Se debe utilizar la librería React Routing para el manejo de rutas dentro de la aplicación.
+
+## React Native
+
+### Reglas generales
+
+- Utilizar camelCase para nombres de variables, por ejemplo, `bottlesRecycled`.
+- Los nombres de las clases deben estar en PascalCase, como por ejemplo, `class ProjectManager`.
+- Los nombres de las funciones deben estar en camelCase, por ejemplo, `function showBottle()`.
+- Para la conexión con la api se debe usar la librería axios.
+
+### Reglas para los componentes
+
+- Los componentes deben ir en la carpeta *src/components*.
+- Los componentes deben ser modulares y centrados en una sola responsabilidad.
+- Los componentes deben tener un nombre claro y conciso que refleje su propósito.
+- Los componentes se deben nombrar en PascalCase, como por ejemplo `AddUser`.
+- Los archivos se deben nombrar en PascalCase, como por ejemplo `AddUser.jsx`.
+- Todos se trabajarán con JSX para facilitar la implementación.
