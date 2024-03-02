@@ -2,17 +2,17 @@
 
 ### black
 
-`black` es un formateador de python que revisa cosas en el código como los espacios, los paréntesis y como se ve el código. Se usará para mantener un estándar de como luce el código en el backend. 
+`black` es una herramienta de formateo para Python que revisa y ajusta aspectos del código como espacios, paréntesis y la apariencia general del código. Se utilizará para mantener un estándar visual en el código backend.
 
-Su uso es el siguiente:
+**Instrucciones de uso:**
 
-1. Se necesita estar en el entorno virtual
+1. Asegúrate de estar en el entorno virtual:
 
 ```bash
 pipenv shell
 ```
 
-2. En el entorno virtual, se debe correr el siguiente comando
+2. Dentro del entorno virtual, ejecuta el siguiente comando:
 
 ```bash
 black .
@@ -20,18 +20,34 @@ black .
 
 ### isort
 
-`isort` es un formateador de python que se encarga de organizar las importaciones según el tipo y el orden alfabético.
+`isort` es otra herramienta de formateo para Python que se encarga de organizar las importaciones según el tipo y el orden alfabético. Esto contribuye a una estructura más limpia y fácil de seguir en el código.
 
 Su uso es el siguiente:
 
-1. Se necesita estar en el entorno virtual
+**Instrucciones de uso:**
+
+1. Asegúrate de estar en el entorno virtual:
 
 ```bash
 pipenv shell
 ```
 
-2. En el entorno virtual, se debe correr el siguiente comando
+2. Dentro del entorno virtual, ejecuta el siguiente comando:
 
 ```bash
 isort .
+```
+
+## React y React Native
+
+### Prettier
+
+`Prettier` es una herramienta de formateo para código en JavaScript, incluyendo React y React Native. Su función principal es mantener un estilo consistente y legible en el código.
+
+**Instrucciones de uso:**
+
+1 Ejecuta el siguiente comando:
+
+```bash
+npm run format
 ```
