@@ -50,7 +50,7 @@ Para asignar una rama a una *issue*, sigue estos pasos:
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/1956bfa9-a412-48e3-95a0-b4f85c391dfa" />
 </p>
 
-4. Si es una `task`, primero crea una *issue* para esa tarea. En el comentario de la *issue*, haz clic en el punto y selecciona *Convert to issue*.
+4. Si es una `task`, primero crea una *issue* para esa tarea. En el comentario de la *issue*, haz clic en el punto y selecciona *Convert to issue*. Se explica mejor en [este video](https://youtu.be/SSza2dRsBok?si=TMpDVcAb_bn5xrdN&t=15)
 
 5. Luego, sigue el mismo proceso del paso 3, pero con la rama de la historia de usuario como la rama objetivo.
 
