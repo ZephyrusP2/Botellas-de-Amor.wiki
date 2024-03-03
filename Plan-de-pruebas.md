@@ -146,6 +146,14 @@ Ninguna
 
 ## Sección 5. Actividades de Pruebas
 
+| Actividad | Esfuerzo (p/d) | Fecha de comienzo | Fecha de finalización |
+|-----------|----------------|-------------------|-----------------------|
+| Planificación de la prueba | | 12 de marzo | 15 de marzo |
+| Diseño de la prueba | | 12 de abril | 20 de abril |
+| Implementación de la prueba | | 2 de mayo | 20 de mayo
+| Ejecución de la prueba | | 1 de junio | 15 de junio |
+| Evaluación de la prueba | | 3 de junio | 17 de junio |
+
 ## Sección 6. Resultados de las Pruebas
 
 ## Sección 7. Tareas de la etapa de prueba
