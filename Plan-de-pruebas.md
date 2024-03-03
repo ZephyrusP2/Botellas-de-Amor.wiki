@@ -141,8 +141,8 @@ Ninguna
 | Programador | 2 | Desarrollo de la lógica de negocio de la aplicación |
 | Probador (Tester) | 1 | Ejecutar pruebas, recuperar los errores y documentar los defectos |
 | Arquitecto | 1 | Construir el plan de desarrollo de la aplicación/proyecto (reglas de desarrollo)|
-| SCRUM Master | Hace la división de tareas del proyecto |
-| Diseñador UX | Se encarga de realizar prototipos, mockups o interfaces de la aplicación |
+| SCRUM Master | 1 | Hace la división de tareas del proyecto |
+| Diseñador UX | 1 | Se encarga de realizar prototipos, mockups o interfaces de la aplicación |
 
 ## Sección 5. Actividades de Pruebas
 
