@@ -131,10 +131,18 @@ El objetivo es medir los tiempos de respuesta de la aplicación, asegurarse que 
 | Test Load | Rendimiento |
 
 ### 4.3 Herramientas de soporte
-
+Ninguna
 ### 4.4 Configuración de entornos de prueba
-
+Ninguna
 ### 4.5 Recursos Humanos
+
+| Recursos Humanos |
+|------------------|
+| Rol | Mínimos Recursos Recomendados | Responsabilidades específicas o comentarios |
+|-----|-------------------------------|---------------------------------------------|
+| Programador | 2 | Desarrollo de la lógica de negocio de la aplicación |
+| Probador (Tester) | 1 | Ejecutar pruebas, recuperar los errores y documentar los defectos |
+| 
 
 ## Sección 5. Actividades de Pruebas
 
