@@ -123,10 +123,15 @@ El objetivo es medir los tiempos de respuesta de la aplicación, asegurarse que 
 ### 4.2 Recursos software
 
 | Nombre del elemento de software | Tipo y otras notas |
+|---------------------------------|--------------------|
 | Microsoft Project | Gestión del proyecto |
+|-------------------|----------------------|
 | Herramienta DBMS | Oracle |
+|------------------|--------|
 | Interfaz de usuario | Test Complete |
+|---------------------|---------------|
 | Funcionales | JUnit y Optimize it |
+|-------------|---------------------|
 | Rendimiento | Test Load |
 
 ### 4.3 Herramientas de soporte
