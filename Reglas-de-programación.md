@@ -21,7 +21,7 @@ Se utilizarán los siguientes verbos para describir la acción:
 
 ### Reglas para las Ramas
 
-Cada *issue* debe tener asignada una rama con el formato `[Tipo]/[Descripción]`, como por ejemplo, `feature/admin-crud` o `task/edit-project`.
+Cada *issue* debe tener asignada una rama con la siguiente estructura en inglés: `[Tipo]/[Descripción]`, como por ejemplo, `feature/admin-crud` o `task/edit-project`.
 
 Los tipos de ramas son:
 
