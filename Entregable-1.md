@@ -182,7 +182,7 @@ https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US
 <br>
 <br>
 
-# 2. Arquitectura 🌐🧠 (v 1.1)
+# 2. Arquitectura 🌐🧠 (v 1.3.1)
 
 ## Sección 1. Alcance
 
@@ -255,7 +255,7 @@ https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US
 ### 2.3 Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
 
 <p align="center">
-  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/ca01b54a-b9c8-4e51-bdde-e2aef08f6a25" />
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/3402434c-7cd8-41e8-9cdf-516038369b35" />
 </p>
 
 ### 2.4 Modelo C4
@@ -263,6 +263,7 @@ https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US
 
 <br>
 <br>
+
 # 3. Plan de Prueba 📋🕒
 
 
