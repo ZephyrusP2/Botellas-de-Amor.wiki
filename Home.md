@@ -18,12 +18,19 @@
 
 ## Integrantes
 
-- Manuel Arango
-- Sergio Córdoba
-- David González
-- Miguel Jaramillo
-- Miguel Sosa
-- Nicolás Tovar
+<div align="center">
+
+| Persona | Contacto | Rol|
+|-----------|-----------|-----------|
+| Manuel Arango Gómez | marangog3@eafit.edu.co  | Scrum Master |
+| Sergio Córdoba Muriel | sacordobam@eafit.edu.co | Tester |
+| David González Tamayo | dgonzalez2@eafit.edu.co | Programador |
+| Miguel Jaramillo Arenas | mjaramil20@eafit.edu.co | UX |
+| Miguel Sosa Villegas | msosav@eafit.edu.co | Arquitecto |
+| Nicolas Tovar Almanza | ntovara@eafit.edu.co | Programador |
+
+</div>
+
 
 ## Enlaces relevantes
 
