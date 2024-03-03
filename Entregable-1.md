@@ -246,6 +246,7 @@ El siguiente documento describe el plan de pruebas para una aplicación móvil d
 - Especifica cuales van a ser las pruebas que van a ser implementadas durante el proceso de pruebas
 - Se logra concluir con los resultados que se obtienen de dichas pruebas
 ### 1.2 Ámbito
+El siguiente plan de pruebas describe pruebas de tipo de unidad, de sistema y experiencia de usuario. El objetivo es testear los requisitos que fueron definidos y los casos de uso
 ### 1.3 Definiciones, acrónimos y abreviaturas
 
 <br>
