@@ -136,8 +136,6 @@ Ninguna
 Ninguna
 ### 4.5 Recursos Humanos
 
-| Recursos Humanos |
-|------------------|
 | Rol | Mínimos Recursos Recomendados | Responsabilidades específicas o comentarios |
 |-----|-------------------------------|---------------------------------------------|
 | Programador | 2 | Desarrollo de la lógica de negocio de la aplicación |
