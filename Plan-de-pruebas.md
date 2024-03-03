@@ -156,6 +156,13 @@ Ninguna
 
 ## Sección 6. Resultados de las Pruebas
 
+| Documento de desarrollo de software | Desarrollador | Revisión | Fecha |
+|-----------|----------------|-------------------|-----------------------|
+| Plan de prueba | |  | 20 de marzo |
+| Casos de prueba | | | 25 de mayo |
+| Informe de evaluación de pruebas | | | 20 de junio
+| Modelo de prueba | | | 16 de junio |
+
 ## Sección 7. Tareas de la etapa de prueba
 
 Las tareas que se realizan en cada una de las etapas son:
