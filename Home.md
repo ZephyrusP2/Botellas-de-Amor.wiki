@@ -18,7 +18,6 @@
 
 ## Integrantes
 
-<div align="center">
 
 | Persona | Contacto | Rol|
 |-----------|-----------|-----------|
@@ -29,7 +28,6 @@
 | Miguel Sosa Villegas | msosav@eafit.edu.co | Arquitecto |
 | Nicolas Tovar Almanza | ntovara@eafit.edu.co | Programador |
 
-</div>
 
 
 ## Enlaces relevantes
