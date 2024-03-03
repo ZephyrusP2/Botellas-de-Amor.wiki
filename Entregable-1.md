@@ -255,9 +255,16 @@ Revisar el glosario de términos
 ## Sección 2. Requerimientos de las pruebas
 La lista enunciada a continuación, muestra los elementos que van a ser parte del plan de pruebas (casos de uso, requisitos funcionales y requisitos no funcionales). 
 
-- Pruebas de integridad de los datos
--- Verificar el acceso a la aplicación móvil de botellas de amor
--- 
+ Pruebas de integridad de los datos
+- Verificar el acceso a la aplicación móvil de botellas de amor
+- Verificar la correcta recuperación de los datos para su visualización
+- Verificar que la lectura de los datos sea correcta
+
+Pruebas de funcionalidad
+- Verificar el la historia de usuario
+- Verificar el la historia de usuario
+- Verificar el la historia de usuario
+- Verificar el la historia de usuario
 <br>
 <br>
 ## Sección 3. Estrategia de prueba
