@@ -103,14 +103,13 @@ El objetivo es medir los tiempos de respuesta de la aplicación, asegurarse que 
 
 ### 3.2 Herramientas
 
-
-**Tipo de prueba - Herramienta**
-- _**Gestión del proyecto:**_ Microsoft Project
-- _**Herramienta DBMS:**_ Oracle
-- _**Interfaz de usuario:**_ Test Complete
-- _**Funcionales:**_ JUnit y Optimize it
-- _**Rendimiento:**_ Test load
-
+| Nombre del elemento de software | Tipo y otras notas |
+|---------------------------------|--------------------|
+| Microsoft Project | Gestión del proyecto |
+| Herramienta DBMS | Oracle |
+| Interfaz de usuario | Test Complete |
+| Funcionales | JUnit y Optimize it |
+| Rendimiento | Test Load |
 
 ## Sección 4. Recursos
 
@@ -122,13 +121,7 @@ El objetivo es medir los tiempos de respuesta de la aplicación, asegurarse que 
 
 ### 4.2 Recursos software
 
-| Nombre del elemento de software | Tipo y otras notas |
-|---------------------------------|--------------------|
-| Microsoft Project | Gestión del proyecto |
-| Herramienta DBMS | Oracle |
-| Interfaz de usuario | Test Complete |
-| Funcionales | JUnit y Optimize it |
-| Rendimiento | Test Load |
+
 
 ### 4.3 Herramientas de soporte
 
