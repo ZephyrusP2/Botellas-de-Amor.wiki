@@ -17,6 +17,8 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 
 ### 1.2  Personas y roles del proyecto
 
+<div align="center">
+
 | Persona | Contacto | Rol|
 |-----------|-----------|-----------|
 | Manuel Arango Gómez | marangog3@eafit.edu.co  | Scrum Master |
@@ -26,7 +28,7 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 | Miguel Sosa Villegas | msosav@eafit.edu.co | Arquitecto |
 | Nicolas Tovar Almanza | ntovara@eafit.edu.co | Programador |
 
-<br>
+</div>
 
 ### 1.3  Público objetivo y contexto
 
@@ -45,7 +47,9 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 
 ### 1.4  Descripción del proceso de interacción
 
-![Diagrama de Flujos](https://github.com/msosav/Botellas-de-Amor/assets/140736786/36bb0461-9c66-44db-960d-9feafee153fb)
+<p align="center">
+  <img src="https://github.com/msosav/Botellas-de-Amor/assets/140736786/36bb0461-9c66-44db-960d-9feafee153fb" />
+</p>
 
 <br>
 
@@ -55,7 +59,7 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 
 * **_Puntos de Acopio:_** Ubicaciones designadas donde los usuarios pueden entregar sus botellas de plástico u otros materiales reciclables para su posterior procesamiento o reutilización.
 
-* **_coladrillos:_** Bloques construidos a partir de botellas de plástico rellenadas con desechos plásticos, utilizados en la construcción sostenible de viviendas, parques infantiles y mobiliario.
+* **_Ecoladrillos:_** Bloques construidos a partir de botellas de plástico rellenadas con desechos plásticos, utilizados en la construcción sostenible de viviendas, parques infantiles y mobiliario.
 
 * **_Base de Datos:_** Un sistema organizado para almacenar y gestionar datos, permitiendo la recuperación eficiente de información. En este contexto, puede referirse al almacenamiento de datos relacionados con donantes, operadores y otros aspectos relevantes.
 
@@ -86,19 +90,21 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 
 ## Sección 2. Determinación de necesidades
 
+<div align="center">
+
 | Sesión | Sesión #1 - Fecha: Febrero  10 del 2024 |
 | ------------ | ------------ |
 | Descripción técnica usada   |  Entrevista frente a frente con el cliente: La técnica más común para reunir requerimientos es sentarte con los clientes y preguntarles que es lo que necesitan. |
-| Registro (Evidencia)   | ![image](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/018b5f20-536d-4f7e-b99f-62bc9f805df2)  ![Captura de pantalla 2024-03-02 103846](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/cb8ea403-7aa5-4898-b1b7-5c7631d6b92f) |
+| Registro (Evidencia)   | <p align="center"><img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/018b5f20-536d-4f7e-b99f-62bc9f805df2" /></p>![Captura de pantalla 2024-03-02 103846](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/cb8ea403-7aa5-4898-b1b7-5c7631d6b92f) |
 | Conflictos Presentados   |   Ninguno, la reunión fluyo con normalidad y se logro el objetivo de conocer las necesidades del cliente  |
 | Tema tratado en la sesión  |   Definir cuales son las necesidades del cliente y definir cuales serian los requisitos con los que la solución deberá de cumplir  |
 | Implicados en la sesión   |   Manuel Arango Gómez, Sergio Córdoba Muriel, David González Tamayo, Miguel Jaramillo Arenas, Miguel Sosa Villegas, Nicolas Tovar Almanza, Kelly Rodriguez (PO)   |
 
-<br>
+</div>
 
 ***
 
-<br>
+<div align="center">
 
 | Sesión | Sesión #2 - Fecha: Febrero 20 del 2024|
 | ------------ | ------------ |
@@ -108,6 +114,7 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 | Tema tratado en la sesión  |  Se hablaron, sobre las ideas y las historias de usuario que debería de tener nuestro proyecto, para lograr desarrollar el producto mínimo viable  |
 | Implicados en la sesión   | Manuel Arango Gómez, Sergio Córdoba Muriel, David González Tamayo, Miguel Jaramillo Arenas, Miguel Sosa Villegas y Nicolas Tovar Almanza |
 
+</div>
 
 <br>
 
@@ -115,79 +122,56 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 
 <br>
 
-* _**Recycle!**_
+* _**[Recycle!](https://play.google.com/store/apps/details?id=mobi.inthepocket.fostplus.recyclage&hl=en)**_
 
-https://play.google.com/store/apps/details?id=mobi.inthepocket.fostplus.recyclage&hl=en
+<p align="center">
+  <img src="https://github.com/msosav/Botellas-de-Amor/assets/140736786/f20d0e86-9f3c-4599-9ae8-ca01b2c1007a" />
+</p>
 
-![Recycle!](https://github.com/msosav/Botellas-de-Amor/assets/140736786/f20d0e86-9f3c-4599-9ae8-ca01b2c1007a)
+**_Descripción:_** Esta aplicación proporciona información necesaria sobre reciclaje, horarios de recogida, elementos reciclables, avisos fotográficos de peligros potenciales, así como novedades y noticias. Con esta aplicación, es sencillo encontrar los puntos de recogida de tu zona de baterías y aparatos electrónicos, parques de reciclaje, tiendas de segunda mano, etc. Así como sus horarios de apertura y cierre.
 
-**_Descripción:_** Esta aplicación proporciona información necesaria sobre reciclaje, horarios de recogida, elementos reciclables, avisos fotográficos de peligros potenciales así como novedades y noticias. Con esta aplicación, es sencillo encontrar los puntos de recogida de tu zona: de baterías y aparatos electrónicos, parques de reciclaje, tiendas de segunda mano, etc. Así como sus horarios de apertura y cierre.
+**_Factor diferencial:_** La aplicación Botellas de Amor, contará con un mejor sistema de manejo de ubicación de los puntos de acopio de reciclaje, brindando al usuario la capacidad presionar un botón, el cual le mostrara como llegar a el punto de acopio. Además motivará al usuario de una mejor manera ya que podrá ver cual a sido su aporte a la huella de carbono.
 
-**_Factor diferencia:_** La aplicación Botellas de Amor, contara con un mejor sistema de manejo de ubicación de los puntos de acopio de reciclaje, brindando al usuario la capacidad presionar un botón, el cual le mostrara como llegar a el punto de acopio. Además motivara al usuario de una mejor manera ya que podrá ver cual a sido su aporte a la huella de plástico.
+* **_[RECICLOS: tu app para reciclar](https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl=US)_**
 
-
-<br>
-
-* **_RECICLOS: tu app para reciclar_**
-
-https://play.google.com/store/apps/details?id=com.ecoembes.reciclos&hl=es_419&gl=US
-
-![RECICLOS tu app para reciclar](https://github.com/msosav/Botellas-de-Amor/assets/140736786/21a45767-9a41-4018-905c-3b56fe04effb)
+<p align="center">
+  <img src="https://github.com/msosav/Botellas-de-Amor/assets/140736786/21a45767-9a41-4018-905c-3b56fe04effb" />
+</p>
 
 **_Descripción:_** ¡La app de reciclaje que PREMIA por reciclar! Localiza tu contenedor amarillo de RECICLOS más cercano y acumula puntos al reciclar. ¡Consigue fantásticos regalos y gana premios mientras colaboras con el medioambiente!.
 
-**_Factor diferencia:_** La aplicación Botellas de Amor, contara con un elemento visual, el cual se encargara de mostrarle al usuario no solo por medio de números si no también por medio de imagen, una proporción de la cantidad que ha aportado a la huella de plástico, logrando incentivar de una mejor manera a los usuarios. Además se contara con una analítica de datos mucho mas robusta, la cual permitirá mantener informado al usuario sobre su aporte y se mostraran proyecciones de este mismo.
+**_Factor diferencial:_** La aplicación Botellas de Amor, contara con un elemento visual, el cual se encargara de mostrarle al usuario no solo por medio de números si no también por medio de imagen, una proporción de la cantidad que ha aportado a la huella de plástico, logrando incentivar de una mejor manera a los usuarios. Además se contara con una analítica de datos mucho mas robusta, la cual permitirá mantener informado al usuario sobre su aporte y se mostraran proyecciones de este mismo.
 
 
 <br>
 
-* IRECYCLE
+* **_[IRECYCLE](https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US)_**
 
-https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US
-
-![Captura de pantalla 2024-03-02 105248](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/dfc4e9d1-0c3e-43d9-be69-3eb8ae1f772f)
-
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/dfc4e9d1-0c3e-43d9-be69-3eb8ae1f772f" />
+</p>
 
 **_Descripción:_** Este producto es una parte importante del sistema de servicio de la plataforma, utilizado principalmente por inspectores de proveedores y empresas de reciclaje. Sus principales escenarios de uso incluyen navegar y publicar información, y completar procesos de envío y recepción en línea para mejorar la eficiencia del reciclaje.
 
-**_Factor diferencia:_** La aplicación Botellas de Amor, busca brindar a los usuarios un navegador mas interactivo donde podrán identificar los puntos de acopio mas cercanos y tendrá la posibilidad de ver cual es la ruta para llegar al punto de acopio, además a las organizaciones se les dará la posibilidad de agendar en la misma aplicación fechas de recolección.
-
-<br>
-<br>
+**_Factor diferencial:_** La aplicación Botellas de Amor, busca brindar a los usuarios un navegador mas interactivo donde podrán identificar los puntos de acopio mas cercanos y tendrá la posibilidad de ver cual es la ruta para llegar al punto de acopio, además a las organizaciones se les dará la posibilidad de agendar en la misma aplicación fechas de recolección.
 
 ## Sección 3. User Story Mapping y backlog de producto
 
-
-
-
 ### 3.1 Story mapping
-
 
 ### 3.2 Backlog de producto
 
-<br>
-<br>
-
+**_[Backlog](https://github.com/orgs/ZephyrusP2/projects/2/views/1)_**
 
 ## Sección 4. Sprint Backlog
 
-
-<br>
-<br>
+**_[Backlog Sprint 1](https://github.com/orgs/ZephyrusP2/projects/2/views/4)_**
 
 ## Sección 5. Prototipos Iniciales
 
-
-<br>
-<br>
-<br>
-
-# 2. Arquitectura 🌐🧠 (v 1.3.1)
+# 2. Arquitectura 🌐🧠 (v 1.4)
 
 ## Sección 1. Alcance
-
-
-<br>
 
 ## Sección 2. Descripción de componentes
 
@@ -201,50 +185,16 @@ https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US
 
 ### 2.1 Estilos Arquitectónicos Usados
 
-<table>
-  <tr align="left">
-    <th>Tipo de aplicación</th>
-    <td>Móvil y Web</td>
-  </tr>
-  <tr align="left">
-    <th>Estilo arquitectónico</th>
-    <td>
-      <ul>
-        <li>SOA</li>
-        <li>Cliente Servidor</li>
-        <li>Orientada a Objetos</li>
-      </ul>
-    </td>
-  </tr>
-  <tr align="left">
-    <th>Lenguaje de programación</th>
-    <td>
-      <ul>
-        <li>Python (Backend)</li>
-        <li>Javascript (App y Admin)</li>
-      </ul>
-    </td>
-  </tr>
-  <tr align="left">
-    <th>Aspectos técnicos</th>
-    <td>
-      <ul>
-        <li>La base de datos será relacional (SQLite3)</li>
-        <li>Se usarán modelos de clusterización</li>
-      </ul>
-    </td>
-  </tr>
-  <tr align="left">
-    <th>Frameworks</th>
-    <td>
-      <ul>
-        <li>Django</li>
-        <li>React</li>
-        <li>React Native</li>
-      </ul>
-  </td>
-  </tr>
-</table>
+<div align="center">
+
+| Tipo de aplicación        | Móvil y Web                                    |
+|---------------------------|-----------------------------------------------|
+| Estilo arquitectónico     | <ul><li>SOA</li><li>Cliente Servidor</li><li>Orientada a Objetos</li></ul> |
+| Lenguaje de programación  | <ul><li>Python (Backend)</li><li>Javascript (App y Admin)</li></ul>        |
+| Aspectos técnicos         | <ul><li>La base de datos será relacional (SQLite3)</li><li>Se usarán modelos de clusterización</li></ul> |
+| Frameworks                | <ul><li>Django</li><li>React</li><li>React Native</li></ul>              |
+
+</div>
 
 ### 2.2 Vista Lógica - Diagrama de Clases de Diseño
 
@@ -260,9 +210,24 @@ https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US
 
 ### 2.4 Modelo C4
 
+**C1**
 
-<br>
-<br>
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/0923248c-2025-403b-a0da-ef6b00ed898f" />
+</p>
+
+**C2**
+
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/b51d6656-0137-4dd5-aa9c-9c93801f32aa" />
+</p>
+
+**C3**
+
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/97ac70a8-25d4-478f-80c6-f4ad584a8d90" />
+</p>
+
 
 # 3. Plan de Prueba 📋🕒
 
