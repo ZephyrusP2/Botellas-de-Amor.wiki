@@ -6,9 +6,9 @@
     * **[Sección 3]()**
     * **[Sección 4]()**
     * **[Sección 5]()**
-  * **[Arquitectura]()**
-    * **[Sección 1]()**
-    * **[Sección 2]()**
+  * **[Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura)**
+    * **[Sección 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura#secci%C3%B3n-1-alcance)**
+    * **[Sección 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura#secci%C3%B3n-2-descripci%C3%B3n-de-componentes)**
   * **[Plan de pruebas]()**
     * **[Sección 1]()**
     * **[Sección 2]()**
