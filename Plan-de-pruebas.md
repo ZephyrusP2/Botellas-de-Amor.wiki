@@ -149,3 +149,32 @@ Ninguna
 ## Sección 6. Resultados de las Pruebas
 
 ## Sección 7. Tareas de la etapa de prueba
+
+Las tareas que se realizan en cada una de las etapas son:
+
+**Planificación de las pruebas**
+- Identificar requisitos para las pruebas
+- Valorar riesgos
+- Desarrollar la estrategia de pruebas
+- Identificar los recursos necesarios para realizar las pruebas
+- Planificar los tiempos
+- Desarrollar el plan de pruebas
+
+**Diseño de las pruebas**
+- Análisis de la carga de trabajo
+- Ejecución de pruebas
+- Establecer los casos de prueba
+
+**Implementación de las pruebas**
+- Definir el entorno de prueba
+- Establecer los datos de prueba
+
+**Ejecución de las pruebas**
+- Verificar los resultado
+- Registrar defectos
+- Ejecutar las pruebas con los datos establecidos
+
+**Evaluación de las pruebas**
+- Analizar defectos
+- Determinar si se alcanzaron los objetivos
+- Crear los informes de evaluación de las pruebas
