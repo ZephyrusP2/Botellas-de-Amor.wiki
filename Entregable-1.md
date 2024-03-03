@@ -248,12 +248,16 @@ El siguiente documento describe el plan de pruebas para una aplicación móvil d
 ### 1.2 Ámbito
 El siguiente plan de pruebas describe pruebas de tipo de unidad, de sistema y experiencia de usuario. El objetivo es testear los requisitos que fueron definidos y los casos de uso
 ### 1.3 Definiciones, acrónimos y abreviaturas
-
+Revisar el glosario de términos
 <br>
 <br>
 
 ## Sección 2. Requerimientos de las pruebas
+La lista enunciada a continuación, muestra los elementos que van a ser parte del plan de pruebas (casos de uso, requisitos funcionales y requisitos no funcionales). 
 
+- Pruebas de integridad de los datos
+-- Verificar el acceso a la aplicación móvil de botellas de amor
+-- 
 <br>
 <br>
 ## Sección 3. Estrategia de prueba
