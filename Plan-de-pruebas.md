@@ -78,10 +78,10 @@ En esta sección se presenta el enfoque/criterios que vamos a tener para probar 
 
 Estas pruebas se enfocan en cualquier requisito, historia de usuario o regla de negocio. El objetivo es verificar el correcto funcionamiento de las reglas de negocio. Se van a revisar tanto la interfaces de usuario como sus respectivos resultados.
 
-- ***Objetivo:*** verificar la correcta navegación entre pantallas, procesamiento de datos y su recuperación
-- *Técnicas:* ejecutar cada historia de usuario o flujo de datos para evaluar su funcionamiento, el retorno de datos adecuados y las reglas de negocio aplicadas
-- *Criterios de finalización:* todas las pruebas definidas se aplicaron y se identificaron los errores
-- *Consideraciones:* ninguna
+- _**Objetivo:**_ verificar la correcta navegación entre pantallas, procesamiento de datos y su recuperación
+- _**Técnicas:**_ ejecutar cada historia de usuario o flujo de datos para evaluar su funcionamiento, el retorno de datos adecuados y las reglas de negocio aplicadas
+- **_Criterios de finalización:_** todas las pruebas definidas se aplicaron y se identificaron los errores
+- _**Consideraciones:**_ ninguna
 
 #### 3.1.3 Pruebas de interfaz de usuario
 
