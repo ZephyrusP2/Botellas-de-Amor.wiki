@@ -1,35 +1,31 @@
-# 3. Plan de Prueba 📋🕒
-
-
-
-<br>
-<br>
-<br>
-
 ## Sección 1. Introducción
 
 ### 1.1 Propósito
+
 El siguiente documento describe el plan de pruebas para una aplicación móvil de una fundación llamada Botellas de Amor, dedicada a la transformación de plásticos en viviendas, parques infantiles y mobiliario en plástico reciclado. En concreto define los siguientes objetivos específicos.
 
-- Identifica los elementos que van a ser testeados
-- Especifica cuales van a ser las pruebas que van a ser implementadas durante el proceso de pruebas
-- Se logra concluir con los resultados que se obtienen de dichas pruebas
+- Identifica los elementos que van a ser testeados.
+- Especifica cuales van a ser las pruebas que van a ser implementadas durante el proceso de pruebas.
+- Se logra concluir con los resultados que se obtienen de dichas pruebas.
+
 ### 1.2 Ámbito
-El siguiente plan de pruebas describe pruebas de tipo de unidad, de sistema y experiencia de usuario. El objetivo es testear los requisitos que fueron definidos y los casos de uso
+
+El siguiente plan de pruebas describe pruebas de tipo de unidad, de sistema y experiencia de usuario. El objetivo es testear los requisitos que fueron definidos y los casos de uso.
+
 ### 1.3 Definiciones, acrónimos y abreviaturas
+
 Revisar el glosario de términos
-<br>
-<br>
 
 ## Sección 2. Requerimientos de las pruebas
+
 La lista enunciada a continuación, muestra los elementos que van a ser parte del plan de pruebas (casos de uso, requisitos funcionales y requisitos no funcionales). 
 
- Pruebas de integridad de los datos
+**Pruebas de integridad de los datos**
 - Verificar el acceso a la aplicación móvil de botellas de amor
 - Verificar la correcta recuperación de los datos para su visualización
 - Verificar que la lectura de los datos sea correcta
 
-Pruebas de funcionalidad
+**Pruebas de funcionalidad**
 - Verificar la historia de usuario CRUD Usuarios [HU1]()
 - Verificar la historia de usuario Asignación ID único [HU2]()
 - Verificar la historia de usuario Iniciar sesión en la aplicación [HU3]()
@@ -55,61 +51,56 @@ Pruebas de funcionalidad
 - Verificar la historia de usuario Gestión y creación de retos para los usuarios [HU23]()
 - Verificar la historia de usuario Visualización de retos [HU24]()
 
-Pruebas de interfaz de usuario
+**Pruebas de interfaz de usuario**
 - Verificar que que cada historia de usuario se entienda fácilmente
 - Verificar que todas las pantallas funcionen correctamente
 - Verificar todas las historias de usuario
 
-Pruebas de desarrollo
+**Pruebas de desarrollo**
 - Documento de Visión, Producto: "Un diseño familiar para todos los usuarios"
 - Documento de Visión, Producto: "Aplicación de fácil uso para los usuarios"
 - Documento de Visión, Producto: "Fácil inscripción para las instituciones y/u organizaciones"
-<br>
-<br>
-## Sección 3. Estrategia de prueba
-<br>
-En esta sección se presenta el enfoque/criterios que vamos a tener para probar el sistema de software. Aquí se define como se harán las pruebas.
-### 3.1 Tipos de pruebas y técnicas
-#### 3.1.1 Pruebas de integridad de los datos
-- Objetivo: probar que el acceso a la base de datos sea el correcto
-- Técnicas: probar cada método de invocación a la base de datos con dato válidos e inválidos para asegurar que el resultado sea el correcto
-- Criterios de finalización: todos los métodos y procedimientos funcionan como estaban establecidos y sin errores
-- Consideraciones: se deben invocar los métodos manualmente y se debería utilizar una base de datos de tamaño pequeño para una correcta visualización de los resultados.
 
-####3.1.2 Pruebas de funcionalidad
+## Sección 3. Estrategia de prueba
+
+En esta sección se presenta el enfoque/criterios que vamos a tener para probar el sistema de software. Aquí se define como se harán las pruebas.
+
+### 3.1 Tipos de pruebas y técnicas
+
+#### 3.1.1 Pruebas de integridad de los datos
+
+- *Objetivo:* probar que el acceso a la base de datos sea el correcto.
+- *Técnicas:* probar cada método de invocación a la base de datos con dato válidos e inválidos para asegurar que el resultado sea el correcto.
+- *Criterios de finalización:* todos los métodos y procedimientos funcionan como estaban establecidos y sin errores.
+- *Consideraciones:* se deben invocar los métodos manualmente y se debería utilizar una base de datos de tamaño pequeño para una correcta visualización de los resultados.
+
+#### 3.1.2 Pruebas de funcionalidad
+
 Estas pruebas se enfocan en cualquier requisito, historia de usuario o regla de negocio. El objetivo es verificar el correcto funcionamiento de las reglas de negocio. Se van a revisar tanto la interfaces de usuario como sus respectivos resultados.
 
-- Objetivo: verificar la correcta navegación entre pantallas, procesamiento de datos y su recuperación
-- Técnicas: ejecutar cada historia de usuario o flujo de datos para evaluar su funcionamiento, el retorno de datos adecuados y las reglas de negocio aplicadas
-- Criterios de finalización: todas las pruebas definidas se aplicaron y se identificaron los errores
-- Consideraciones: ninguna
+- *Objetivo:* verificar la correcta navegación entre pantallas, procesamiento de datos y su recuperación
+- *Técnicas:* ejecutar cada historia de usuario o flujo de datos para evaluar su funcionamiento, el retorno de datos adecuados y las reglas de negocio aplicadas
+- *Criterios de finalización:* todas las pruebas definidas se aplicaron y se identificaron los errores
+- *Consideraciones:* ninguna
 
-####3.1.3 Pruebas de interfaz de usuario
+#### 3.1.3 Pruebas de interfaz de usuario
+
 ### 3.2 Herramientas
 
-
-<br>
-<br>
 ## Sección 4. Recursos
 
 ### 4.1 Recursos hardware
+
 ### 4.2 Recursos software
+
 ### 4.3 Herramientas de soporte
+
 ### 4.4 Configuración de entornos de prueba
+
 ### 4.5 Recursos Humanos
 
-
-<br>
-<br>
 ## Sección 5. Actividades de Pruebas
 
-
-<br>
-<br>
 ## Sección 6. Resultados de las Pruebas
 
-
-
-<br>
-<br>
 ## Sección 7. Tareas de la etapa de prueba
