@@ -175,3 +175,7 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 </p>
 
 ## Sección 5. Prototipos Iniciales
+
+**_[Aplicación Movil](https://www.figma.com/file/q6D1vhkqM2qc6lBJ1tUCIG/Botellas-de-amor?type=design&node-id=0-1&mode=design&t=Fwn3KzMqf78E9IYA-0)_**
+
+**_[Pagina Administradores](https://www.figma.com/file/q6D1vhkqM2qc6lBJ1tUCIG/Botellas-de-amor?type=design&node-id=61-3&mode=design&t=TwEB0MHkkwruU0Lg-0)_**
