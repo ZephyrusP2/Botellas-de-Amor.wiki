@@ -85,11 +85,39 @@ Estas pruebas se enfocan en cualquier requisito, historia de usuario o regla de 
 
 #### 3.1.3 Pruebas de interfaz de usuario
 
+Se busca verificar la interacción del usuario con la aplicación móvil. El objetivo es asegurarse de que al usuario se le permite navegar por todas las pantallas de la aplicación
+
+- _**Objetivo:**_ las diferentes pantallas muestran la información adecuada respecto a las reglas de negocio, requisitos e historias de usuario
+- _**Técnicas:**_ pruebas para cada pantalla con la finalidad de ver su funcionamiento
+- **_Criterios de finalización:_** todas las pantallas fueron verificadas y su funcionamiento es el adecuado
+- _**Consideraciones:**_ ninguna
+
+#### 3.1.4 Pruebas de desarrollo
+
+El objetivo es medir los tiempos de respuesta de la aplicación, asegurarse que el sistema tiene un rendimiento óptimo para el usuario
+
+- _**Objetivo:**_ validar los tiempos de respuesta con carga normal y un gran volumen de trabajo
+- _**Técnicas:**_ varias iteraciones para incrementar el número de transacciones
+- **_Criterios de finalización:_** se llevaron a cabo todas las pruebas sin errores y en tiempos establecidos
+- _**Consideraciones:**_ ninguna
+
 ### 3.2 Herramientas
+
+
+**Tipo de prueba - Herramienta**
+- _**Gestión del proyecto:**_ Microsoft Project
+- _**Herramienta DBMS:**_ Oracle
+- _**Interfaz de usuario:**_ Test Complete
+- _**Funcionales:**_ JUnit y Optimize it
+- _**Rendimiento:**_ Test load
+
 
 ## Sección 4. Recursos
 
 ### 4.1 Recursos hardware
+
+_**Recurso - Cantidad - Nombre y tipo**_
+PC - 1 - Diseño y ejecución de las pruebas
 
 ### 4.2 Recursos software
 
