@@ -240,6 +240,11 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 ## Sección 1. Introducción
 
 ### 1.1 Propósito
+El siguiente documento describe el plan de pruebas para una aplicación móvil de una fundación llamada Botellas de Amor, dedicada a la transformación de plásticos en viviendas, parques infantiles y mobiliario en plástico reciclado. En concreto define los siguientes objetivos específicos.
+
+- Identifica los elementos que van a ser testeados
+- Especifica cuales van a ser las pruebas que van a ser implementadas durante el proceso de pruebas
+- Se logra concluir con los resultados que se obtienen de dichas pruebas
 ### 1.2 Ámbito
 ### 1.3 Definiciones, acrónimos y abreviaturas
 
