@@ -182,12 +182,13 @@ https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US
 <br>
 <br>
 
-# 2. Arquitectura 🌐🧠 (v 1.0)
+# 2. Arquitectura 🌐🧠 (v 1.1)
 
 ## Sección 1. Alcance
 
 
 <br>
+
 ## Sección 2. Descripción de componentes
 
 - **Backend:** Contendrá toda la lógica del negocio, la conexión con la base de datos y todo el procesamiento de los datos. Será Django el framework que se usará.
@@ -247,11 +248,15 @@ https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US
 
 ### 2.2 Vista Lógica - Diagrama de Clases de Diseño
 
-![Diagrama de clases](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/0f9599e4-f5ff-4a59-9a8a-f6c1fa779e95)
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/b0a129d2-da8e-4950-afe4-ae04c1d97e5b" />
+</p>
 
 ### 2.3 Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
 
-![Diagrama entidad-relacion](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/f3107c75-5ecb-489f-b605-af905d46858d)
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/ca01b54a-b9c8-4e51-bdde-e2aef08f6a25" />
+</p>
 
 ### 2.4 Modelo C4
 
