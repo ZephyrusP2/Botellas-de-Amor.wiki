@@ -69,16 +69,16 @@ En esta sección se presenta el enfoque/criterios que vamos a tener para probar 
 
 #### 3.1.1 Pruebas de integridad de los datos
 
-- *Objetivo:* probar que el acceso a la base de datos sea el correcto.
-- *Técnicas:* probar cada método de invocación a la base de datos con dato válidos e inválidos para asegurar que el resultado sea el correcto.
-- *Criterios de finalización:* todos los métodos y procedimientos funcionan como estaban establecidos y sin errores.
-- *Consideraciones:* se deben invocar los métodos manualmente y se debería utilizar una base de datos de tamaño pequeño para una correcta visualización de los resultados.
+- _**Objetivo:**_ probar que el acceso a la base de datos sea el correcto.
+- _**Técnicas:**_ probar cada método de invocación a la base de datos con dato válidos e inválidos para asegurar que el resultado sea el correcto.
+- _**Criterios de finalización:**_ todos los métodos y procedimientos funcionan como estaban establecidos y sin errores.
+- _**Consideraciones:**_ se deben invocar los métodos manualmente y se debería utilizar una base de datos de tamaño pequeño para una correcta visualización de los resultados.
 
 #### 3.1.2 Pruebas de funcionalidad
 
 Estas pruebas se enfocan en cualquier requisito, historia de usuario o regla de negocio. El objetivo es verificar el correcto funcionamiento de las reglas de negocio. Se van a revisar tanto la interfaces de usuario como sus respectivos resultados.
 
-- *Objetivo:* verificar la correcta navegación entre pantallas, procesamiento de datos y su recuperación
+- ***Objetivo:*** verificar la correcta navegación entre pantallas, procesamiento de datos y su recuperación
 - *Técnicas:* ejecutar cada historia de usuario o flujo de datos para evaluar su funcionamiento, el retorno de datos adecuados y las reglas de negocio aplicadas
 - *Criterios de finalización:* todas las pruebas definidas se aplicaron y se identificaron los errores
 - *Consideraciones:* ninguna
