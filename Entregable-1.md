@@ -1,18 +1,3 @@
-## Indice
-
-  * **[Definición del producto](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Definici%C3%B3n-del-producto)**
-    * **[Sección 1]()**
-    * **[Sección 2]()**
-    * **[Sección 3]()**
-    * **[Sección 4]()**
-    * **[Sección 5]()**
-  * **[Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura)**
-    * **[Sección 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura#secci%C3%B3n-1-alcance)**
-    * **[Sección 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura#secci%C3%B3n-2-descripci%C3%B3n-de-componentes)**
-  * **[Plan de pruebas]()**
-    * **[Sección 1]()**
-    * **[Sección 2]()**
-
 # 1. Definición del Producto 📱♻
 
 ## Sección 1. Generalidades del proyecto
@@ -178,17 +163,9 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 
 **_[Backlog](https://github.com/orgs/ZephyrusP2/projects/2/views/1)_**
 
-<p align="center">
-<img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/556cfbf7-a581-4f28-9952-805721bc4cc7)">
-</p>
-
 ## Sección 4. Sprint Backlog
 
 **_[Backlog Sprint 1](https://github.com/orgs/ZephyrusP2/projects/2/views/4)_**
-
-<p align="center">
-<img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/559f0929-0c46-49fd-8d41-4264d001814a)">
-</p>
 
 ## Sección 5. Prototipos Iniciales
 
@@ -330,7 +307,7 @@ En esta sección se presenta el enfoque/criterios que vamos a tener para probar 
 - Criterios de finalización: todos los métodos y procedimientos funcionan como estaban establecidos y sin errores
 - Consideraciones: se deben invocar los métodos manualmente y se debería utilizar una base de datos de tamaño pequeño para una correcta visualización de los resultados.
 
-####3.1.2 Pruebas de funcionalidad
+#### 3.1.2 Pruebas de funcionalidad
 Estas pruebas se enfocan en cualquier requisito, historia de usuario o regla de negocio. El objetivo es verificar el correcto funcionamiento de las reglas de negocio. Se van a revisar tanto la interfaces de usuario como sus respectivos resultados.
 
 - Objetivo: verificar la correcta navegación entre pantallas, procesamiento de datos y su recuperación
@@ -339,14 +316,36 @@ Estas pruebas se enfocan en cualquier requisito, historia de usuario o regla de 
 - Consideraciones: ninguna
 
 ####3.1.3 Pruebas de interfaz de usuario
+Se busca verificar la interacción del usuario con la aplicación móvil. El objetivo es asegurarse de que al usuario se le permite navegar por todas las pantallas de la aplicación
+
+- Objetivo: las diferentes pantallas muestran la información adecuada respecto a las reglas de negocio, requisitos e historias de usuario
+- Técnicas: pruebas para cada pantalla con la finalidad de ver su funcionamiento
+- Criterios de finalización: todas las pantallas fueron verificadas y su funcionamiento es el adecuado
+- Consideraciones: ninguna
+
+#### 3.1.4 Pruebas de desarrollo
+El objetivo es medir los tiempos de respuesta de la aplicación, asegurarse que el sistema tiene un rendimiento óptimo para el usuario
+
+- Objetivo: validar los tiempos de respuesta con carga normal y un gran volumen de trabajo
+- Técnicas: varias iteraciones para incrementar el número de transacciones
+- Criterios de finalización: se llevaron a cabo todas las pruebas sin errores y en tiempos establecidos
+- Consideraciones: ninguna
 ### 3.2 Herramientas
+
+Tipo de prueba - Herramienta
+- Gestión del proyecto: Microsoft Project
+- Herramienta DBMS: Oracle
+- Interfaz de usuario: Test Complete
+- Funcionales: JUnit y Optimize it
+- Rendimiento: Test load
 
 
 <br>
 <br>
 ## Sección 4. Recursos
-
 ### 4.1 Recursos hardware
+Recurso - Cantidad - Nombre y tipo
+PC - 1 - Diseño y ejecución de las pruebas
 ### 4.2 Recursos software
 ### 4.3 Herramientas de soporte
 ### 4.4 Configuración de entornos de prueba
