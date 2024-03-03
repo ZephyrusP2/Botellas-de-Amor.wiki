@@ -117,6 +117,7 @@ El objetivo es medir los tiempos de respuesta de la aplicación, asegurarse que 
 ### 4.1 Recursos hardware
 
 _**Recurso - Cantidad - Nombre y tipo**_
+
 PC - 1 - Diseño y ejecución de las pruebas
 
 ### 4.2 Recursos software
