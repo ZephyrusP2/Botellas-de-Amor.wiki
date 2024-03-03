@@ -261,15 +261,61 @@ La lista enunciada a continuación, muestra los elementos que van a ser parte de
 - Verificar que la lectura de los datos sea correcta
 
 Pruebas de funcionalidad
-- Verificar el la historia de usuario
-- Verificar el la historia de usuario
-- Verificar el la historia de usuario
-- Verificar el la historia de usuario
+- Verificar la historia de usuario CRUD Usuarios [HU1]()
+- Verificar la historia de usuario Asignación ID único [HU2]()
+- Verificar la historia de usuario Iniciar sesión en la aplicación [HU3]()
+- Verificar la historia de usuario Imágenes de los puntos de acopio [HU4]()
+- Verificar la historia de usuario Visualizar proyectos actuales [HU5]()
+- Verificar la historia de usuario Visualizar información sobre la fundación [HU6]()
+- Verificar la historia de usuario Conocer como se hacen los ecoladrillos [HU7]()
+- Verificar la historia de usuario Mapa de puntos de acopio más cercanos [HU8]()
+- Verificar la historia de usuario Indicaciones de como llegar al punto de acopio más cercano [HU9]()
+- Verificar la historia de usuario Registrar la cantidad y peso de las botellas de amor entregadas [HU10]()
+- Verificar la historia de usuario Solicitar el ID único del usuario para el registro [HU11]()
+- Verificar la historia de usuario CRUD puntos de acopio [HU12]()
+- Verificar la historia de usuario Visualizar aporte de huella de carbono [HU13]()
+- Verificar la historia de usuario Visualizar los usuarios que más aportan a la fundación [HU14]()
+- Verificar la historia de usuario Agendar cita para la recolección [HU15]()
+- Verificar la historia de usuario Aporte posible del usuario a futuro [HU16]()
+- Verificar la historia de usuario Usuarios que más aportarán a futuro [HU17]()
+- Verificar la historia de usuario CRUD proyectos [HU18]()
+- Verificar la historia de usuario Cantidad de organizaciones vinculadas a futuro [HU19]()
+- Verificar la historia de usuario CRUD administradores [HU20]()
+- Verificar la historia de usuario Asignación de cuentas a operadores de recolección [HU21]()
+- Verificar la historia de usuario Inicio de sesión para operadores de recolección [HU22]
+- Verificar la historia de usuario Gestión y creación de retos para los usuarios [HU23]()
+- Verificar la historia de usuario Visualización de retos [HU24]()
+
+Pruebas de interfaz de usuario
+- Verificar que que cada historia de usuario se entienda fácilmente
+- Verificar que todas las pantallas funcionen correctamente
+- Verificar todas las historias de usuario
+
+Pruebas de desarrollo
+- Documento de Visión, Producto: "Un diseño familiar para todos los usuarios"
+- Documento de Visión, Producto: "Aplicación de fácil uso para los usuarios"
+- Documento de Visión, Producto: "Fácil inscripción para las instituciones y/u organizaciones"
 <br>
 <br>
 ## Sección 3. Estrategia de prueba
-
+<br>
+En esta sección se presenta el enfoque/criterios que vamos a tener para probar el sistema de software. Aquí se define como se harán las pruebas.
 ### 3.1 Tipos de pruebas y técnicas
+#### 3.1.1 Pruebas de integridad de los datos
+- Objetivo: probar que el acceso a la base de datos sea el correcto
+- Técnicas: probar cada método de invocación a la base de datos con dato válidos e inválidos para asegurar que el resultado sea el correcto
+- Criterios de finalización: todos los métodos y procedimientos funcionan como estaban establecidos y sin errores
+- Consideraciones: se deben invocar los métodos manualmente y se debería utilizar una base de datos de tamaño pequeño para una correcta visualización de los resultados.
+
+####3.1.2 Pruebas de funcionalidad
+Estas pruebas se enfocan en cualquier requisito, historia de usuario o regla de negocio. El objetivo es verificar el correcto funcionamiento de las reglas de negocio. Se van a revisar tanto la interfaces de usuario como sus respectivos resultados.
+
+- Objetivo: verificar la correcta navegación entre pantallas, procesamiento de datos y su recuperación
+- Técnicas: ejecutar cada historia de usuario o flujo de datos para evaluar su funcionamiento, el retorno de datos adecuados y las reglas de negocio aplicadas
+- Criterios de finalización: todas las pruebas definidas se aplicaron y se identificaron los errores
+- Consideraciones: ninguna
+
+####3.1.3 Pruebas de interfaz de usuario
 ### 3.2 Herramientas
 
 
