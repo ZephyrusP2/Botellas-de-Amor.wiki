@@ -163,9 +163,17 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 
 **_[Backlog](https://github.com/orgs/ZephyrusP2/projects/2/views/1)_**
 
+<p align="center">
+<img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/556cfbf7-a581-4f28-9952-805721bc4cc7)">
+</p>
+
 ## Sección 4. Sprint Backlog
 
 **_[Backlog Sprint 1](https://github.com/orgs/ZephyrusP2/projects/2/views/4)_**
+
+<p align="center">
+<img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140736786/559f0929-0c46-49fd-8d41-4264d001814a)">
+</p>
 
 ## Sección 5. Prototipos Iniciales
 
