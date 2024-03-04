@@ -270,3 +270,69 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 ### ¿Qué aprendimos?
 
 ### ¿Qué deberíamos hacer diferente la próxima vez?
+
+
+
+
+<br><br>
+## Semana 7
+
+**Manuel Arango Gómez**
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en el documento de entrega de Definición del Producto  |
+| ¿Qué harás esta semana?   |  Finalizare el documento de entrega de Definición del Producto |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+***
+
+**Nicolas Tovar Almanza**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en la realización de los Mockups  |
+| ¿Qué harás esta semana?   |  Finalizare el diseño de los Mockups  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+
+***
+
+**David Gonzalez Tamayo**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en el documento de entrega de Plan de Pruebas   |
+| ¿Qué harás esta semana?   | Finalizare la entrega del documento de Plan de Prueba |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+***
+
+**Miguel Jaramillo Arenas**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en la realización de los Mockups  |
+| ¿Qué harás esta semana?   |  Finalizare el diseño de los Mockups  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+
+***
+
+**Miguel Sosa Villegas**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en la realización de la entrega del documento de Base de Arquitectura  |
+| ¿Qué harás esta semana?   |  Finalizare el documento de entrega de Base de Arquitectura |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+
+
+***
+
+**Sergio Cordoba**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Avance en el documento de entrega de Plan de Pruebas   |
+| ¿Qué harás esta semana?   | Finalizare la entrega del documento de Plan de Prueba |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
