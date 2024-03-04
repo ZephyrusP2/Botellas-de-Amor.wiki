@@ -280,9 +280,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 **Manuel Arango Gómez**
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |  Avance en el documento de entrega de Definición del Producto  |
-| ¿Qué harás esta semana?   |  Finalizare el documento de entrega de Definición del Producto |
-| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+| ¿Qué hiciste la semana pasada?   |   |
+| ¿Qué harás esta semana?   |  |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 ***
 
@@ -290,9 +290,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |  Avance en la realización de los Mockups  |
-| ¿Qué harás esta semana?   |  Finalizare el diseño de los Mockups  |
-| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+| ¿Qué hiciste la semana pasada?   |   |
+| ¿Qué harás esta semana?   |   |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 
 ***
@@ -301,9 +301,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |  Avance en el documento de entrega de Plan de Pruebas   |
-| ¿Qué harás esta semana?   | Finalizare la entrega del documento de Plan de Prueba |
-| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+| ¿Qué hiciste la semana pasada?   |     |
+| ¿Qué harás esta semana?   |  |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 ***
 
@@ -311,9 +311,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |  Avance en la realización de los Mockups  |
-| ¿Qué harás esta semana?   |  Finalizare el diseño de los Mockups  |
-| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+| ¿Qué hiciste la semana pasada?   |   |
+| ¿Qué harás esta semana?   |   |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 
 ***
@@ -322,9 +322,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |  Avance en la realización de la entrega del documento de Base de Arquitectura  |
-| ¿Qué harás esta semana?   |  Finalizare el documento de entrega de Base de Arquitectura |
-| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+| ¿Qué hiciste la semana pasada?   |    |
+| ¿Qué harás esta semana?   |   |
+| ¿Tienes algún obstáculo en el camino?    |  |
 
 
 ***
@@ -333,6 +333,6 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |  Avance en el documento de entrega de Plan de Pruebas   |
-| ¿Qué harás esta semana?   | Finalizare la entrega del documento de Plan de Prueba |
-| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
+| ¿Qué hiciste la semana pasada?   |    |
+| ¿Qué harás esta semana?   |  |
+| ¿Tienes algún obstáculo en el camino?    |  |
