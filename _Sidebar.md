@@ -20,3 +20,7 @@
 * **[Reglas de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reglas-de-programaci%C3%B3n)**
 * **[Guía de estilo de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)**
 * **[Reuniones semanales](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Weekly)**
+* **[Documentación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Documentaci%C3%B3n)**
+    * **[Backend](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Backend)**
+    * **[Admin](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Admin)**
+    * **[App](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/App)**
