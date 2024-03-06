@@ -103,6 +103,12 @@ Para asignar una rama a una *issue*, sigue estos pasos:
 - Los nombres de las clases deben estar en PascalCase, como por ejemplo, `class ProjectManager`.
 - Los nombres de las funciones deben estar en camelCase, por ejemplo, `function showBottle()`.
 - Se debe utilizar Bootstrap para que la aplicación sea responsive.
+- Las funciones deben ser tipo felcha, como por ejemplo
+  ```js
+  login = async (userData) => {
+    ...
+  };
+  ```
 
 ### Reglas para los componentes
 
@@ -130,6 +136,12 @@ Para asignar una rama a una *issue*, sigue estos pasos:
 - Los nombres de las clases deben estar en PascalCase, como por ejemplo, `class ProjectManager`.
 - Los nombres de las funciones deben estar en camelCase, por ejemplo, `function showBottle()`.
 - Para la conexión con la api se debe usar la librería axios.
+- Las funciones deben ser tipo felcha, como por ejemplo
+  ```js
+  login = async (userData) => {
+    ...
+  };
+  ```
 
 ### Reglas para los componentes
 
