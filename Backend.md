@@ -1,10 +1,6 @@
-## Rutas
+## Endpoints
 
-## Usuarios
-
-Las rutas para el manejo de usuarios son las siguientes:
-
-#### Registro del Usuario
+### Registro del Usuario
 
 **Endpoint:** `api/accounts/user/signup`
 
@@ -19,7 +15,7 @@ Esta ruta se encarga de gestionar todo el proceso de inicio de sesión. Se deben
 
 La respuesta de esta ruta es un token, el cual se asigna al usuario y le permite llevar a cabo acciones en la plataforma.
 
-#### Inicio de sesión del Usuario
+### Inicio de sesión del Usuario
 
 **Endpoint:** `api/accounts/user/login`
 
@@ -30,7 +26,7 @@ Esta ruta se encarga de gestionar todo el proceso de registro. Se deben enviar l
 
 La respuesta de esta ruta es un token, el cual se asigna al usuario y le permite llevar a cabo acciones en la plataforma.
 
-#### CRUD del Usuario
+### CRUD del Usuario
 
 **Endpoint:** `api/accounts/user/<id>`
 
@@ -42,7 +38,7 @@ Esta ruta se encarga de gestionar todo el proceso de CRUD de un usuario en espec
 
 La respuesta de esta ruta es un objeto JSON con la información del usuario.
 
-#### Listar los Usuarios
+### Listar los Usuarios
 
 **Endpoint:** `api/accounts/user/all`
 
