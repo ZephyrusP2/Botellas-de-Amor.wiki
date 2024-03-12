@@ -9,10 +9,7 @@ Botellas de amor es una fundación, dedicada a la transformación de plásticos 
 Actualmente, dicha fundación cuenta con una página web (https://botellasdeamor.org/) donde se encuentra toda la información sobre ellos. Sin embargo, enfrentan un problema significativo: la mayoría de los usuarios no saben cómo llenar una botella de amor ni de qué manera pueden contribuir a esta noble causa. Además, carecen de conocimiento sobre los puntos de acopio disponibles para llevar sus botellas y desconocen los proyectos en los cuales Botellas de Amor está trabajando actualmente. Esta falta de información provoca que las personas se desmotiven y dejen de contribuir.
 Adicionalmente, Botellas de Amor se enfrenta a desafíos en la gestión de datos relacionados con las personas u organizaciones que los apoyan. El problema radica en que deben de tener un manejo de la información sobre las organizaciones y usuarios los cuales están vinculados.
 
-
 Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplicación móvil la cual estar diseñada para inspirar, informar y facilitar la participación activa en la iniciativa de aprovechar las botellas y envolturas plásticas para la producción de eco ladrillos. Esta aplicación tiene como objetivo dar a conocer a todos los usuarios la manera en la que pueden impactar en un acto de amor por el ambiente. Con esta aplicación buscamos que todos los usuarios aparte de que conozcan la fundación también logren de una manera más sencilla informarse sobre cómo pueden aportar con sus eco ladrillos y ver cuáles son los proyectos en los que se están trabajando actualmente La aplicación también proporcionará un mapa que muestra los puntos de acopio más cercanos a la ubicación actual del usuario, permitiéndoles seleccionar uno y recibir indicaciones para llegar. También, se busca generar un interés especial en cada uno de los usuarios al revelar la huella de carbono en la que han aportado hasta el momento. Esta se manejará como un puntaje el cual aumentara a medida que contribuyan con sus botellas de amor, y de esta manera se brindara la posibilidad de visualizar quienes son las personas y organizaciones que lideran en donaciones de botellas de amor hasta la fecha.
-
-<br>
 
 ### 1.2  Personas y roles del proyecto
 
@@ -34,23 +31,17 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 **Usuario Individual o Grupo Familiar**
 * Deberán de registrarse a la aplicación, donde se les pedirán unos datos personales y se les asignaran id único, luego del registro podrán ver: la información a cerca de la fundación, videos donde se explicara el proceso de realización de los Ecoladrillos, tendrán acceso a un mapa donde se mostraran los puntos de acopio mas cercanos a su ubicación actual según el tipo de usuario, abra apartados donde lograran ver su puntaje que se relaciona con la huella de carbono que llevan hasta el momento, con la posibilidad de ver el ranking de los usuarios individuales, familias y organizaciones que mas han aportado con sus donaciones. Si el usuario es una organización, la aplicación le permitirá agendar una fecha de recolección de las botellas. Por ultimo se les mostrara la proyección de cuál sería su apoyo a la huella de carbono según el año que el usuario elija.
 
-
 **Operadores de recolección**
 * Se les asignara un usuario y una contraseña la cual será entregada por un administrador, permitiéndoles tener acceso a una pagina web, donde deberán pedirle al usuario el id único el cual fue generado posterior al registro, para luego asignar la cantidad o peso de las botellas entregadas por el usuario.
 
-
 **Administradores**
 * Contaran con una pagina web, donde tendrán la posibilidad de agregar nuevos operadores de recolección, podrán ver la información de cada operador, agregar o eliminar puntos de acopio o proyectos, ver una proyección a futuro del numero de colaboradores que tendrá al final del año o el numero de botellas que se pueden llegar a recolectar en una fecha asignada.
-
-<br>
 
 ### 1.4  Descripción del proceso de interacción
 
 <p align="center">
   <img src="https://github.com/msosav/Botellas-de-Amor/assets/140736786/36bb0461-9c66-44db-960d-9feafee153fb" />
 </p>
-
-<br>
 
 ### 1.5  Glosario de Términos
 
@@ -84,9 +75,6 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 
 * **_Proyecciones:_** Estimaciones futuras basadas en datos actuales, utilizadas para prever el rendimiento o resultados futuros, como el número de colaboradores al final del año o la cantidad de botellas que se pueden recolectar en una fecha determinada.
 
-<br>
-<br>
-
 ## Sección 2. Determinación de necesidades
 
 <div align="center">
@@ -115,11 +103,7 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 
 </div>
 
-<br>
-
 ### Sección 2.2  Exploración de antecedentes y aplicaciones similares
-
-<br>
 
 * _**[Recycle!](https://play.google.com/store/apps/details?id=mobi.inthepocket.fostplus.recyclage&hl=en)**_
 
@@ -140,9 +124,6 @@ Para abordar esta problemática, el equipo Zephyrus busca desarrollar una aplica
 **_Descripción:_** ¡La app de reciclaje que PREMIA por reciclar! Localiza tu contenedor amarillo de RECICLOS más cercano y acumula puntos al reciclar. ¡Consigue fantásticos regalos y gana premios mientras colaboras con el medioambiente!.
 
 **_Factor diferencial:_** La aplicación Botellas de Amor, contara con un elemento visual, el cual se encargara de mostrarle al usuario no solo por medio de números si no también por medio de imagen, una proporción de la cantidad que ha aportado a la huella de plástico, logrando incentivar de una mejor manera a los usuarios. Además se contara con una analítica de datos mucho mas robusta, la cual permitirá mantener informado al usuario sobre su aporte y se mostraran proyecciones de este mismo.
-
-
-<br>
 
 * **_[IRECYCLE](https://play.google.com/store/apps/details?id=test.IRECYCLE&hl=es_419&gl=US)_**
 
