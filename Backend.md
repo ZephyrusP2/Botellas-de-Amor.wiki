@@ -19,12 +19,23 @@ La respuesta de esta ruta es un token, el cual se asigna al usuario y le permite
 
 **Endpoint:** `api/accounts/user/login`
 
-Esta ruta se encarga de gestionar todo el proceso de registro. Se deben enviar los siguientes datos mediante un objeto JSON:
+Esta ruta se encarga de gestionar todo el proceso de inicio de sesión. Se deben enviar los siguientes datos mediante un objeto JSON:
 
 - `email`: Correo electrónico del usuario.
 - `password`: Contraseña del usuario.
 
 La respuesta de esta ruta es un token, el cual se asigna al usuario y le permite llevar a cabo acciones en la plataforma.
+
+### Inicio de sesión del Administrador
+
+**Endpoint:** `api/accounts/admin/login`
+
+Esta ruta se encarga de gestionar todo el proceso de inicio de sesión. Se deben enviar los siguientes datos mediante un objeto JSON:
+
+- `email`: Correo electrónico del administrador.
+- `password`: Contraseña del administrador.
+
+La respuesta de esta ruta es un token, el cual se asigna al administrador y le permite llevar a cabo acciones en la plataforma.
 
 ### CRUD del Usuario
 
