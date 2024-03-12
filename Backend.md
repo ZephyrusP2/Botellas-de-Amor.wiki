@@ -2,13 +2,13 @@
 
 ### Registro del Usuario
 
-**Endpoint:** `api/accounts/user/signup`
+**Endpoint:** `api/accounts/user/register`
 
 Esta ruta se encarga de gestionar todo el proceso de inicio de sesión. Se deben enviar los siguientes datos mediante un objeto JSON:
 
 - `name`: Nombre del usuario.
 - `last_name`: Apellido del usuario.
-- `birth_date`: Fecha de nacimiento del usuario.
+- `birth_date`: Fecha de nacimiento del usuario (es con el formato YYYY/MM/DD).
 - `gender`: Género del usuario.
 - `email`: Correo electrónico del usuario.
 - `password`: Contraseña del usuario.
