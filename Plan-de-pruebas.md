@@ -26,30 +26,30 @@ La lista enunciada a continuación, muestra los elementos que van a ser parte de
 - Verificar que la lectura de los datos sea correcta
 
 **Pruebas de funcionalidad**
-- Verificar la historia de usuario CRUD Usuarios [HU1]()
-- Verificar la historia de usuario Asignación ID único [HU2]()
-- Verificar la historia de usuario Iniciar sesión en la aplicación [HU3]()
-- Verificar la historia de usuario Imágenes de los puntos de acopio [HU4]()
-- Verificar la historia de usuario Visualizar proyectos actuales [HU5]()
-- Verificar la historia de usuario Visualizar información sobre la fundación [HU6]()
-- Verificar la historia de usuario Conocer como se hacen los ecoladrillos [HU7]()
-- Verificar la historia de usuario Mapa de puntos de acopio más cercanos [HU8]()
-- Verificar la historia de usuario Indicaciones de como llegar al punto de acopio más cercano [HU9]()
-- Verificar la historia de usuario Registrar la cantidad y peso de las botellas de amor entregadas [HU10]()
-- Verificar la historia de usuario Solicitar el ID único del usuario para el registro [HU11]()
-- Verificar la historia de usuario CRUD puntos de acopio [HU12]()
-- Verificar la historia de usuario Visualizar aporte de huella de carbono [HU13]()
-- Verificar la historia de usuario Visualizar los usuarios que más aportan a la fundación [HU14]()
-- Verificar la historia de usuario Agendar cita para la recolección [HU15]()
-- Verificar la historia de usuario Aporte posible del usuario a futuro [HU16]()
-- Verificar la historia de usuario Usuarios que más aportarán a futuro [HU17]()
-- Verificar la historia de usuario CRUD proyectos [HU18]()
-- Verificar la historia de usuario Cantidad de organizaciones vinculadas a futuro [HU19]()
-- Verificar la historia de usuario CRUD administradores [HU20]()
-- Verificar la historia de usuario Asignación de cuentas a operadores de recolección [HU21]()
-- Verificar la historia de usuario Inicio de sesión para operadores de recolección [HU22]
-- Verificar la historia de usuario Gestión y creación de retos para los usuarios [HU23]()
-- Verificar la historia de usuario Visualización de retos [HU24]()
+- Verificar [HU1: Yo como usuario quiero poder registrarme e iniciar sesión en la aplicación](../../issues/10)
+- Verificar [HU2: Yo como usuario deseo interactuar con la botella de la aplicación](../../issues/12)
+- Verificar [HU3: Yo como administrador deseo poder iniciar sesión en el sistema](../../issues/49)
+- Verificar [HU4: Yo como usuario deseo ver imágenes de los puntos de acopio](../../issues/11)
+- Verificar [HU5: Yo como usuario deseo visualizar Proyectos Actuales](../../issues/15)
+- Verificar [HU6: Yo como usuario deseo visualizar Información sobre la fundación](../../issues/14)
+- Verificar [HU7: Yo como usuario deseo conocer como se hacen los Ecoladrillos](../../issues/16)
+- Verificar [HU8: Yo como usuario deseo ver un mapa de los Puntos de Acopio mas cercanos](../../issues/17)
+- Verificar [HU9: Yo como usuario deseo tener Indicaciones de como llegar al Punto de Acopio](../../issues/18)
+- Verificar [HU10: Yo como Operador de recolección deseo registrar la cantidad y el peso de las botellas entregadas por un usuario](../../issues/19)
+- Verificar [HU11: Yo como usuario deseo poder ver cuales son los retos asignados que tengo](../../issues/20)
+- Verificar [HU12: Yo como administrador deseo crear, actualizar, visualizar y eliminar puntos de acopio](../../issues/21)
+- Verificar [HU13: Yo como usuario deseo ver cual es mi aporte a la huella de carbono](../../issues/22)
+- Verificar [HU14: Yo como usuario y administrador deseo visualizar los usuarios que mas aportan en la fundación](../../issues/23)
+- Verificar [HU15: Yo como organización deseo agendar citas de recolección](../../issues/24)
+- Verificar [HU16: Yo como usuario deseo ver los aportes posibles a futuro](../../issues/25)
+- Verificar [HU17: Yo como usuario o administrador deseo poder ver cuales son las personas y organizaciones que mas aportaran a futuro](../../issues/26)
+- Verificar [HU18: Yo como administrador deseo conocer la cantidad de Organizaciones vinculadas a futuro](../../issues/28)
+- Verificar [HU19: Yo como administrador deseo crear, actualizar, visualizar y eliminar proyectos](../../issues/27)
+- Verificar [HU20: Yo como administrador deseo poder gestionar los demás administradores dentro del sistema](../../issues/29)
+- Verificar [HU21: Yo como Operador de recolección deseo conocer vía correo mis credenciales asignadas](../../issues/30)
+- Verificar [HU22: Yo como Operador de recolección deseo iniciar sesión en el sistema](../../issues/31)
+- Verificar [HU23: Yo como administrador deseo añadir y eliminar retos para los usuarios](../../issues/32)
+- Verificar [HU24: Yo como usuario deseo editar o eliminar mi cuenta](../../issues/51)
 
 **Pruebas de interfaz de usuario**
 - Verificar que que cada historia de usuario se entienda fácilmente
@@ -103,38 +103,56 @@ El objetivo es medir los tiempos de respuesta de la aplicación, asegurarse que 
 
 ### 3.2 Herramientas
 
+<div align="center">
+
 | Tipo de prueba | Herramienta |
 |---------------------------------|--------------------|
-| Microsoft Project | Gestión del proyecto |
-| Herramienta DBMS | Oracle |
+| Gestión del proyecto | GitHub Projects |
+| Herramienta DBMS | MySQLite3 |
 | Interfaz de usuario | Test Complete |
 | Funcionales | JUnit y Optimize it |
 | Rendimiento | Test Load |
+
+</div>
 
 ## Sección 4. Recursos
 
 ### 4.1 Recursos hardware
 
+<div align="center">
+
 | Recurso | Cantidad | Nombre y tipo |
 |---------|----------|---------------|
 | PC | 1 | Diseño y ejecución de las pruebas |
 
+</div>
+
 ### 4.2 Recursos software
+
+<div align="center">
 
 | Nombre del elemento software | Tipo y otras notas |
 |---------------------------------|--------------------|
 | Visual Studio Code | Desarrollo del proyecto |
-| Microsoft Project | Gestión del proyecto |
-| Oracle | Herramienta DBMS |
+| GitHub Projects | Gestión del proyecto |
+| MySQLite3 | Herramienta DBMS |
 | Test Complete | Interfaz de usuario |
 | JUnit y Optimize it | Funcionales |
 | Test Load | Rendimiento |
 
+</div>
+
 ### 4.3 Herramientas de soporte
+
 Ninguna
+
 ### 4.4 Configuración de entornos de prueba
+
 Ninguna
+
 ### 4.5 Recursos Humanos
+
+<div align="center">
 
 | Rol | Mínimos Recursos Recomendados | Responsabilidades específicas o comentarios |
 |-----|-------------------------------|---------------------------------------------|
@@ -144,7 +162,11 @@ Ninguna
 | SCRUM Master | 1 | Hace la división de tareas del proyecto |
 | Diseñador UX | 1 | Se encarga de realizar prototipos, mockups o interfaces de la aplicación |
 
+</div>
+
 ## Sección 5. Actividades de Pruebas
+
+<div align="center">
 
 | Actividad | Esfuerzo (p/d) | Fecha de comienzo | Fecha de finalización |
 |-----------|----------------|-------------------|-----------------------|
@@ -154,7 +176,11 @@ Ninguna
 | Ejecución de la prueba | | 1 de junio | 15 de junio |
 | Evaluación de la prueba | | 3 de junio | 17 de junio |
 
+</div>
+
 ## Sección 6. Resultados de las Pruebas
+
+<div align="center">
 
 | Documento de desarrollo de software | Desarrollador | Revisión | Fecha |
 |-----------|----------------|-------------------|-----------------------|
@@ -162,6 +188,8 @@ Ninguna
 | Casos de prueba | | | 25 de mayo |
 | Informe de evaluación de pruebas | | | 20 de junio
 | Modelo de prueba | | | 16 de junio |
+
+</div>
 
 ## Sección 7. Tareas de la etapa de prueba
 
