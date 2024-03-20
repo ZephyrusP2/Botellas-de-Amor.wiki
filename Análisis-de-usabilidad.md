@@ -7,7 +7,7 @@ En la siguiente imagen podemos observar una imagen de la página principal del m
 ![image](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85334763/d0d7d47f-0897-4007-996a-dbde3e50d267)
 
 ## 2. Consistencia entre el sistema y el mundo real.
-En las siguientes dos imágenes (la primera del mockup y la segunda de "¿Donde recicle?"), se puede ver como ambas aplicaciones usan el estándar de mapas de la vida real lo que hace mas fácil para el usuario entender por intuición como funciona el mapa, como de si hay 
+En las siguientes dos imágenes (la primera del mockup y la segunda de "¿Donde recicle?"), se puede ver como ambas aplicaciones tienen un mapa en su aplicación que se asemeja a los mapas que vemos en la vida real. Además de utilizar la convención del símbolo que vemos para representar a nuestro destino.
 
 ![image](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85334763/0aa1d20f-1226-41de-9616-8b006b0591c2)
 
