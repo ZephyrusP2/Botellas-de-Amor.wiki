@@ -13,3 +13,14 @@ En las siguientes dos imágenes (la primera del mockup y la segunda de "¿Donde 
 
 ![WhatsApp Image 2024-03-20 at 14 20 13_44029772](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85334763/15de878d-b657-42b4-aa8e-35ba7fc572c8)
 
+## 3. Control y libertad del usuario.
+La primera imagen es de "RecycleCoach". En este ejemplo podemos observar como esta aplicación le permite al usuario cancelar la acción de editar su perfil. 
+Mientras que en la segunda imagen de "ReciApp" pasa es lo contrario, el usuario al tocar el botón de cerrar sesión no se le da un aviso o advertencia para cancelar la acción, sino que directamente lo saca de la sesión.
+
+![WhatsApp Image 2024-03-20 at 14 50 09_75396c03](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85334763/1e7171b6-f615-4d1f-bee4-db51fed7e857)
+
+![WhatsApp Image 2024-03-20 at 14 56 15_f787d978](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85334763/f4618e10-8fc1-436c-a8d0-e190d2edc768)
+
+## 4. Consistencia y estándares.
+
+
