@@ -21,11 +21,11 @@ Se utilizarán los siguientes verbos para describir la acción:
 
 ### Reglas para las Ramas
 
-Cada *issue* debe tener asignada una rama con la siguiente estructura en inglés: `[Tipo]/[Descripción]`, como por ejemplo, `feature/admin-crud` o `task/edit-project`.
+Cada *issue* debe tener asignada una rama con la siguiente estructura en inglés: `[Tipo]/[Descripción]`, como por ejemplo, `us/admin-crud` o `task/edit-project`.
 
 Los tipos de ramas son:
 
-- **feature:** Asociada a una historia de usuario. Ejemplo: `feature/agendar-recoleccion`.
+- **us:** Asociada a una historia de usuario. Ejemplo: `us/agendar-recoleccion`.
 - **task:** Asociada a una tarea específica dentro de una historia de usuario. Ejemplo: `task/vista-agendar-recoleccion`.
 
 Para asignar una rama a una *issue*, sigue estos pasos:
@@ -42,7 +42,7 @@ Para asignar una rama a una *issue*, sigue estos pasos:
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/619671b9-04de-435d-b7f9-832c9a25683b" />
 </p>
 
-3. Si es una `feature`, configura la rama para que se derive de la rama principal (*main*) y crea la rama para comenzar a trabajar en la historia de usuario.
+3. Si es una `us`, configura la rama para que se derive de la rama principal (*main*) y crea la rama para comenzar a trabajar en la historia de usuario.
 
 <p align="center">
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/1956bfa9-a412-48e3-95a0-b4f85c391dfa" />
