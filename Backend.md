@@ -1,3 +1,7 @@
+## Diagrama de Arquitectura
+
+![BdA_DA drawio](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/9b202ffd-8a19-46fb-8ed9-18ead2182d1f)
+
 ## Endpoints
 
 ### Registro del Usuario
