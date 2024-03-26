@@ -41,6 +41,17 @@ Esta ruta se encarga de gestionar todo el proceso de inicio de sesión. Se deben
 
 La respuesta de esta ruta es un token, el cual se asigna al administrador y le permite llevar a cabo acciones en la plataforma.
 
+### Inicio de sesión del Operador
+
+**Endpoint:** `api/accounts/operator/login`
+
+Esta ruta se encarga de gestionar todo el proceso de inicio de sesión. Se deben enviar los siguientes datos mediante un objeto JSON:
+
+- `email`: Correo electrónico del operador.
+- `password`: Contraseña del operador.
+
+La respuesta de esta ruta es un token, el cual se asigna al operador y le permite llevar a cabo acciones en la plataforma.
+
 ### CRUD del Usuario
 
 **Endpoint:** `api/accounts/user/<id>`
