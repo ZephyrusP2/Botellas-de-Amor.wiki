@@ -291,10 +291,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   | Finalice el diseño de los Mockups  |
-| ¿Qué harás esta semana?   |   |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
+| ¿Qué hiciste la semana pasada?   |   Aprender react native |
+| ¿Qué harás esta semana?   | Interfaz de Login de los usuarios  |
+| ¿Tienes algún obstáculo en el camino?    | No  |
 
 ***
 
@@ -355,9 +354,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   | Finalice el diseño de los Mockups  |
-| ¿Qué harás esta semana?   |   |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué hiciste la semana pasada?   |  Interfaz de Login de los usuarios  |
+| ¿Qué harás esta semana?   | Interfaz de Registro de los usuarios   |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
 
 
 ***
@@ -416,14 +415,11 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 ***
 
-**Nicolas Tovar Almanza**
-
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   | Finalice el diseño de los Mockups  |
-| ¿Qué harás esta semana?   |   |
-| ¿Tienes algún obstáculo en el camino?    |  |
-
+| ¿Qué hiciste la semana pasada?   |   Interfaz de Registro de los usuarios  |
+| ¿Qué harás esta semana?   |  Usar Navigate de las distintas pages de la app  |
+| ¿Tienes algún obstáculo en el camino?    |  Ninguno |
 
 ***
 
