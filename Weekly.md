@@ -280,9 +280,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 **Manuel Arango Gómez**
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |   |
-| ¿Qué harás esta semana?   |  |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué hiciste la semana pasada?   | Finalice el documento de entrega de Definición del Producto |
+| ¿Qué harás esta semana?   | Comenzare a repartir las tareas de cada integrante y empezare a realizar mis historias de usuario |
+| ¿Tienes algún obstáculo en el camino?    | Ninguno |
 
 ***
 
@@ -290,7 +290,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |   |
+| ¿Qué hiciste la semana pasada?   | Finalice el diseño de los Mockups  |
 | ¿Qué harás esta semana?   |   |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
@@ -301,7 +301,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |     |
+| ¿Qué hiciste la semana pasada?   |  Finalice la entrega del documento de Plan de Prueba   |
 | ¿Qué harás esta semana?   |  |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
@@ -311,7 +311,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |   |
+| ¿Qué hiciste la semana pasada?   | Finalizare el diseño de los Mockups  |
 | ¿Qué harás esta semana?   |   |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
@@ -322,7 +322,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |    |
+| ¿Qué hiciste la semana pasada?   |  Finalice el documento de entrega de Base de Arquitectura  |
 | ¿Qué harás esta semana?   |   |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
@@ -333,6 +333,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |    |
+| ¿Qué hiciste la semana pasada?   |  Finalice la entrega del documento de Plan de Prueba  |
 | ¿Qué harás esta semana?   |  |
 | ¿Tienes algún obstáculo en el camino?    |  |
+
