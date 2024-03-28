@@ -271,10 +271,11 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 ### ¿Qué deberíamos hacer diferente la próxima vez?
 
-
-
-
 <br><br>
+
+# Sprint 1 📅
+
+
 ## Semana 7
 
 **Manuel Arango Gómez**
