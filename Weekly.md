@@ -312,8 +312,8 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 | Preguntas | Respuestas |
 |-----------|-----------|
 | ¿Qué hiciste la semana pasada?   | Finalizare el diseño de los Mockups  |
-| ¿Qué harás esta semana?   |   |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué harás esta semana?   | Investigar más acerca de react |
+| ¿Tienes algún obstáculo en el camino?    | No |
 
 
 ***
@@ -322,9 +322,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |  Finalice el documento de entrega de Base de Arquitectura  |
-| ¿Qué harás esta semana?   |   |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué hiciste la semana pasada?   | Finalice el documento de entrega de Base de Arquitectura    |
+| ¿Qué harás esta semana?   |  Login y registro de usuarios |
+| ¿Tienes algún obstáculo en el camino?    | No |
 
 
 ***
@@ -337,3 +337,130 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 | ¿Qué harás esta semana?   |  |
 | ¿Tienes algún obstáculo en el camino?    |  |
 
+
+<br><br>
+## Semana 8
+
+**Manuel Arango Gómez**
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   | Repartí las tareas de cada integrante |
+| ¿Qué harás esta semana?   | Comenzare a realizar mis historias de usuario asignadas |
+| ¿Tienes algún obstáculo en el camino?    | Ninguno |
+
+***
+
+**Nicolas Tovar Almanza**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   | Finalice el diseño de los Mockups  |
+| ¿Qué harás esta semana?   |   |
+| ¿Tienes algún obstáculo en el camino?    |  |
+
+
+***
+
+**David Gonzalez Tamayo**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Finalice la entrega del documento de Plan de Prueba   |
+| ¿Qué harás esta semana?   |  |
+| ¿Tienes algún obstáculo en el camino?    |  |
+
+***
+
+**Miguel Jaramillo Arenas**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Investigar más  acerca de react |
+| ¿Qué harás esta semana?   | Hacer el login para el administrador |
+| ¿Tienes algún obstáculo en el camino?    | Falta que considere el rol del usuario |
+
+
+***
+
+**Miguel Sosa Villegas**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Login y registro de usuarios  |
+| ¿Qué harás esta semana?   |  Login y registro de administradores |
+| ¿Tienes algún obstáculo en el camino?    | Los tests unitarios no quieren funcionar |
+
+
+***
+
+**Sergio Cordoba**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Finalice la entrega del documento de Plan de Prueba  |
+| ¿Qué harás esta semana?   |  |
+| ¿Tienes algún obstáculo en el camino?    |  |
+
+
+
+<br><br>
+## Semana 9
+
+**Manuel Arango Gómez**
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Realice avances en mis historias de usuario asignadas |
+| ¿Qué harás esta semana?   | Terminare una de mis historias de usuario y comenzare con las demás |
+| ¿Tienes algún obstáculo en el camino?    | Ninguno |
+
+***
+
+**Nicolas Tovar Almanza**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   | Finalice el diseño de los Mockups  |
+| ¿Qué harás esta semana?   |   |
+| ¿Tienes algún obstáculo en el camino?    |  |
+
+
+***
+
+**David Gonzalez Tamayo**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Finalice la entrega del documento de Plan de Prueba   |
+| ¿Qué harás esta semana?   |  |
+| ¿Tienes algún obstáculo en el camino?    |  |
+
+***
+
+**Miguel Jaramillo Arenas**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   | El login para el administrador |
+| ¿Qué harás esta semana?   | Hacer el análisis de usabilidad |
+| ¿Tienes algún obstáculo en el camino?    | No | 
+
+***
+
+**Miguel Sosa Villegas**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Login y registro de administradores  |
+| ¿Qué harás esta semana?   |  Mostrar la huella de carbono y login de operadores de recolección |
+| ¿Tienes algún obstáculo en el camino?    | No sé cuanto aporta una botella a la huella de carbono |
+
+
+***
+
+**Sergio Cordoba**
+
+| Preguntas | Respuestas |
+|-----------|-----------|
+| ¿Qué hiciste la semana pasada?   |  Finalice la entrega del documento de Plan de Prueba  |
+| ¿Qué harás esta semana?   |  |
+| ¿Tienes algún obstáculo en el camino?    |  |
