@@ -41,7 +41,7 @@ Esta ruta se encarga de gestionar todo el proceso de inicio de sesión. Se deben
 - `email`: Correo electrónico del administrador u operador.
 - `password`: Contraseña del administrador u operador.
 
-La respuesta de esta ruta es un token, el cual se asigna al administrador u operador y le permite llevar a cabo acciones en la plataforma. Y el role que este tiene, que es `admin` u `operator`. 
+La respuesta de esta ruta es un token, el cual se asigna al administrador u operador y le permite llevar a cabo acciones en la plataforma. Y el role que este tiene, que es `admin` u `operator`.
 
 ### CRUD del Usuario
 
@@ -71,7 +71,7 @@ La respuesta de esta ruta es un objeto JSON con objetos JSON que contienen la in
 
 **Endpoint:** `api/disposal/site/create`
 
-Esta ruta se encarga de crear los puntos de acopio. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`.  Se deben enviar los siguientes datos mediante el método `POST`:
+Esta ruta se encarga de crear los puntos de acopio. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se deben enviar los siguientes datos mediante el método `POST`:
 
 - `image`: Path donde se encuentra la imagen.
 - `opens`: Hora de apertura. El dato se manda de la siguiente manera `HH:MM:SS` ej. `10:00:00`.
@@ -83,22 +83,22 @@ Esta ruta se encarga de crear los puntos de acopio. Solo pueden acceder a ella l
 
 **Endpoint:** `api/disposal/site/show/<id>`
 
-Esta ruta se encarga de devolver un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`.  Se debe acceder por el método `GET`.
+Esta ruta se encarga de devolver un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
 
 ### Update del punto de acopio
 
 **Endpoint:** `api/disposal/site/update/<id>`
 
-Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`.  Se debe acceder por el método `PUT`.
+Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `PUT`.
 
 ### Delete del punto de acopio
 
 **Endpoint:** `api/disposal/site/delete/<id>`
 
-Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`.  Se debe acceder por el método `DELETE`.
+Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `DELETE`.
 
 ### Listar los puntos de acopio
 
 **Endpoint:** `api/disposal/site/list`
 
-Esta ruta se encarga de devolver todos los puntos de acopio guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`.  Se debe acceder por el método `GET`.
+Esta ruta se encarga de devolver todos los puntos de acopio guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
