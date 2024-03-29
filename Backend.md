@@ -1,6 +1,14 @@
 # Diagrama de Arquitectura
 
-![BdA_DA drawio](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/9b202ffd-8a19-46fb-8ed9-18ead2182d1f)
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/f844a669-3a8f-40ee-9e92-dc0922a6464a" alt="Diagrama de arquitectura">
+</p>
+
+# Diagrama de Clases
+
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/fa3ab0fb-8129-4bf3-b9f3-3ffcf2b8dfa9" alt="Diagrama de clases">
+</p>
 
 # Endpoints
 
