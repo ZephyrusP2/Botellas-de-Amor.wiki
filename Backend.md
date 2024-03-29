@@ -1,14 +1,16 @@
-## Diagrama de Arquitectura
+# Diagrama de Arquitectura
 
 ![BdA_DA drawio](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/9b202ffd-8a19-46fb-8ed9-18ead2182d1f)
 
-## Endpoints
+# Endpoints
+
+## Usuario
 
 ### Registro del Usuario
 
 **Endpoint:** `api/accounts/user/register`
 
-Esta ruta se encarga de gestionar todo el proceso de inicio de sesión. Se deben enviar los siguientes datos mediante un objeto JSON:
+Esta ruta se encarga de gestionar todo el proceso del registro. Se deben enviar los siguientes datos mediante un objeto JSON:
 
 - `name`: Nombre del usuario.
 - `last_name`: Apellido del usuario.
@@ -62,3 +64,41 @@ Esta ruta se encarga de listar todos los usuarios guardados en el sistema. Solo 
 - **GET:** Trae toda la información de los usuarios.
 
 La respuesta de esta ruta es un objeto JSON con objetos JSON que contienen la información de cada usuario.
+
+## Puntos de acopio
+
+### Create del punto de acopio
+
+**Endpoint:** `api/disposal/site/create`
+
+Esta ruta se encarga de crear los puntos de acopio. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`.  Se deben enviar los siguientes datos mediante el método `POST`:
+
+- `image`: Path donde se encuentra la imagen.
+- `opens`: Hora de apertura. El dato se manda de la siguiente manera `HH:MM:SS` ej. `10:00:00`.
+- `closes`: Hora de cierre. El dato se manda de la siguiente manera `HH:MM:SS` ej. `17:00:00`.
+- `name`: Nombre del punto de acopio.
+- `address`: La dirección del punto de acopio.
+
+### Retreive del punto de acopio
+
+**Endpoint:** `api/disposal/site/show/<id>`
+
+Esta ruta se encarga de devolver un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`.  Se debe acceder por el método `GET`.
+
+### Update del punto de acopio
+
+**Endpoint:** `api/disposal/site/update/<id>`
+
+Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`.  Se debe acceder por el método `PUT`.
+
+### Delete del punto de acopio
+
+**Endpoint:** `api/disposal/site/delete/<id>`
+
+Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`.  Se debe acceder por el método `DELETE`.
+
+### Listar los puntos de acopio
+
+**Endpoint:** `api/disposal/site/list`
+
+Esta ruta se encarga de devolver todos los puntos de acopio guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`.  Se debe acceder por el método `GET`.
