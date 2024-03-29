@@ -1,28 +1,28 @@
-- **[Inicio](Home.md)**
-- **[Entregable 1](Entregable-1.md)**
-  - **[Definición del producto](Definición-del-producto.md)**
-    - **[Sección 1](Definición-del-producto.md#sección-1-generalidades-del-proyecto)**
-    - **[Sección 2](Definición-del-producto.md#sección-2-determinación-de-necesidades)**
-    - **[Sección 3](Definición-del-producto.md#sección-3-user-story-mapping-y-backlog-de-producto)**
-    - **[Sección 4](Definición-del-producto.md#sección-4-sprint-backlog)**
-    - **[Sección 5](Definición-del-producto.md#sección-5-prototipos-iniciales)**
-  - **[Arquitectura](Arquitectura.md)**
-    - **[Sección 1](Arquitectura.md#sección-1-alcance)**
-    - **[Sección 2](Arquitectura.md#sección-2-descripción-de-componentes)**
-  - **[Plan de pruebas](Plan-de-pruebas.md)**
-    - **[Sección 1](Plan-de-pruebas.md#sección-1-introducción)**
-    - **[Sección 2](Plan-de-pruebas.md#sección-2-requerimientos-de-las-pruebas)**
-    - **[Sección 3](Plan-de-pruebas.md#sección-3-estrategia-de-prueba)**
-    - **[Sección 4](Plan-de-pruebas.md#sección-4-recursos)**
-    - **[Sección 5](Plan-de-pruebas.md#sección-5-actividades-de-pruebas)**
-    - **[Sección 6](Plan-de-pruebas.md#sección-6-resultados-de-las-pruebas)**
-    - **[Sección 7](Plan-de-pruebas.md#sección-7-tareas-de-la-etapa-de-prueba)**
-  - **[Análisis de usabilidad](Análisis-de-usabilidad.md)**
-- **[Reglas de programación](Reglas-de-programación.md)**
-- **[Guía de estilo de programación](Guía-de-estilo-de-programación.md)**
-- **[Reuniones semanales](Weekly.md)**
-- **[Documentación](Documentación.md)**
-  - **[Backend](Backend.md)**
-  - **[Admin](Admin.md)**
-  - **[App](App.md)**
-  - **[Workflows](Workflows.md)**
+- **[Inicio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki)**
+- **[Entregable 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Entregable-1)**
+  - **[Definición del producto](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Definici%C3%B3n-del-producto)**
+    - **[Sección 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Definici%C3%B3n-del-producto#secci%C3%B3n-1-generalidades-del-proyecto)**
+    - **[Sección 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Definici%C3%B3n-del-producto#secci%C3%B3n-2-determinaci%C3%B3n-de-necesidades)**
+    - **[Sección 3](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Definici%C3%B3n-del-producto#secci%C3%B3n-3-user-story-mapping-y-backlog-de-producto)**
+    - **[Sección 4](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Definici%C3%B3n-del-producto#secci%C3%B3n-4-sprint-backlog)**
+    - **[Sección 5](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Definici%C3%B3n-del-producto#secci%C3%B3n-5-prototipos-iniciales)**
+  - **[Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura)**
+    - **[Sección 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura#secci%C3%B3n-1-alcance)**
+    - **[Sección 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura#secci%C3%B3n-2-descripci%C3%B3n-de-componentes)**
+  - **[Plan de pruebas](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas)**
+    - **[Sección 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-1-introducci%C3%B3n)**
+    - **[Sección 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-2-requerimientos-de-las-pruebas)**
+    - **[Sección 3](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-3-estrategia-de-prueba)**
+    - **[Sección 4](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-4-recursos)**
+    - **[Sección 5](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-5-actividades-de-pruebas)**
+    - **[Sección 6](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-6-resultados-de-las-pruebas)**
+    - **[Sección 7](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-7-tareas-de-la-etapa-de-prueba)**
+  - **[Análisis de usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/An%C3%A1lisis-de-usabilidad)**
+- **[Reglas de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reglas-de-programaci%C3%B3n)**
+- **[Guía de estilo de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)**
+- **[Reuniones semanales](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Weekly)**
+- **[Documentación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Documentaci%C3%B3n)**
+  - **[Backend](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Backend)**
+  - **[Admin](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Admin)**
+  - **[App](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/App)**
+  - **[Workflows](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Workflows)**
