@@ -61,7 +61,7 @@ jobs:
 
 ### Resultado
 
-Al hacer un `push` en la rama `main` o ejecutar manualmente el flujo de trabajo, se construirá la imagen de Docker del admin y se empujará a Docker Hub. [Aquí se explica un poco más acerca de la imagen de docker]().
+Al hacer un `push` en la rama `main` o ejecutar manualmente el flujo de trabajo, se construirá la imagen de Docker del admin y se empujará a Docker Hub. [Aquí se explica un poco más acerca de la imagen de docker](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Docker#docker-admin).
 
 ## Docker Backend
 
@@ -119,7 +119,7 @@ jobs:
 
 ### Resultado
 
-Al hacer un `push` en la rama `main` o ejecutar manualmente el flujo de trabajo, se construirá la imagen de Docker del backend y se empujará a Docker Hub. [Aquí se explica un poco más acerca de la imagen de docker](../docker/backend.md).
+Al hacer un `push` en la rama `main` o ejecutar manualmente el flujo de trabajo, se construirá la imagen de Docker del backend y se empujará a Docker Hub. [Aquí se explica un poco más acerca de la imagen de docker](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Docker#docker-backend).
 
 ## Tests Backend
 
