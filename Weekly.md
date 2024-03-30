@@ -334,8 +334,8 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 | Preguntas | Respuestas |
 |-----------|-----------|
 | ¿Qué hiciste la semana pasada?   |  Finalice la entrega del documento de Plan de Prueba  |
-| ¿Qué harás esta semana?   |  |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué harás esta semana?   | Revisar y empezar las tareas que tengo asignadas |
+| ¿Tienes algún obstáculo en el camino?    | No |
 
 
 <br><br>
@@ -397,9 +397,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |  Finalice la entrega del documento de Plan de Prueba  |
-| ¿Qué harás esta semana?   |  |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Qué hiciste la semana pasada?   |  Empecé con las tareas que tengo asignadas  |
+| ¿Qué harás esta semana?   | Avanzar con otras tareas |
+| ¿Tienes algún obstáculo en el camino?    | No |
 
 
 
@@ -458,6 +458,6 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas | Respuestas |
 |-----------|-----------|
-| ¿Qué hiciste la semana pasada?   |  Finalice la entrega del documento de Plan de Prueba  |
-| ¿Qué harás esta semana?   |  |
+| ¿Qué hiciste la semana pasada?   |  Avancé con otras tareas que tenía asignadas  |
+| ¿Qué harás esta semana?   | El CRUD de los retos y de la botella interactiva |
 | ¿Tienes algún obstáculo en el camino?    |  |
