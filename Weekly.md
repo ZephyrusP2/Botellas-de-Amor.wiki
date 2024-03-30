@@ -460,4 +460,4 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 |-----------|-----------|
 | ¿Qué hiciste la semana pasada?   |  Avancé con otras tareas que tenía asignadas  |
 | ¿Qué harás esta semana?   | El CRUD de los retos y de la botella interactiva |
-| ¿Tienes algún obstáculo en el camino?    |  |
+| ¿Tienes algún obstáculo en el camino?    | No |
