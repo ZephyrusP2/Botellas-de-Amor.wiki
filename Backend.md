@@ -23,11 +23,12 @@ Esta ruta se encarga de gestionar todo el proceso del registro. Se deben enviar 
 - `name`: Nombre del usuario.
 - `last_name`: Apellido del usuario.
 - `birth_date`: Fecha de nacimiento del usuario (es con el formato YYYY/MM/DD).
+- `location`: Ubicación del usuario.
 - `gender`: Género del usuario.
 - `email`: Correo electrónico del usuario.
 - `password`: Contraseña del usuario.
 
-La respuesta de esta ruta es un token, el cual se asigna al usuario y le permite llevar a cabo acciones en la plataforma.
+La respuesta de esta ruta es un `token`, el cual se asigna al usuario y le permite llevar a cabo acciones en la plataforma. Y el `id` del usuario.
 
 ### Inicio de sesión del Usuario
 
@@ -38,7 +39,7 @@ Esta ruta se encarga de gestionar todo el proceso de inicio de sesión. Se deben
 - `email`: Correo electrónico del usuario.
 - `password`: Contraseña del usuario.
 
-La respuesta de esta ruta es un token, el cual se asigna al usuario y le permite llevar a cabo acciones en la plataforma.
+La respuesta de esta ruta es un `token`, el cual se asigna al usuario y le permite llevar a cabo acciones en la plataforma. Y el `id` del usuario.
 
 ### Inicio de sesión de la página de administrador
 
@@ -49,23 +50,68 @@ Esta ruta se encarga de gestionar todo el proceso de inicio de sesión. Se deben
 - `email`: Correo electrónico del administrador u operador.
 - `password`: Contraseña del administrador u operador.
 
-La respuesta de esta ruta es un token, el cual se asigna al administrador u operador y le permite llevar a cabo acciones en la plataforma. Y el role que este tiene, que es `admin` u `operator`.
+La respuesta de esta ruta es un `token`, el cual se asigna al administrador u operador y le permite llevar a cabo acciones en la plataforma. Y el role que este tiene, que es `admin` u `operator`.
 
-### CRUD del Usuario
+### Crear un Usuario
 
-**Endpoint:** `api/accounts/user/<id>`
+**Endpoint:** `api/accounts/user/create`
 
-Esta ruta se encarga de gestionar todo el proceso de CRUD de un usuario en específico, solo pueden modificarlo los usuarios que tengan como `role` admin y el propio usuario. Hay tres maneras de usarlo:
+Esta ruta se encarga de crear un usuario. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se deben enviar los siguientes datos mediante el método `POST`:
 
-- `GET`: Trae toda la información del usuario.
-- `PUT`: Cambia toda la información del usuario (se debe enviar todos los campos en el objeto JSON).
-- `PATCH`: Cambia solo los campos enviados en el objeto JSON.
+- `name`: Nombre del usuario.
+- `last_name`: Apellido del usuario.
+- `birth_date`: Fecha de nacimiento del usuario (es con el formato YYYY/MM/DD).
+- `location`: Ubicación del usuario.
+- `gender`: Género del usuario.
+- `email`: Correo electrónico del usuario.
+- `password`: Contraseña del usuario.
+- `role`: Rol del usuario.
 
-La respuesta de esta ruta es un objeto JSON con la información del usuario.
+### Retreive del Usuario
+
+**Endpoint:** `api/accounts/user/show/<id>`
+
+Esta ruta se encarga de devolver un usuario en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin` o el usuario en cuestión. Se debe acceder por el método `GET`.
+
+La respuesta de esta ruta es un objeto JSON con la información del usuario. Ej:
+
+```json
+{
+  "id": 1,
+  "role": "user",
+  "name": "Juan",
+  "last_name": "Pérez",
+  "birth_date": "1999-01-01",
+  "location": "CDMX",
+  "gender": "masculino",
+  "email": "juan@perez.com"
+}
+```
+
+### Update del Usuario
+
+**Endpoint:** `api/accounts/user/update/<id>`
+
+Esta ruta se encarga de editar un usuario en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin` o el usuario en cuestión. Se deben enviar los siguientes datos mediante el método `PUT`:
+
+- `name`: Nombre del usuario.
+- `last_name`: Apellido del usuario.
+- `birth_date`: Fecha de nacimiento del usuario (es con el formato YYYY/MM/DD).
+- `location`: Ubicación del usuario.
+- `gender`: Género del usuario.
+- `email`: Correo electrónico del usuario.
+- `password`: Contraseña del usuario.
+- `role`: Rol del usuario.
+
+### Delete del Usuario
+
+**Endpoint:** `api/accounts/user/delete/<id>`
+
+Esta ruta se encarga de eliminar un usuario en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `DELETE`.
 
 ### Listar los Usuarios
 
-**Endpoint:** `api/accounts/user/all`
+**Endpoint:** `api/accounts/user/list`
 
 Esta ruta se encarga de listar todos los usuarios guardados en el sistema. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. El modo de uso es el siguiente:
 
@@ -179,3 +225,7 @@ Esta ruta se encarga de eliminar un hecho en específico. Solo pueden acceder a 
 **Endpoint:** `api/disposal/fact/list`
 
 Esta ruta se encarga de devolver todos los hechos guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
+
+```
+
+```
