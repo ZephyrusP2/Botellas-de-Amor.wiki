@@ -145,3 +145,37 @@ Esta ruta se encarga de eliminar un reto en específico. Solo pueden acceder a e
 **Endpoint:** `api/disposal/challenge/list`
 
 Esta ruta se encarga de devolver todos los retos guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
+
+## Facts (Hechos)
+
+### Create del hecho
+
+**Endpoint:** `api/disposal/fact/create`
+
+Esta ruta se encarga de crear los hechos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se deben enviar los siguientes datos mediante el método `POST`:
+
+- `message`: La explicación del hecho.
+
+### Retreive del hecho
+
+**Endpoint:** `api/disposal/fact/show/<id>`
+
+Esta ruta se encarga de devolver un hecho en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
+
+### Update del hecho
+
+**Endpoint:** `api/disposal/fact/update/<id>`
+
+Esta ruta se encarga de editar un hecho en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `PUT`.
+
+### Delete del hecho
+
+**Endpoint:** `api/disposal/fact/delete/<id>`
+
+Esta ruta se encarga de eliminar un hecho en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `DELETE`.
+
+### Listar los hechos
+
+**Endpoint:** `api/disposal/fact/list`
+
+Esta ruta se encarga de devolver todos los hechos guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
