@@ -122,26 +122,26 @@ Esta ruta se encarga de crear los retos. Solo pueden acceder a ella los usuarios
 - `challenge`: El nombre del reto que se va a crear.
 - `experience`: La cantidad de experiencia que gana el usuario con dicho reto.
 
-### Retreive del punto de acopio
+### Retreive del reto
 
-**Endpoint:** `api/disposal/site/show/<id>`
+**Endpoint:** `api/disposal/challenge/show/<id>`
 
-Esta ruta se encarga de devolver un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
+Esta ruta se encarga de devolver un reto en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
 
-### Update del punto de acopio
+### Update del reto
 
-**Endpoint:** `api/disposal/site/update/<id>`
+**Endpoint:** `api/disposal/challenge/update/<id>`
 
-Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `PUT`.
+Esta ruta se encarga de editar un reto en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `PUT`.
 
-### Delete del punto de acopio
+### Delete del reto
 
-**Endpoint:** `api/disposal/site/delete/<id>`
+**Endpoint:** `api/disposal/challenge/delete/<id>`
 
-Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `DELETE`.
+Esta ruta se encarga de eliminar un reto en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `DELETE`.
 
-### Listar los puntos de acopio
+### Listar los retos
 
-**Endpoint:** `api/disposal/site/list`
+**Endpoint:** `api/disposal/challenge/list`
 
-Esta ruta se encarga de devolver todos los puntos de acopio guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
+Esta ruta se encarga de devolver todos los retos guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
