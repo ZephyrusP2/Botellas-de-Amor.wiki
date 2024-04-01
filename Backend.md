@@ -146,7 +146,7 @@ Esta ruta se encarga de eliminar un reto en específico. Solo pueden acceder a e
 
 Esta ruta se encarga de devolver todos los retos guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
 
-## Facts (Hechos)
+## Facts (Hechos interesantes)
 
 ### Create del hecho
 
