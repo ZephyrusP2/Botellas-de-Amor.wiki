@@ -110,3 +110,38 @@ Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden a
 **Endpoint:** `api/disposal/site/list`
 
 Esta ruta se encarga de devolver todos los puntos de acopio guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
+
+## Retos
+
+### Create del reto
+
+**Endpoint:** `api/disposal/challenge/create`
+
+Esta ruta se encarga de crear los retos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se deben enviar los siguientes datos mediante el método `POST`:
+
+- `challenge`: El nombre del reto que se va a crear.
+- `experience`: La cantidad de experiencia que gana el usuario con dicho reto.
+
+### Retreive del punto de acopio
+
+**Endpoint:** `api/disposal/site/show/<id>`
+
+Esta ruta se encarga de devolver un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
+
+### Update del punto de acopio
+
+**Endpoint:** `api/disposal/site/update/<id>`
+
+Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `PUT`.
+
+### Delete del punto de acopio
+
+**Endpoint:** `api/disposal/site/delete/<id>`
+
+Esta ruta se encarga de editar un puntos de acopio en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `DELETE`.
+
+### Listar los puntos de acopio
+
+**Endpoint:** `api/disposal/site/list`
+
+Esta ruta se encarga de devolver todos los puntos de acopio guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
