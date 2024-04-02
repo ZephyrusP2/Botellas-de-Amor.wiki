@@ -100,7 +100,6 @@ Esta ruta se encarga de editar un usuario en específico. Solo pueden acceder a 
 - `location`: Ubicación del usuario.
 - `gender`: Género del usuario.
 - `email`: Correo electrónico del usuario.
-- `password`: Contraseña del usuario.
 - `role`: Rol del usuario.
 
 ### Delete del Usuario
