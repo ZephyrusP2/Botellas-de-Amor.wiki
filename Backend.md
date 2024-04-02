@@ -226,6 +226,44 @@ Esta ruta se encarga de eliminar un hecho en específico. Solo pueden acceder a 
 
 Esta ruta se encarga de devolver todos los hechos guardados en la base de datos. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`. Se debe acceder por el método `GET`.
 
+## Disposición
+
+### Create de la disposición
+
+**Endpoint:** `api/disposal/disposition/create`
+
+Esta ruta se encarga de crear las disposiciones. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin` u `operador`. Se deben enviar los siguientes datos mediante el método `POST`:
+
+- `user_id`: El id del usuario que va a realizar la disposición.
+- `site_id`: El id del punto de acopio donde se va a realizar la disposición.
+- `weight`: El peso de la disposición.
+- `bottles`: La cantidad de botellas que se van a reciclar.
+
+Ejemplo de uso:
+
+```json
+{
+  "user_id": 1,
+  "site_id": 1,
+  "weight": 10,
+  "bottles": 100
+}
 ```
 
-```
+### Retreive de la disposición
+
+**Endpoint:** `api/disposal/disposition/show/<id>`
+
+Esta ruta se encarga de devolver una disposición en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin`, `operador` o el usuario en cuestión. Se debe acceder por el método `GET`.
+
+### Update de la disposición
+
+**Endpoint:** `api/disposal/disposition/update/<id>`
+
+Esta ruta se encarga de editar una disposición en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin` u `operador`. Se debe acceder por el método `PUT`.
+
+### Delete de la disposición
+
+**Endpoint:** `api/disposal/disposition/delete/<id>`
+
+Esta ruta se encarga de eliminar una disposición en específico. Solo pueden acceder a ella los usuarios que tengan asignado el rol de `admin` u `operador`. Se debe acceder por el método `DELETE`.
