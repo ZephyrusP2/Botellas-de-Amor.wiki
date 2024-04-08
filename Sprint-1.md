@@ -215,3 +215,26 @@
 #### Estimación
 
 **Estimado:** 8
+
+### Yo como usuario deseo interactuar con la botella de la aplicación
+
+#### Criterios de aceptación
+
+| **Condición/Acción**    | **Resultado esperado**                    |
+| ----------------------- | ----------------------------------------- |
+| Cuando pulse la botella | Debo poder ver un dato curioso            |
+| Cuando gane experiencia | Debo poder ver la botella llenandose      |
+| Cuando complete un reto | Debo poder ver un mensaje de felicitación |
+
+#### Tareas
+
+- [ ] Hacer la lógica de mostrar datos curiosos
+- [ ] Hacer la lógica de llenado de la botella
+- [ ] Hacer la lógica de felicitación
+- [ ] Mostrar la botella en la pantalla de inicio
+- [ ] Mostrar el mensaje de felicitación en la pantalla de inicio
+- [ ] Mostrar el dato curioso en la pantalla de inicio
+
+#### Estimación
+
+**Estimado:** 8
