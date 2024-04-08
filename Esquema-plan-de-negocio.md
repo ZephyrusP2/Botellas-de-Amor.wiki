@@ -73,7 +73,26 @@ Largo Plazo
 
 ### 2.2 Misión y Visión:
 
+
+Nuestra misión es utilizar la tecnología como una herramienta para abordar los desafíos más apremiantes de nuestra sociedad y contribuir al cuidado del medio ambiente. Nos comprometemos a la creación de soluciones innovadoras y personalizadas que impulsen el progreso sostenible y mejoren la calidad de vida de las personas, con una convicción profunda de que cada línea de código, cada diseño y cada implementación técnica pueden ser instrumentos para un cambio positivo y duradero.
+
+Nuestra visión es ser líderes en el desarrollo de software sostenible a nivel global, reconocidos por nuestra excelencia en la creación de soluciones tecnológicas que generen un impacto positivo medible en la sociedad y el medio ambiente. Aspiramos a ser un catalizador para el cambio, inspirando a otros a adoptar prácticas responsables y sostenibles en sus operaciones y proyectos.
+
 ### 2.3 Valores:
+
+- Compromiso con la Sostenibilidad: Nos comprometemos a integrar prácticas sostenibles en cada aspecto de nuestro negocio y en el desarrollo de nuestras soluciones tecnológicas.
+
+- Innovación: Promovemos la innovación constante para abordar los desafíos actuales y futuros de manera creativa y efectiva.
+
+- Responsabilidad Social: Nos preocupamos por el bienestar de las comunidades a las que servimos y nos esforzamos por generar un impacto positivo en ellas.
+
+- Colaboración: Valoramos la colaboración y trabajamos en estrecha asociación con nuestros clientes, socios y comunidades para lograr objetivos comunes.
+
+- Excelencia: Buscamos la excelencia en todo lo que hacemos, desde el desarrollo de software hasta la atención al cliente, para garantizar la máxima calidad y satisfacción.
+
+- Ética: Operamos con integridad y ética en todas nuestras acciones, manteniendo la transparencia y el respeto en nuestras relaciones comerciales y sociales.
+
+Estos valores fundamentales guían cada paso que damos como empresa, orientándonos hacia un futuro más sostenible y próspero para todos.
 
 ## Sección 3. Análisis del Mercado
 David
