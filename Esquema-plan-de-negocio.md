@@ -2,15 +2,26 @@
 ## Sección 1. Resumen Ejecutivo
 ### 1.1 Descripción del Negocio: 
 
+Somos una empresa de desarrollo de software dedicada a encontrar soluciones innovadoras que impacten positivamente en la sociedad y el medio ambiente. Nos enfocamos en crear aplicaciones móviles y web que promuevan la sostenibilidad y el cuidado del entorno.
+
 ### 1.2 Fundadores/Equipo de Gestión:
 
 ### 1.3 Productos/Servicios:
 
+Desarrollamos aplicaciones móviles y web personalizadas para organizaciones y fundaciones sin fines de lucro que buscan crear un impacto positivo en el medio ambiente y la sociedad. Nuestros servicios incluyen diseño, desarrollo, implementación y mantenimiento de aplicaciones.
+
 ### 1.4 Mercado Objetivo:
+
+Nuestro mercado objetivo son organizaciones y fundaciones sin fines de lucro que trabajan en proyectos de sostenibilidad, reciclaje, educación ambiental y conservación del medio ambiente.
 
 ### 1.5 Competencia:
 
+Nuestros competidores incluyen otras empresas de desarrollo de software que también se enfocan en proyectos de sostenibilidad y medio ambiente. Algunos ejemplos son [Nombres de empresas competidoras] que ofrecen soluciones similares en el mercado.
+
 ### 1.6 Objetivos a Corto y Largo Plazo:
+
+Corto Plazo: Consolidarnos como líderes en el desarrollo de aplicaciones sostenibles y aumentar nuestra presencia en el mercado nacional e internacional.
+Largo Plazo: Expandir nuestra oferta de servicios y productos para abarcar nuevos sectores de impacto ambiental y social, y convertirnos en un referente en tecnología sostenible a nivel global.
 
 ## Sección 2. Descripción del Negocio
 
