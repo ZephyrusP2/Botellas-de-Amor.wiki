@@ -424,3 +424,17 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 | ¿Qué hiciste la semana pasada?        | Avancé con otras tareas que tenía asignadas      |
 | ¿Qué harás esta semana?               | El CRUD de los retos y de la botella interactiva |
 | ¿Tienes algún obstáculo en el camino? | No                                               |
+
+# Retrospectiva de Sprint 1️⃣
+
+## 1. Establecer el objetivo de la reunión
+
+## 2. Recopile comentarios del equipo
+
+### ¿Qué salió bien en el último sprint?
+
+### ¿Qué salió mal?
+
+### ¿Qué aprendimos?
+
+### ¿Qué deberíamos hacer diferente la próxima vez?
