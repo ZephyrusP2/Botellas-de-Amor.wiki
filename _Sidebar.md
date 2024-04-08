@@ -18,6 +18,8 @@
     - **[Sección 6](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-6-resultados-de-las-pruebas)**
     - **[Sección 7](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-7-tareas-de-la-etapa-de-prueba)**
   - **[Análisis de usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/An%C3%A1lisis-de-usabilidad)**
+- **[Entregable 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Entregable-2)**
+  - **[Esquema Plan De negocio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio)**
 - **[Reglas de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reglas-de-programaci%C3%B3n)**
 - **[Guía de estilo de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)**
 - **[Reuniones semanales](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Weekly)**
