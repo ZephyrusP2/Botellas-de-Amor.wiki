@@ -63,6 +63,7 @@ Nuestros competidores incluyen otras empresas de desarrollo de software que tamb
 ### 2.3 Valores:
 
 ## Sección 3. Análisis del Mercado
+David
 
 ### 3.1 Investigación de Mercado:
 
