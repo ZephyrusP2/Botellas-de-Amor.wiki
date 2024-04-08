@@ -1,0 +1,10 @@
+  - **[Esquema Plan De negocio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio)**
+    - **[Sección 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-1-resumen-ejecutivo)**
+    - **[Sección 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-2-descripción-del-negocio)**
+    - **[Sección 3](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-3-análisis-del-mercado)**
+    - **[Sección 4](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-4-producto-o-servicio)**
+    - **[Sección 5](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-5-estrategia-de-marketing-y-ventas)**
+    - **[Sección 6](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-6-finanzas)**
+    - **[Sección 7](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-7-implementación)**
+    - **[Sección 8](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-8-riesgos-y-contingencias)**
+    - **[Sección 9](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-9-apéndices-y-documentos-de-apoyo)**
