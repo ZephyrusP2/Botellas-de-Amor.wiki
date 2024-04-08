@@ -20,7 +20,7 @@
   - **[Análisis de usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/An%C3%A1lisis-de-usabilidad)**
 - **[Entregable 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Entregable-2)**
   - **[Esquema Plan De negocio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio)**
-  - **[Sección 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-1-resumen-ejecutivo)**
+    - **[Sección 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocios#secci%C3%B3n-1-resumen-ejecutivo)**
     - **[Sección 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocios#secci%C3%B3n-2-descripcion-del-negocio)**
     - **[Sección 3](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#secci%C3%B3n-3-analisis-del-mercado)**
     - **[Sección 4](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#secci%C3%B3n-4-productos-o-servicios)**
