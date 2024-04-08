@@ -10,6 +10,7 @@ Nos enorgullece colaborar con organizaciones y fundaciones que comparten nuestra
 
 ### 1.2 Fundadores/Equipo de Gestión:
 
+
 ### 1.3 Productos/Servicios:
 
 Desarrollamos aplicaciones móviles y web personalizadas para organizaciones, ofreciendo una amplia gama de servicios que incluyen:
@@ -30,7 +31,7 @@ Desarrollamos aplicaciones móviles y web personalizadas para organizaciones, of
 
 ### 1.4 Mercado Objetivo:
 
-Nuestro mercado objetivo son organizaciones y fundaciones sin fines de lucro que trabajan en proyectos de sostenibilidad, reciclaje, educación ambiental y conservación del medio ambiente.
+Nuestro mercado objetivo se centra en organizaciones y fundaciones sin fines de lucro que lideran proyectos innovadores en áreas clave como sostenibilidad, reciclaje, educación ambiental y conservación del medio ambiente. Estamos comprometidos en apoyar a estas entidades en la creación de soluciones tecnológicas que impulsen sus iniciativas y fortalezcan su impacto positivo en la sociedad y el entorno. Nos esforzamos por colaborar estrechamente con estas organizaciones para entender sus necesidades específicas y desarrollar aplicaciones personalizadas que satisfagan sus requerimientos y potencien sus objetivos de manera efectiva y sostenible.
 
 ### 1.5 Competencia:
 
