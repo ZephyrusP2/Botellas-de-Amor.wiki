@@ -39,8 +39,8 @@ Nuestros competidores incluyen otras empresas de desarrollo de software que tamb
 
 ### 1.6 Objetivos a Corto y Largo Plazo:
 
-Corto Plazo: Consolidarnos como líderes en el desarrollo de aplicaciones sostenibles y aumentar nuestra presencia en el mercado nacional e internacional.
-Largo Plazo: Expandir nuestra oferta de servicios y productos para abarcar nuevos sectores de impacto ambiental y social, y convertirnos en un referente en tecnología sostenible a nivel global.
+- Corto Plazo: Consolidarnos como líderes en el desarrollo de aplicaciones sostenibles y aumentar nuestra presencia en el mercado nacional e internacional.
+- Largo Plazo: Expandir nuestra oferta de servicios y productos para abarcar nuevos sectores de impacto ambiental y social, y convertirnos en un referente en tecnología sostenible a nivel global.
 
 ## Sección 2. Descripción del Negocio
 
