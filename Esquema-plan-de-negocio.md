@@ -47,12 +47,25 @@ Nuestro mercado objetivo se centra en organizaciones y fundaciones sin fines de 
 
 ### 1.5 Competencia:
 
-Nuestros competidores incluyen otras empresas de desarrollo de software que también se enfocan en proyectos de sostenibilidad y medio ambiente. Algunos ejemplos son [Nombres de empresas competidoras] que ofrecen soluciones similares en el mercado.
+Nuestros competidores incluyen otras empresas de desarrollo de software que también se enfocan en proyectos de sostenibilidad y medio ambiente. Algunos ejemplos son 
+
+Salesforce.org: Salesforce.org ofrece soluciones tecnológicas para organizaciones sin fines de lucro y de impacto social. Su plataforma Salesforce Nonprofit Cloud ayuda a las organizaciones a gestionar donaciones, voluntarios, programas y relaciones con los donantes. [Salesforce.org](https://www.salesforce.org/)
+
+Benevity: Benevity proporciona software de compromiso social corporativo que ayuda a las empresas a gestionar y realizar un seguimiento de sus programas de donación, voluntariado y participación comunitaria. [Benevity](https://benevity.com/) 
 
 ### 1.6 Objetivos a Corto y Largo Plazo:
 
-- Corto Plazo: Consolidarnos como líderes en el desarrollo de aplicaciones sostenibles y aumentar nuestra presencia en el mercado nacional e internacional.
-- Largo Plazo: Expandir nuestra oferta de servicios y productos para abarcar nuevos sectores de impacto ambiental y social, y convertirnos en un referente en tecnología sostenible a nivel global.
+Corto Plazo
+
+- Consolidarnos como líderes en el desarrollo de aplicaciones sostenibles mediante la entrega de soluciones innovadoras y de alta calidad que generen un impacto positivo en la sociedad y el medio ambiente.
+
+- Aumentar nuestra presencia en el mercado nacional e internacional a través de estrategias de marketing y ventas efectivas, así como de alianzas estratégicas con organizaciones y empresas afines.
+
+Largo Plazo
+
+- Expandir nuestra oferta de servicios y productos para abarcar nuevos sectores de impacto ambiental y social, como la educación ambiental, la gestión de residuos y la conservación de la biodiversidad.
+
+- Convertirnos en un referente en tecnología sostenible a nivel global, siendo reconocidos por nuestra capacidad para desarrollar soluciones tecnológicas innovadoras que contribuyan a la protección del medio ambiente y al bienestar de la sociedad
 
 ## Sección 2. Descripción del Negocio
 
