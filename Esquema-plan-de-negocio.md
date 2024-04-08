@@ -2,7 +2,11 @@
 ## Sección 1. Resumen Ejecutivo
 ### 1.1 Descripción del Negocio: 
 
-Somos una empresa de desarrollo de software dedicada a encontrar soluciones innovadoras que impacten positivamente en la sociedad y el medio ambiente. Nos enfocamos en crear aplicaciones móviles y web que promuevan la sostenibilidad y el cuidado del entorno.
+Somos una empresa apasionada por el desarrollo de software con un propósito claro: encontrar soluciones innovadoras que generen un impacto positivo en la sociedad y el medio ambiente. Nos especializamos en la creación de aplicaciones móviles y web que promuevan la sostenibilidad y el cuidado del entorno.
+
+Nuestro equipo está conformado por profesionales comprometidos con la causa, que buscan constantemente nuevas formas de utilizar la tecnología para mejorar nuestro mundo. Creemos firmemente en el poder de la tecnología para crear un cambio significativo y positivo, y trabajamos arduamente para convertir esa creencia en realidad en cada proyecto que emprendemos.
+
+Nos enorgullece colaborar con organizaciones y fundaciones que comparten nuestra visión, ayudándolas a alcanzar sus objetivos y amplificar su impacto a través de soluciones tecnológicas innovadoras. Estamos comprometidos con la excelencia en nuestro trabajo y nos esforzamos por superar las expectativas de nuestros clientes en cada proyecto que realizamos.
 
 ### 1.2 Fundadores/Equipo de Gestión:
 
