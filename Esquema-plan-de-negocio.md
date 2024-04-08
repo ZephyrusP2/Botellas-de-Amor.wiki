@@ -71,6 +71,10 @@ Largo Plazo
 
 ### 2.1 Historia y Antecedentes:
 
+Nuestra empresa surge de la convicción de que la tecnología puede ser un agente de cambio positivo en el mundo. Inspirados por la creciente necesidad de abordar los desafíos ambientales y sociales, nos embarcamos en este viaje con determinación y pasión por hacer una diferencia significativa.
+
+Nuestra historia muestra cómo la innovación puede cambiar las cosas para mejor cuando se hace de manera ética. Somos una empresa conformada por jóvenes estudiantes apasionados por el desarrollo de software, con la meta de concebir soluciones innovadoras que generen un impacto benéfico en la sociedad y el medio ambiente. Nos especializamos en crear aplicaciones móviles y web. Contando con un equipo de profesionales comprometidos con nuestra causa, estamos constantemente explorando nuevas formas de emplear la tecnología para mejorar nuestro entorno. Creemos que la tecnología tiene el poder de hacer grandes cambios, y trabajamos con dedicación para materializar esta creencia en cada proyecto que emprendemos.
+
 ### 2.2 Misión y Visión:
 
 
