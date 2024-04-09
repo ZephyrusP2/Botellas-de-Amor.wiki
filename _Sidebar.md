@@ -39,3 +39,6 @@
   - **[Workflows](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Workflows)**
   - **[Docker](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Docker)**
   - **[Tests](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Tests)**
+- **[Sprints](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprints)**
+  - **[Sprint 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-1)**
+  - **[Sprint 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-2)**
