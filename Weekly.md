@@ -428,6 +428,8 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 # Retrospectiva de Sprint 1️⃣
 
 ## 1. Establecer el objetivo de la reunión
+Hablar 
+
 
 ## 2. Recopile comentarios del equipo
 
