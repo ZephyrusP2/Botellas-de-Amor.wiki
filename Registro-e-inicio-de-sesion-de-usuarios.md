@@ -43,11 +43,11 @@
 | Manejo de recursos                                | Sí      | Se utiliza `useState` para manejar los estados y `AsyncStorage` para almacenar datos de manera asíncrona. |         |               |                   |
 | Consistencia de estilo                            | Sí      | El estilo de codificación es consistente en todo el código. |         |               |                   |
 | Documentación de funciones                        | No      | Falta documentación en las funciones para explicar su propósito y parámetros. |         |               |                   |
-| Control de versiones                              | No      | No se observa el uso de control de versiones en el código proporcionado. |         |               |                   |
+| Control de versiones                              | Sí      | El código se puede rastrear a través de un sistema de control de versiones |         |               |                   |
 | Legibilidad del código                            | Sí      | En general, el código es legible|         |               |                   |
 | Cumplimiento de estándares                        | Sí      | El código sigue los estándares de desarrollo de aplicaciones móviles con React Native. |         |               |                   |
 | Logs y seguimiento                                | Sí      | Se utilizan logs para registrar errores en las llamadas a los servicios. |         |               |                   |
-| Cumplimiento de estándares de codificación segura | No      | No se observan prácticas de seguridad específicas en el código proporcionado. |         |               |                   |
+| Cumplimiento de estándares de codificación segura | Sí      | No se observan vulnerabilidades de seguridad evidentes. |         |               |                   |
 | Comentarios no redundantes                        | Sí      | Los comentarios son útiles y no son redundantes en su  |         |               |                   |
 | Facilidad de mantenimiento                        | Parcialmente | Al dividir algunas funciones en funciones más pequeñas y mejorar la documentación |         |               |                   |
 | Manejo de excepciones y errores de usuario        | Sí      | Se manejan las excepciones y se muestran mensajes de error adecuados para el usuario en caso de problemas. |         |               |                   |
