@@ -1,24 +1,10 @@
-**Manuel Arango Gómez**
-
-**Tester: Sergio Cordoba**
-
-**CRUD Puntos acopio _front_ - "clases"**
-
-| Criterio a verificar                              | Cumple? | Justificación | Cumple? | Justificación | Notas adicionales |
-| ------------------------------------------------- | ------- | ------------- | ------- | ------------- | ----------------- |
-| Nombres descriptivos                              |         |               |         |               |                   |
-| Métodos pequeños                                  |         |               |         |               |                   |
-| Comentarios adecuados                             |         |               |         |               |                   |
-| No duplicación de código                          |         |               |         |               |                   |
-| Manejo de excepciones                             |         |               |         |               |                   |
-| Manejo de recursos                                |         |               |         |               |                   |
-| Consistencia de estilo                            |         |               |         |               |                   |
-| Documentación de funciones                        |         |               |         |               |                   |
-| Control de versiones                              |         |               |         |               |                   |
-| Legibilidad del código                            |         |               |         |               |                   |
-| Cumplimiento de estándares                        |         |               |         |               |                   |
-| Logs y seguimiento                                |         |               |         |               |                   |
-| Cumplimiento de estándares de codificación segura |         |               |         |               |                   |
-| Comentarios no redundantes                        |         |               |         |               |                   |
-| Facilidad de mantenimiento                        |         |               |         |               |                   |
-| Manejo de excepciones y errores de usuario        |         |               |         |               |                   |
+- [Registrar botellas](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Registrar-botellas)
+- [Inicio de sesion como operador](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Inicio-de-sesion-como-operador)
+- [Registro e inicio de sesion de usuarios](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Registro-e-inicio-de-sesion-de-usuarios)
+- [Inicio de sesion como administrador](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Inicio-de-sesion-como-administrador)
+- [Aporte a la huella de carbono](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Aporte-a-la-huella-de-carbono)
+- [CRUD puntos de acopio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/CRUD-puntos-de-acopio)
+- [Editar y eliminar cuenta de usuario](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Editar-y-eliminar-cuenta-de-usuario)
+- [CRUD retos](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/CRUD-retos)
+- [Gestion de usuarios](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Gestion-de-usuarios)
+- [Ver y completar retos](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Ver-y-completar-retos)
