@@ -18,6 +18,9 @@
     - **[Sección 6](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-6-resultados-de-las-pruebas)**
     - **[Sección 7](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas#secci%C3%B3n-7-tareas-de-la-etapa-de-prueba)**
   - **[Análisis de usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/An%C3%A1lisis-de-usabilidad)**
+
+
+
 - **[Entregable 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Entregable-2)**
   - **[Esquema Plan De negocio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio)**
     - **[Sección 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-1-resumen-ejecutivo)**
@@ -29,6 +32,14 @@
     - **[Sección 7](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-7-implementación)**
     - **[Sección 8](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-8-riesgos-y-contingencias)**
     - **[Sección 9](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-9-apéndices-y-documentos-de-apoyo)**
+
+  - **[Reporte De Errores](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reporte-de-errores)**
+
+  - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-2-descripción-del-negocio)**
+
+  - **[Insumo De Prueba De Usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-3-análisis-del-mercado)**
+
+
 - **[Reglas de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reglas-de-programaci%C3%B3n)**
 - **[Guía de estilo de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)**
 - **[Reuniones semanales](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Weekly)**
