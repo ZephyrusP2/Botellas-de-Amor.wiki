@@ -1,3 +1,4 @@
+
 | Criterio a verificar                              | Cumple? | Justificación | Cumple? | Justificación | Notas adicionales |
 | ------------------------------------------------- | ------- | ------------- | ------- | ------------- | ----------------- |
 | Nombres descriptivos                              |         |               |         |               |                   |
