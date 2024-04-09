@@ -1,4 +1,17 @@
 - **[Inicio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki)**
+- **[Reglas de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reglas-de-programaci%C3%B3n)**
+- **[Guía de estilo de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)**
+- **[Documentación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Documentaci%C3%B3n)**
+  - **[Backend](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Backend)**
+  - **[Admin](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Admin)**
+  - **[App](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/App)**
+  - **[Workflows](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Workflows)**
+  - **[Docker](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Docker)**
+  - **[Tests](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Tests)**
+- **[Sprints](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprints)**
+  - **[Weeklys](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Weekly)**
+  - **[Sprint 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-1)**
+  - **[Sprint 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-2)**
 - **[Entregable 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Entregable-1)**
   - **[Definición del producto](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Definici%C3%B3n-del-producto)**
   - **[Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura)**
@@ -9,16 +22,3 @@
   - **[Reporte De Errores](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reporte-de-errores)**
   - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-2-descripción-del-negocio)**
   - **[Insumo De Prueba De Usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Insumo-De-Prueba-De-Usabilidad)**
-- **[Reglas de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reglas-de-programaci%C3%B3n)**
-- **[Guía de estilo de programación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)**
-- **[Reuniones semanales](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Weekly)**
-- **[Documentación](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Documentaci%C3%B3n)**
-  - **[Backend](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Backend)**
-  - **[Admin](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Admin)**
-  - **[App](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/App)**
-  - **[Workflows](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Workflows)**
-  - **[Docker](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Docker)**
-  - **[Tests](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Tests)**
-- **[Sprints](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprints)**
-  - **[Sprint 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-1)**
-  - **[Sprint 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-2)**
