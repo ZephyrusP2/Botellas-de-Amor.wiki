@@ -4,10 +4,10 @@
 
 #### Criterios de aceptación
 
-| **Condición/Acción** | **Resultado esperado**                               |
-| -------------------- | ---------------------------------------------------- |
+| **Condición/Acción** |                **Resultado esperado**                |
+| :------------------: | :--------------------------------------------------: |
 | Cuando inicie sesión | Debo llegar a la página donde registrar las botellas |
-| Cuando cierre sesión | Debo llegar a la página de inicio de sesión          |
+| Cuando cierre sesión |     Debo llegar a la página de inicio de sesión      |
 
 #### Tareas
 
@@ -19,15 +19,17 @@
 
 **Estimado:** 3
 
-![Screenshot from 2024-04-08 10-40-59](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/5577b8f7-6dd2-4629-964c-15a113268e42)
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/5577b8f7-6dd2-4629-964c-15a113268e42" alt="Screenshot from 2024-04-08 10-40-59">
+</p>
 
 ### Yo como operador de recolección deseo registrar la cantidad y el peso de las botellas entregadas por un usuario
 
 #### Criterios de aceptación
 
-| **Condición/Acción**         | **Resultado esperado**                                     |
-| ---------------------------- | ---------------------------------------------------------- |
-| Al registrar una recolección | Debo poder poner el peso de la recolección                 |
+|     **Condición/Acción**     |                   **Resultado esperado**                   |
+| :--------------------------: | :--------------------------------------------------------: |
+| Al registrar una recolección |         Debo poder poner el peso de la recolección         |
 | Al registrar una recolección | Debo poder poner la cantidad de botellas de la recolección |
 
 #### Tareas
@@ -39,16 +41,17 @@
 
 **Estimado:** 5
 
-![Screenshot from 2024-04-08 10-42-47](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/1c822aa7-b1d7-4d00-947d-8377e372f584)
-
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/1c822aa7-b1d7-4d00-947d-8377e372f584" alt="Screenshot from 2024-04-08 10-42-47">
+</p>
 
 ### Yo como usuario quiero poder registrarme e iniciar sesión en la aplicación
 
 #### Criterios de aceptación
 
-| **Condición/Acción** | **Resultado esperado**                             |
-| -------------------- | -------------------------------------------------- |
-| Cuando me registre   | Debo llegar a la página de inicio en la aplicación |
+| **Condición/Acción** |               **Resultado esperado**               |
+| :------------------: | :------------------------------------------------: |
+|  Cuando me registre  | Debo llegar a la página de inicio en la aplicación |
 | Cuando inicie sesión | Debo llegar a la página de inicio de la aplicación |
 
 #### Tareas
@@ -62,16 +65,17 @@
 
 **Estimado:** 8
 
-![Screenshot from 2024-04-08 10-43-54](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/2e952ec9-ee59-49d2-9e2e-1ae9e18cb7e8)
-
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/2e952ec9-ee59-49d2-9e2e-1ae9e18cb7e8" alt="Screenshot from 2024-04-08 10-43-54">
+</p>
 
 ### Yo como administrador deseo poder iniciar sesión en el sistema
 
 #### Criterios de aceptación
 
-| **Condición/Acción** | **Resultado esperado**                      |
-| -------------------- | ------------------------------------------- |
-| Cuando inicie sesión | Debo llegar a la página de proyectos        |
+| **Condición/Acción** |           **Resultado esperado**            |
+| :------------------: | :-----------------------------------------: |
+| Cuando inicie sesión |    Debo llegar a la página de proyectos     |
 | Cuando cierre sesión | Debo llegar a la página de inicio de sesión |
 
 #### Tareas
@@ -85,14 +89,16 @@
 
 **Estimado:** 5
 
-![Screenshot from 2024-04-08 10-42-47](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/bcd42f0f-d171-4c9b-bd3b-7b902c442ce6)
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/bcd42f0f-d171-4c9b-bd3b-7b902c442ce6" alt="Screenshot from 2024-04-08 10-42-47">
+</p>
 
 ### Yo como usuario deseo ver cual es mi aporte a la huella de carbono
 
 #### Criterios de aceptación
 
-| **Condición/Acción** | **Resultado esperado**                          |
-| -------------------- | ----------------------------------------------- |
+| **Condición/Acción** |             **Resultado esperado**              |
+| :------------------: | :---------------------------------------------: |
 | Cuando inicie sesión | Debo poder ver mi aporte a la huella de carbono |
 
 #### Tareas
@@ -104,19 +110,21 @@
 
 **Estimado:** 3
 
-![Screenshot from 2024-04-08 10-45-20](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/559f7249-37e5-4a6f-a1a2-11dbae2606bd)
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/559f7249-37e5-4a6f-a1a2-11dbae2606bd" alt="Screenshot from 2024-04-08 10-45-20">
+</p>
 
 ### Yo como administrador deseo crear, actualizar, visualizar y eliminar puntos de acopio
 
 #### Criterios de aceptación
 
-| **Condición/Acción**                            | **Resultado esperado**                      |
-| ----------------------------------------------- | ------------------------------------------- |
+|              **Condición/Acción**               |           **Resultado esperado**            |
+| :---------------------------------------------: | :-----------------------------------------: |
 | Cuando ingrese a la pestaña de puntos de acopio | Debo poder ver la lista de puntos de acopio |
-| Cuando le de al símbolo de "+"                  | Debo poder crear un punto de acopio         |
-| Cuando le de al símbolo del lápiz               | Debo poder actualizar un punto de acopio    |
-| Cuando le de al símbolo de la basura            | Debo poder eliminar un punto de acopio      |
-| Cuando le de a un punto de acopio               | Debo poder ver la información del punto     |
+|         Cuando le de al símbolo de "+"          |     Debo poder crear un punto de acopio     |
+|        Cuando le de al símbolo del lápiz        |  Debo poder actualizar un punto de acopio   |
+|      Cuando le de al símbolo de la basura       |   Debo poder eliminar un punto de acopio    |
+|        Cuando le de a un punto de acopio        |   Debo poder ver la información del punto   |
 
 #### Tareas
 
@@ -133,16 +141,17 @@
 
 **Estimado:** 13
 
-![Screenshot from 2024-04-08 10-46-16](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/aa86b2b0-14cd-40bc-814c-3c2486a55307)
-
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/aa86b2b0-14cd-40bc-814c-3c2486a55307" alt="Screenshot from 2024-04-08 10-46-16">
+</p>
 
 ### Yo como usuario deseo editar o eliminar mi cuenta
 
 #### Criterios de aceptación
 
-| **Condición/Acción**                        | **Resultado esperado**        |
-| ------------------------------------------- | ----------------------------- |
-| Cuando le de al botón de editar mi perfil   | Debo poder editar mi cuenta   |
+|            **Condición/Acción**             |    **Resultado esperado**     |
+| :-----------------------------------------: | :---------------------------: |
+|  Cuando le de al botón de editar mi perfil  |  Debo poder editar mi cuenta  |
 | Cuando le de al botón de eliminar mi cuenta | Debo poder eliminar mi cuenta |
 
 #### Tareas
@@ -156,19 +165,21 @@
 
 **Estimado:** 8
 
-![Screenshot from 2024-04-08 10-47-19](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/811f594f-e9fe-4530-9449-cbd07ea718ae)
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/811f594f-e9fe-4530-9449-cbd07ea718ae" alt="Screenshot from 2024-04-08 10-47-19">
+</p>
 
 ### Yo como administrador deseo crear, actualizar, visualizar y eliminar retos para los usuarios
 
 #### Criterios de aceptación
 
-| **Condición/Acción**                 | **Resultado esperado**                 |
-| ------------------------------------ | -------------------------------------- |
-| Cuando ingrese a la pestaña de retos | Debo poder ver la lista de retos       |
-| Cuando le de al símbolo de "+"       | Debo poder crear un reto               |
-| Cuando le de al símbolo del lápiz    | Debo poder actualizar un reto          |
-| Cuando le de al símbolo de la basura | Debo poder eliminar un reto            |
-| Cuando le de a un reto               | Debo poder ver la información del reto |
+|         **Condición/Acción**         |         **Resultado esperado**         |
+| :----------------------------------: | :------------------------------------: |
+| Cuando ingrese a la pestaña de retos |    Debo poder ver la lista de retos    |
+|    Cuando le de al símbolo de "+"    |        Debo poder crear un reto        |
+|  Cuando le de al símbolo del lápiz   |     Debo poder actualizar un reto      |
+| Cuando le de al símbolo de la basura |      Debo poder eliminar un reto       |
+|        Cuando le de a un reto        | Debo poder ver la información del reto |
 
 #### Tareas
 
@@ -185,20 +196,21 @@
 
 **Estimado:** 8
 
-![Screenshot from 2024-04-08 10-49-50](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/d401828d-cce7-46d1-97d4-b8a725563189)
-
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/d401828d-cce7-46d1-97d4-b8a725563189" alt="Screenshot from 2024-04-08 10-49-50">
+</p>
 
 ### Yo como administrador deseo poder gestionar los demás usuarios dentro del sistema
 
 #### Criterios de aceptación
 
-| **Condición/Acción**                    | **Resultado esperado**                    |
-| --------------------------------------- | ----------------------------------------- |
-| Cuando ingrese a la pestaña de usuarios | Debo poder ver la lista de usuarios       |
-| Cuando le de al símbolo de "+"          | Debo poder crear un usuario               |
-| Cuando le de al símbolo del lápiz       | Debo poder actualizar un usuario          |
-| Cuando le de al símbolo de la basura    | Debo poder eliminar un usuario            |
-| Cuando le de a un usuario               | Debo poder ver la información del usuario |
+|          **Condición/Acción**           |          **Resultado esperado**           |
+| :-------------------------------------: | :---------------------------------------: |
+| Cuando ingrese a la pestaña de usuarios |    Debo poder ver la lista de usuarios    |
+|     Cuando le de al símbolo de "+"      |        Debo poder crear un usuario        |
+|    Cuando le de al símbolo del lápiz    |     Debo poder actualizar un usuario      |
+|  Cuando le de al símbolo de la basura   |      Debo poder eliminar un usuario       |
+|        Cuando le de a un usuario        | Debo poder ver la información del usuario |
 
 #### Tareas
 
@@ -215,16 +227,18 @@
 
 **Estimado:** 13
 
-![Screenshot from 2024-04-08 10-54-15](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/23460ccf-3193-450a-ad55-91741d89aa45)
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/23460ccf-3193-450a-ad55-91741d89aa45" alt="Screenshot from 2024-04-08 10-54-15">
+</p>
 
 ### Yo como usuario deseo poder ver y completar mis retos
 
 #### Criterios de aceptación
 
-| **Condición/Acción**    | **Resultado esperado**                  |
-| ----------------------- | --------------------------------------- |
-| Cuando inicie sesión    | Debo poder ver mis retos y completarlos |
-| Cuando complete un reto | Debo poder ver si subo de nivel o no    |
+|  **Condición/Acción**   |         **Resultado esperado**          |
+| :---------------------: | :-------------------------------------: |
+|  Cuando inicie sesión   | Debo poder ver mis retos y completarlos |
+| Cuando complete un reto |  Debo poder ver si subo de nivel o no   |
 
 #### Tareas
 
@@ -238,16 +252,18 @@
 
 **Estimado:** 8
 
-![Screenshot from 2024-04-08 10-57-26](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/47659187-dad0-41f1-80ba-be0307b9f268)
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/47659187-dad0-41f1-80ba-be0307b9f268" alt="Screenshot from 2024-04-08 10-57-26">
+</p>
 
 ### Yo como usuario deseo interactuar con la botella de la aplicación
 
 #### Criterios de aceptación
 
-| **Condición/Acción**    | **Resultado esperado**                    |
-| ----------------------- | ----------------------------------------- |
-| Cuando pulse la botella | Debo poder ver un dato curioso            |
-| Cuando gane experiencia | Debo poder ver la botella llenandose      |
+|  **Condición/Acción**   |          **Resultado esperado**           |
+| :---------------------: | :---------------------------------------: |
+| Cuando pulse la botella |      Debo poder ver un dato curioso       |
+| Cuando gane experiencia |   Debo poder ver la botella llenandose    |
 | Cuando complete un reto | Debo poder ver un mensaje de felicitación |
 
 #### Tareas
@@ -263,4 +279,6 @@
 
 **Estimado:** 13
 
-![Screenshot from 2024-04-08 11-06-21](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/51a735b4-a3b6-4179-81c8-8c33a6796a6d)
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/51a735b4-a3b6-4179-81c8-8c33a6796a6d" alt="Screenshot from 2024-04-08 11-06-21">
+</p>
