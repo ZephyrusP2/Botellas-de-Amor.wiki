@@ -19,6 +19,8 @@
 
 **Estimado:** 3
 
+![Screenshot from 2024-04-08 10-40-59](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/5577b8f7-6dd2-4629-964c-15a113268e42)
+
 ### Yo como operador de recolección deseo registrar la cantidad y el peso de las botellas entregadas por un usuario
 
 #### Criterios de aceptación
@@ -36,6 +38,9 @@
 #### Estimación
 
 **Estimado:** 5
+
+![Screenshot from 2024-04-08 10-42-47](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/1c822aa7-b1d7-4d00-947d-8377e372f584)
+
 
 ### Yo como usuario quiero poder registrarme e iniciar sesión en la aplicación
 
@@ -57,6 +62,9 @@
 
 **Estimado:** 8
 
+![Screenshot from 2024-04-08 10-43-54](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/2e952ec9-ee59-49d2-9e2e-1ae9e18cb7e8)
+
+
 ### Yo como administrador deseo poder iniciar sesión en el sistema
 
 #### Criterios de aceptación
@@ -77,6 +85,8 @@
 
 **Estimado:** 5
 
+![Screenshot from 2024-04-08 10-42-47](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/bcd42f0f-d171-4c9b-bd3b-7b902c442ce6)
+
 ### Yo como usuario deseo ver cual es mi aporte a la huella de carbono
 
 #### Criterios de aceptación
@@ -93,6 +103,8 @@
 #### Estimación
 
 **Estimado:** 3
+
+![Screenshot from 2024-04-08 10-45-20](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/559f7249-37e5-4a6f-a1a2-11dbae2606bd)
 
 ### Yo como administrador deseo crear, actualizar, visualizar y eliminar puntos de acopio
 
@@ -121,6 +133,9 @@
 
 **Estimado:** 13
 
+![Screenshot from 2024-04-08 10-46-16](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/aa86b2b0-14cd-40bc-814c-3c2486a55307)
+
+
 ### Yo como usuario deseo editar o eliminar mi cuenta
 
 #### Criterios de aceptación
@@ -140,6 +155,8 @@
 #### Estimación
 
 **Estimado:** 8
+
+![Screenshot from 2024-04-08 10-47-19](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/811f594f-e9fe-4530-9449-cbd07ea718ae)
 
 ### Yo como administrador deseo crear, actualizar, visualizar y eliminar retos para los usuarios
 
@@ -168,6 +185,9 @@
 
 **Estimado:** 8
 
+![Screenshot from 2024-04-08 10-49-50](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/d401828d-cce7-46d1-97d4-b8a725563189)
+
+
 ### Yo como administrador deseo poder gestionar los demás usuarios dentro del sistema
 
 #### Criterios de aceptación
@@ -195,6 +215,8 @@
 
 **Estimado:** 13
 
+![Screenshot from 2024-04-08 10-54-15](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/23460ccf-3193-450a-ad55-91741d89aa45)
+
 ### Yo como usuario deseo poder ver y completar mis retos
 
 #### Criterios de aceptación
@@ -215,6 +237,8 @@
 #### Estimación
 
 **Estimado:** 8
+
+![Screenshot from 2024-04-08 10-57-26](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/47659187-dad0-41f1-80ba-be0307b9f268)
 
 ### Yo como usuario deseo interactuar con la botella de la aplicación
 
@@ -237,4 +261,6 @@
 
 #### Estimación
 
-**Estimado:** 8
+**Estimado:** 13
+
+![Screenshot from 2024-04-08 11-06-21](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/51a735b4-a3b6-4179-81c8-8c33a6796a6d)
