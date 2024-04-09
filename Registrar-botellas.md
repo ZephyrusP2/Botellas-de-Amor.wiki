@@ -43,7 +43,7 @@
 | Manejo de recursos                                |   Si    |               |         |               |                   |
 | Consistencia de estilo                            |   Si    |               |         |               |                   |
 | Documentación de funciones                        |   No    | No se proporciona documentación explícita para las funciones  |        |           |                   |
-| Control de versiones                              |   No    |   No es necesario            |         |               |                   |
+| Control de versiones                              |   Si    |               |         |               |                   |
 | Legibilidad del código                            |   Si    |               |         |               |                   |
 | Cumplimiento de estándares                        |   Si    |               |         |               |                   |
 | Logs y seguimiento                                |   No    | No se incluyen logs para seguimiento o depuración en el código proporcionado.              |         |               |                   |
