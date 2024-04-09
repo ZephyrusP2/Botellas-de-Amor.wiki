@@ -4,10 +4,14 @@
 
 #### Criterios de aceptación
 
+<center>
+
 | **Condición/Acción** |                **Resultado esperado**                |
 | :------------------: | :--------------------------------------------------: |
 | Cuando inicie sesión | Debo llegar a la página donde registrar las botellas |
 | Cuando cierre sesión |     Debo llegar a la página de inicio de sesión      |
+
+</center>
 
 #### Tareas
 
@@ -27,10 +31,14 @@
 
 #### Criterios de aceptación
 
+<center>
+
 |     **Condición/Acción**     |                   **Resultado esperado**                   |
 | :--------------------------: | :--------------------------------------------------------: |
 | Al registrar una recolección |         Debo poder poner el peso de la recolección         |
 | Al registrar una recolección | Debo poder poner la cantidad de botellas de la recolección |
+
+</center>
 
 #### Tareas
 
@@ -49,10 +57,14 @@
 
 #### Criterios de aceptación
 
+<center>
+
 | **Condición/Acción** |               **Resultado esperado**               |
 | :------------------: | :------------------------------------------------: |
 |  Cuando me registre  | Debo llegar a la página de inicio en la aplicación |
 | Cuando inicie sesión | Debo llegar a la página de inicio de la aplicación |
+
+</center>
 
 #### Tareas
 
@@ -73,10 +85,14 @@
 
 #### Criterios de aceptación
 
+<center>
+
 | **Condición/Acción** |           **Resultado esperado**            |
 | :------------------: | :-----------------------------------------: |
 | Cuando inicie sesión |    Debo llegar a la página de proyectos     |
 | Cuando cierre sesión | Debo llegar a la página de inicio de sesión |
+
+</center>
 
 #### Tareas
 
@@ -97,9 +113,13 @@
 
 #### Criterios de aceptación
 
+<center>
+
 | **Condición/Acción** |             **Resultado esperado**              |
 | :------------------: | :---------------------------------------------: |
 | Cuando inicie sesión | Debo poder ver mi aporte a la huella de carbono |
+
+</center>
 
 #### Tareas
 
@@ -118,6 +138,8 @@
 
 #### Criterios de aceptación
 
+<center>
+
 |              **Condición/Acción**               |           **Resultado esperado**            |
 | :---------------------------------------------: | :-----------------------------------------: |
 | Cuando ingrese a la pestaña de puntos de acopio | Debo poder ver la lista de puntos de acopio |
@@ -125,6 +147,8 @@
 |        Cuando le de al símbolo del lápiz        |  Debo poder actualizar un punto de acopio   |
 |      Cuando le de al símbolo de la basura       |   Debo poder eliminar un punto de acopio    |
 |        Cuando le de a un punto de acopio        |   Debo poder ver la información del punto   |
+
+</center>
 
 #### Tareas
 
@@ -149,10 +173,14 @@
 
 #### Criterios de aceptación
 
+<center>
+
 |            **Condición/Acción**             |    **Resultado esperado**     |
 | :-----------------------------------------: | :---------------------------: |
 |  Cuando le de al botón de editar mi perfil  |  Debo poder editar mi cuenta  |
 | Cuando le de al botón de eliminar mi cuenta | Debo poder eliminar mi cuenta |
+
+</center>
 
 #### Tareas
 
@@ -173,6 +201,8 @@
 
 #### Criterios de aceptación
 
+<center>
+
 |         **Condición/Acción**         |         **Resultado esperado**         |
 | :----------------------------------: | :------------------------------------: |
 | Cuando ingrese a la pestaña de retos |    Debo poder ver la lista de retos    |
@@ -180,6 +210,8 @@
 |  Cuando le de al símbolo del lápiz   |     Debo poder actualizar un reto      |
 | Cuando le de al símbolo de la basura |      Debo poder eliminar un reto       |
 |        Cuando le de a un reto        | Debo poder ver la información del reto |
+
+</center>
 
 #### Tareas
 
@@ -202,6 +234,8 @@
 
 ### Yo como administrador deseo poder gestionar los demás usuarios dentro del sistema
 
+<center>
+
 #### Criterios de aceptación
 
 |          **Condición/Acción**           |          **Resultado esperado**           |
@@ -211,6 +245,8 @@
 |    Cuando le de al símbolo del lápiz    |     Debo poder actualizar un usuario      |
 |  Cuando le de al símbolo de la basura   |      Debo poder eliminar un usuario       |
 |        Cuando le de a un usuario        | Debo poder ver la información del usuario |
+
+</center>
 
 #### Tareas
 
@@ -235,10 +271,14 @@
 
 #### Criterios de aceptación
 
+<center>
+
 |  **Condición/Acción**   |         **Resultado esperado**          |
 | :---------------------: | :-------------------------------------: |
 |  Cuando inicie sesión   | Debo poder ver mis retos y completarlos |
 | Cuando complete un reto |  Debo poder ver si subo de nivel o no   |
+
+</center>
 
 #### Tareas
 
@@ -260,11 +300,15 @@
 
 #### Criterios de aceptación
 
+<center>
+
 |  **Condición/Acción**   |          **Resultado esperado**           |
 | :---------------------: | :---------------------------------------: |
 | Cuando pulse la botella |      Debo poder ver un dato curioso       |
 | Cuando gane experiencia |   Debo poder ver la botella llenandose    |
 | Cuando complete un reto | Debo poder ver un mensaje de felicitación |
+
+</center>
 
 #### Tareas
 
