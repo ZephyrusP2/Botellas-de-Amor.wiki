@@ -4,14 +4,14 @@
 
 #### Criterios de aceptación
 
-<center>
+<div align="center">
 
 | **Condición/Acción** |                **Resultado esperado**                |
 | :------------------: | :--------------------------------------------------: |
 | Cuando inicie sesión | Debo llegar a la página donde registrar las botellas |
 | Cuando cierre sesión |     Debo llegar a la página de inicio de sesión      |
 
-</center>
+</div>
 
 #### Tareas
 
@@ -31,14 +31,14 @@
 
 #### Criterios de aceptación
 
-<center>
+<div align="center">
 
 |     **Condición/Acción**     |                   **Resultado esperado**                   |
 | :--------------------------: | :--------------------------------------------------------: |
 | Al registrar una recolección |         Debo poder poner el peso de la recolección         |
 | Al registrar una recolección | Debo poder poner la cantidad de botellas de la recolección |
 
-</center>
+</div>
 
 #### Tareas
 
@@ -57,14 +57,14 @@
 
 #### Criterios de aceptación
 
-<center>
+<div align="center">
 
 | **Condición/Acción** |               **Resultado esperado**               |
 | :------------------: | :------------------------------------------------: |
 |  Cuando me registre  | Debo llegar a la página de inicio en la aplicación |
 | Cuando inicie sesión | Debo llegar a la página de inicio de la aplicación |
 
-</center>
+</div>
 
 #### Tareas
 
@@ -85,14 +85,14 @@
 
 #### Criterios de aceptación
 
-<center>
+<div align="center">
 
 | **Condición/Acción** |           **Resultado esperado**            |
 | :------------------: | :-----------------------------------------: |
 | Cuando inicie sesión |    Debo llegar a la página de proyectos     |
 | Cuando cierre sesión | Debo llegar a la página de inicio de sesión |
 
-</center>
+</div>
 
 #### Tareas
 
@@ -113,13 +113,13 @@
 
 #### Criterios de aceptación
 
-<center>
+<div align="center">
 
 | **Condición/Acción** |             **Resultado esperado**              |
 | :------------------: | :---------------------------------------------: |
 | Cuando inicie sesión | Debo poder ver mi aporte a la huella de carbono |
 
-</center>
+</div>
 
 #### Tareas
 
@@ -138,7 +138,7 @@
 
 #### Criterios de aceptación
 
-<center>
+<div align="center">
 
 |              **Condición/Acción**               |           **Resultado esperado**            |
 | :---------------------------------------------: | :-----------------------------------------: |
@@ -148,7 +148,7 @@
 |      Cuando le de al símbolo de la basura       |   Debo poder eliminar un punto de acopio    |
 |        Cuando le de a un punto de acopio        |   Debo poder ver la información del punto   |
 
-</center>
+</div>
 
 #### Tareas
 
@@ -173,14 +173,14 @@
 
 #### Criterios de aceptación
 
-<center>
+<div align="center">
 
 |            **Condición/Acción**             |    **Resultado esperado**     |
 | :-----------------------------------------: | :---------------------------: |
 |  Cuando le de al botón de editar mi perfil  |  Debo poder editar mi cuenta  |
 | Cuando le de al botón de eliminar mi cuenta | Debo poder eliminar mi cuenta |
 
-</center>
+</div>
 
 #### Tareas
 
@@ -201,7 +201,7 @@
 
 #### Criterios de aceptación
 
-<center>
+<div align="center">
 
 |         **Condición/Acción**         |         **Resultado esperado**         |
 | :----------------------------------: | :------------------------------------: |
@@ -211,7 +211,7 @@
 | Cuando le de al símbolo de la basura |      Debo poder eliminar un reto       |
 |        Cuando le de a un reto        | Debo poder ver la información del reto |
 
-</center>
+</div>
 
 #### Tareas
 
@@ -234,7 +234,7 @@
 
 ### Yo como administrador deseo poder gestionar los demás usuarios dentro del sistema
 
-<center>
+<div align="center">
 
 #### Criterios de aceptación
 
@@ -246,7 +246,7 @@
 |  Cuando le de al símbolo de la basura   |      Debo poder eliminar un usuario       |
 |        Cuando le de a un usuario        | Debo poder ver la información del usuario |
 
-</center>
+</div>
 
 #### Tareas
 
@@ -271,14 +271,14 @@
 
 #### Criterios de aceptación
 
-<center>
+<div align="center">
 
 |  **Condición/Acción**   |         **Resultado esperado**          |
 | :---------------------: | :-------------------------------------: |
 |  Cuando inicie sesión   | Debo poder ver mis retos y completarlos |
 | Cuando complete un reto |  Debo poder ver si subo de nivel o no   |
 
-</center>
+</div>
 
 #### Tareas
 
@@ -300,7 +300,7 @@
 
 #### Criterios de aceptación
 
-<center>
+<div align="center">
 
 |  **Condición/Acción**   |          **Resultado esperado**           |
 | :---------------------: | :---------------------------------------: |
@@ -308,7 +308,7 @@
 | Cuando gane experiencia |   Debo poder ver la botella llenandose    |
 | Cuando complete un reto | Debo poder ver un mensaje de felicitación |
 
-</center>
+</div>
 
 #### Tareas
 
