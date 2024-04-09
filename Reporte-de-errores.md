@@ -1,5 +1,8 @@
-"Quien lo hizo" - "Checho"
-"Historia de usuario" - "Clases que pertenecen a la HU"
+**Manuel Arango Gómez**
+
+**Tester: Sergio Cordoba**
+
+**CRUD Puntos acopio _front_ - "clases"**
 
 | Criterio a verificar                              | Cumple? | Justificación | Cumple? | Justificación | Notas adicionales |
 | ------------------------------------------------- | ------- | ------------- | ------- | ------------- | ----------------- |
