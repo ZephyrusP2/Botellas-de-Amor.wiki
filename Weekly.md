@@ -392,7 +392,7 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 | Preguntas                             | Respuestas                                          |
 | ------------------------------------- | --------------------------------------------------- |
 | ¿Qué hiciste la semana pasada?        | Realice la vista de perfil de usuario y a su vez editar y eliminar usuario |
-| ¿Qué harás esta semana?               | Mejorar los bug del perfil de usuario                                                    |
+| ¿Qué harás esta semana?               | Mejorar los bug del perfil de usuario y terminar una tarea del sprint pasado                                                    |
 | ¿Tienes algún obstáculo en el camino? | Ninguno                                                    |
 
 ---
