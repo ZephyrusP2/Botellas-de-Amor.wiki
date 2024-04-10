@@ -31,23 +31,23 @@
 
 **Tester:** Sergio Cordoba
 
-**Clases/Archivos a verificar:**
+**Clases/Archivos a verificar:** `app\src\templates\EditProfile.jsx` 
 
 | Criterio a verificar                              | Cumple? | Justificación | Cumple? | Justificación | Notas adicionales |
 | ------------------------------------------------- | ------- | ------------- | ------- | ------------- | ----------------- |
-| Nombres descriptivos                              |         |               |         |               |                   |
-| Métodos pequeños                                  |         |               |         |               |                   |
-| Comentarios adecuados                             |         |               |         |               |                   |
-| No duplicación de código                          |         |               |         |               |                   |
+| Nombres descriptivos                              |  Si     |               |     Si    |               |                   |
+| Métodos pequeños                                  |  Si       |               |  Si       |               |                   |
+| Comentarios adecuados                             |     Si    |               |    Si     |               |                   |
+| No duplicación de código                          |   Si      |               |   Si     |               |                   |
 | Manejo de excepciones                             |         |               |         |               |                   |
-| Manejo de recursos                                |         |               |         |               |                   |
-| Consistencia de estilo                            |         |               |         |               |                   |
+| Manejo de recursos                                |     si    |               |     si    |               |                   |
+| Consistencia de estilo                            |   Si      |               |   Si      |               |                   |
 | Documentación de funciones                        |         |               |         |               |                   |
-| Control de versiones                              |         |               |         |               |                   |
-| Legibilidad del código                            |         |               |         |               |                   |
-| Cumplimiento de estándares                        |         |               |         |               |                   |
+| Control de versiones                              | Si        |               |    Si     |               |                   |
+| Legibilidad del código                            | Si        |               |     Si    |               |                   |
+| Cumplimiento de estándares                        |  Si       |               |     Si    |               |                   |
 | Logs y seguimiento                                |         |               |         |               |                   |
-| Cumplimiento de estándares de codificación segura |         |               |         |               |                   |
-| Comentarios no redundantes                        |         |               |         |               |                   |
-| Facilidad de mantenimiento                        |         |               |         |               |                   |
+| Cumplimiento de estándares de codificación segura |  Si       |               |   Si      |               |                   |
+| Comentarios no redundantes                        |  Si     |               |    Si     |               |                   |
+| Facilidad de mantenimiento                        |  Si     |               |     Si    |               |                   |
 | Manejo de excepciones y errores de usuario        |         |               |         |               |                   |
