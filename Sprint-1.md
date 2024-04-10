@@ -327,10 +327,10 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/51a735b4-a3b6-4179-81c8-8c33a6796a6d" alt="Screenshot from 2024-04-08 11-06-21">
 </p>
 
-
 # Retrospectiva de Sprint 1️⃣
 
 ## 1. Establecer el objetivo de la reunión
+
 El objetivo de esta reunión es conocer cuáles fueron los errores que se cometieron en este primer sprint y cómo podemos mejorar esto para poder aplicarlo en nuestro próximo sprint.
 
 ## 2. Recopile comentarios del equipo
@@ -339,22 +339,23 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 - Los documentos fueron entregados demasiado tarde
 - No gusto trabajar con tantas branches
 
-
 ### ¿Qué salió bien en el último sprint?
 
 - La asignación de Historias de usuario
 - El proyecto motiva mucho
 
 ### ¿Qué salió mal?
-- Trabajar varias branches dentro de una misma historia de usuario y en general
-- Los datos para los modelos cambiaron a medida que nos reuníamos con el cliente 
 
+- Trabajar varias branches dentro de una misma historia de usuario y en general
+- Los datos para los modelos cambiaron a medida que nos reuníamos con el cliente
 
 ### ¿Qué aprendimos?
+
 - Aprendimos nuevos frameworks y tecnologías
 - Aprendimos a trabajar con muchas branches y a trabajar en equipo
-- Aprendimos a solucionar conflictos entre ramas 
+- Aprendimos a solucionar conflictos entre ramas
 
 ### ¿Qué deberíamos hacer diferente la próxima vez?
+
 - La asignación de las historias de usuario
 - Las buenas practicas de programación
