@@ -23,6 +23,9 @@
 
 - **Estimación:** 13
 
+![Screenshot from 2024-04-09 10-36-17](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/94fb1018-2969-426a-b58e-8509e9203c9c)
+
+
 ### Yo como usuario deseo ver imágenes de los puntos de acopio
 
 #### Criterios de aceptación
@@ -46,6 +49,9 @@
 
 - **Estimación:** 8
 
+![Screenshot from 2024-04-09 10-38-51](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/266ff827-98e3-4bf3-aa50-beee8750480b)
+
+
 ### Yo como usuario deseo visualizar Información sobre la fundación
 
 #### Criterios de aceptación
@@ -65,6 +71,9 @@
 #### Estimación
 
 - **Estimación:** 5
+
+![Screenshot from 2024-04-09 10-40-52](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/6d3e8596-26d2-4588-ab59-06388f46db04)
+
 
 ### Yo como usuario deseo visualizar los proyectos
 
@@ -88,6 +97,9 @@
 
 - **Estimación:** 5
 
+![Screenshot from 2024-04-09 10-45-11](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/caad2a4f-28f8-402b-bcea-9530899766d0)
+
+
 ### Yo como usuario deseo conocer como se hacen los Ecoladrillos
 
 #### Criterios de aceptación
@@ -108,6 +120,9 @@
 #### Estimación
 
 - **Estimación:** 8
+
+![Screenshot from 2024-04-09 10-49-00](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/14eead6b-8997-4e5b-83e5-0743577bae92)
+
 
 ### Yo como usuario deseo ver un mapa de los puntos de acopio mas cercanos
 
@@ -132,6 +147,9 @@
 
 - **Estimación:** 20
 
+![Screenshot from 2024-04-09 10-51-02](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/44450e1a-e0bc-4945-88ca-9e47a833e486)
+
+
 ### Yo como usuario deseo tener indicaciones de como llegar al punto de acopio
 
 #### Criterios de aceptación
@@ -152,6 +170,9 @@
 #### Estimación
 
 - **Estimación:** 13
+
+![Screenshot from 2024-04-09 10-51-45](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/69123fa8-43a9-4bbf-aa31-bae50d10c618)
+
 
 ### Yo como usuario y administrador deseo visualizar los usuarios que mas aportan en la fundación
 
@@ -174,6 +195,9 @@
 
 - **Estimación:** 8
 
+![Screenshot from 2024-04-09 10-52-28](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/4dae133a-3816-4945-b73e-d4aea627bdf7)
+
+
 ### Yo como usuario deseo ver los aportes a futuro
 
 #### Criterios de aceptación
@@ -194,6 +218,9 @@
 #### Estimación
 
 - **Estimación:** 8
+
+![Screenshot from 2024-04-09 10-55-45](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/afb1ca47-bbad-47a8-9b8e-6b3bfd5c19d2)
+
 
 ### Yo como administrador deseo crear, actualizar, visualizar y eliminar proyectos
 
@@ -229,6 +256,9 @@
 
 - **Estimación:** 8
 
+![Screenshot from 2024-04-09 10-58-52](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/37d2bde9-aa23-4578-b479-056123efe16a)
+
+
 ### Yo como usuario deseo poder ver mis estadísticas
 
 #### Criterios de aceptación
@@ -249,6 +279,9 @@
 #### Estimación
 
 - **Estimación:** 8
+
+![Screenshot from 2024-04-09 11-01-30](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/46cbb926-89bd-4c18-b4f9-b78a414c187c)
+
 
 ### Yo como administrador deseo poder ver estadísticas
 
@@ -272,6 +305,9 @@
 
 - **Estimación:** 8
 
+![Screenshot from 2024-04-09 11-03-43](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/3f9f2dfe-9159-4a69-ab12-861813047ea3)
+
+
 ### Yo como usuario deseo poder registrar mis aportes
 
 #### Criterios de aceptación
@@ -292,3 +328,6 @@
 #### Estimación
 
 - **Estimación:** 8
+
+![Screenshot from 2024-04-09 11-05-11](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/be173b77-dd9a-4929-8433-25cf984d6f28)
+
