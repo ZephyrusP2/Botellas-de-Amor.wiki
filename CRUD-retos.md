@@ -4,7 +4,7 @@
 
 **Tester:** Sergio Cordoba
 
-**Clases/Archivos a verificar:**
+**Clases/Archivos a verificar:** `backend/disposal/views/challenge.py`
 
 | Criterio a verificar                              | Cumple? | Justificación | Cumple? | Justificación | Notas adicionales |
 | ------------------------------------------------- | ------- | ------------- | ------- | ------------- | ----------------- |
