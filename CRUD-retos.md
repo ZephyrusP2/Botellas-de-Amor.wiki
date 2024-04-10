@@ -31,7 +31,7 @@
 
 **Tester:** Sergio Cordoba
 
-**Clases/Archivos a verificar:** `admin/src/services/admin.js`, `admin/src/components/MyTable.jsx`, `admin/src/components/TableItem.jsx`, `admin/src/views/Administradores/Retos/CreateChallenge.jsx`, `admin/src/views/Administradores/Retos/EditChallenge.jsx`, `admin/src/views/Administradores/Retos/ShowChallenge.jsx`, `admin/src/views/Administradores/Retos/IndexChallenge.jsx`
+**Clases/Archivos a verificar:** `admin/src/services/challenge.js`, `admin/src/components/MyTable.jsx`, `admin/src/components/TableItem.jsx`, `admin/src/views/Administradores/Retos/CreateChallenge.jsx`, `admin/src/views/Administradores/Retos/EditChallenge.jsx`, `admin/src/views/Administradores/Retos/ShowChallenge.jsx`, `admin/src/views/Administradores/Retos/IndexChallenge.jsx`
 
 | Criterio a verificar                              | Cumple? | Justificación | Cumple? | Justificación | Notas adicionales |
 | ------------------------------------------------- | ------- | ------------- | ------- | ------------- | ----------------- |
