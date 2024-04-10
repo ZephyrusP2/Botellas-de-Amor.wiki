@@ -1,1 +1,14 @@
-aqui va el link o lo que haya de diseño
+Link diseño de figma: https://www.figma.com/file/q6D1vhkqM2qc6lBJ1tUCIG/Botellas-de-amor?type=design&node-id=61-3&mode=design&t=2UmqEoIIQoVo2Kd1-0
+
+# Explicación del diseño
+## Barra de navegación de la aplicación:
+En la aplicación decidimos utilizar iconos que la mayoría de gente ya asocia con algo en especifico, como la casa para la pantalla de inicio. Además, decidimos implementar el reconocer en vez de recordar al poner debajo de los iconos el nombre de la página a la que lleva para que los usuarios no tengan que recordar a donde lleva cada icono. Además, para mantener la aplicación minimalista decidimos reducir lo mas que pudiésemos el numero de iconos en la barra de navegación, para esto pensamos cuales eran las secciones mas relevantes y si podíamos juntar varias. Por esto tenemos solo 3 iconos, uno de inicio para mostrar el progreso del usuario, otro de información para conocer mas acerca de la fundación y por ultimo el mapa para visualizar los puntos de acopio. Unas secciones que consideramos fue tener proyectos aparte pero nos pareció que lo podíamos incluir en la sección de información para mantener la barra de navegación lo mas simple posible.
+
+## Formularios:
+En los formularios de la aplicación ya desarrollada estamos manejando la prevención de errores al mostrar por ejemplo al digitar un correo sin "@" que no es un correo valido, lo mismo con la contraseña en caso de ser menor a 8 caracteres muestra un error indicando que debe de ser mayor a 8 dígitos. Además, decidimos poner la etiqueta justo arriba del cuadro de entrada para que al usuario se le sea mas fácil identificar que etiqueta corresponde a que cuadro de entrada. Además, todo esta alineado a la izquierda para que le sea mas fácil al usuario el leer a través del formulario ya que esta comprobado que de esta manera procesan y leen de manera mas rápida la información. Esto tanto en la aplicación móvil como en la página web del panel de administrador.
+
+## Sección de mapa de la app:
+En esta sección tuvimos correspondencia con el mundo real al utilizar el mapa que hace alusión a un mapa de verdad y esto le facilita a los usuarios el navegar por este, ya que es mas familiar. Con respecto al icono, seguimos los estándares y utilizamos el icono que mas usan para ilustrar ubicación.
+
+## Sección de información de la app:
+En esta sección a través de la proximidad entre los elementos, podemos observar distintas secciones que muestran diferente información. Primero muestra los proyectos, Luego materiales, luego conócenos y luego con mas información que nos brinde la información iremos llenando el resto. Decidimos poner de primero los proyectos ya que nos parecía muy relevante, porque las personas pueden ver a que están contribuyendo y esto los puede motivar a contribuir aun mas. Además, para mantener todo ordenado, alineamos todos los títulos a la izquierda.
