@@ -8,22 +8,22 @@
 
 | Criterio a verificar                              | Cumple? | Justificación             | Cumple? | Justificación | Notas adicionales |
 | ------------------------------------------------- | ------- | ------------------------- | ------- | ------------- | ----------------- |
-| Nombres descriptivos                              | Si      |                           |         |               |                   |
-| Métodos pequeños                                  | Si      |                           |         |               |                   |
-| Comentarios adecuados                             | No      | El código se explica solo |         |               |                   |
-| No duplicación de código                          | Si      |                           |         |               |                   |
-| Manejo de excepciones                             | Si      |                           |         |               |                   |
-| Manejo de recursos                                | Si      |                           |         |               |                   |
-| Consistencia de estilo                            | Si      |                           |         |               |                   |
-| Documentación de funciones                        | Si      |                           |         |               |                   |
-| Control de versiones                              | Si      |                           |         |               |                   |
-| Legibilidad del código                            | Si      |                           |         |               |                   |
-| Cumplimiento de estándares                        | Si      |                           |         |               |                   |
-| Logs y seguimiento                                | No      | No lo vi relevante        |         |               |                   |
-| Cumplimiento de estándares de codificación segura | Si      |                           |         |               |                   |
-| Comentarios no redundantes                        | No      | No hubo comentarios       |         |               |                   |
-| Facilidad de mantenimiento                        | Si      |                           |         |               |                   |
-| Manejo de excepciones y errores de usuario        | Si      |                           |         |               |                   |
+| Nombres descriptivos                              | Si      |                           | Si        |               |                   |
+| Métodos pequeños                                  | Si      |                           | Si        |               |                   |
+| Comentarios adecuados                             | No      | El código se explica solo | No        | No hay              |                   |
+| No duplicación de código                          | Si      |                           | Si        |               |                   |
+| Manejo de excepciones                             | Si      |                           | Si        |               |                   |
+| Manejo de recursos                                | Si      |                           | Si        |               |                   |
+| Consistencia de estilo                            | Si      |                           | Si        |               |                   |
+| Documentación de funciones                        | Si      |                           | Si        |               |                   |
+| Control de versiones                              | Si      |                           | Si        |               |                   |
+| Legibilidad del código                            | Si      |                           | Si        |               |                   |
+| Cumplimiento de estándares                        | Si      |                           | Si        |               |                   |
+| Logs y seguimiento                                | No      | No lo vi relevante        | No        | No tiene              |                   |
+| Cumplimiento de estándares de codificación segura | Si      |                           | Si        |               |                   |
+| Comentarios no redundantes                        | No      | No hubo comentarios       | No        | No hay              |                   |
+| Facilidad de mantenimiento                        | Si      |                           | Si        |               |                   |
+| Manejo de excepciones y errores de usuario        | Si      |                           | Si        |               |                   |
 
 ## Frontend
 
