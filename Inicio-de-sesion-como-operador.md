@@ -31,23 +31,23 @@
 
 **Tester:** Sergio Cordoba
 
-**Clases/Archivos a verificar:**
+**Clases/Archivos a verificar:** `admin/src/views/LoginView.jsx`
 
 | Criterio a verificar                              | Cumple? | Justificación | Cumple? | Justificación | Notas adicionales |
 | ------------------------------------------------- | ------- | ------------- | ------- | ------------- | ----------------- |
-| Nombres descriptivos                              |         |               |         |               |                   |
-| Métodos pequeños                                  |         |               |         |               |                   |
-| Comentarios adecuados                             |         |               |         |               |                   |
-| No duplicación de código                          |         |               |         |               |                   |
-| Manejo de excepciones                             |         |               |         |               |                   |
-| Manejo de recursos                                |         |               |         |               |                   |
-| Consistencia de estilo                            |         |               |         |               |                   |
-| Documentación de funciones                        |         |               |         |               |                   |
-| Control de versiones                              |         |               |         |               |                   |
-| Legibilidad del código                            |         |               |         |               |                   |
-| Cumplimiento de estándares                        |         |               |         |               |                   |
-| Logs y seguimiento                                |         |               |         |               |                   |
-| Cumplimiento de estándares de codificación segura |         |               |         |               |                   |
-| Comentarios no redundantes                        |         |               |         |               |                   |
-| Facilidad de mantenimiento                        |         |               |         |               |                   |
-| Manejo de excepciones y errores de usuario        |         |               |         |               |                   |
+| Nombres descriptivos                              | Si        |               |         |               |                   |
+| Métodos pequeños                                  | Si        |               |         |               |                   |
+| Comentarios adecuados                             | No        | El código se explica solo              |         |               |                   |
+| No duplicación de código                          | Si        |               |         |               |                   |
+| Manejo de excepciones                             | Si        |               |         |               |                   |
+| Manejo de recursos                                | Si        |               |         |               |                   |
+| Consistencia de estilo                            | Si        |               |         |               |                   |
+| Documentación de funciones                        | No        | La función es fácil de entender              |         |               |                   |
+| Control de versiones                              | Si        |               |         |               |                   |
+| Legibilidad del código                            | Si        |               |         |               |                   |
+| Cumplimiento de estándares                        | Si        |               |         |               |                   |
+| Logs y seguimiento                                | No        | No lo vi necesario              |         |               |                   |
+| Cumplimiento de estándares de codificación segura | Si        |               |         |               |                   |
+| Comentarios no redundantes                        | No        | No hubo comentarios              |         |               |                   |
+| Facilidad de mantenimiento                        | Si        |               |         |               |                   |
+| Manejo de excepciones y errores de usuario        | Si        |               |         |               |                   |
