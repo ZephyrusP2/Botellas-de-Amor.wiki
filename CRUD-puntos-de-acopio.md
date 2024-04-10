@@ -35,7 +35,7 @@
 
 | Criterio a verificar                              | Cumple? | Justificación                             | Cumple? | Justificación | Notas adicionales |
 | ------------------------------------------------- | ------- | ----------------------------------------- | ------- | ------------- | ----------------- |
-| Nombres descriptivos                              | Si      |                                           | No        | El título del documento debería ser "Crear punto de acopio"              |                   |
+| Nombres descriptivos                              | Si      |                                           | No        | El título del documento debería ser "Crear punto de acopio" y "Ver acopio"              |                   |
 | Métodos pequeños                                  | Si      |                                           | Si        |               |                   |
 | Comentarios adecuados                             | No      | No tienen comentarios                     | No        | No hay              |                   |
 | No duplicación de código                          | Si      |                                           | Si        |               |                   |
