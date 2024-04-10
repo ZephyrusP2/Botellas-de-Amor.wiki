@@ -180,16 +180,23 @@ Nuestras proyecciones financieras están basadas en un análisis detallado de nu
 Identificamos nuestras necesidades de financiamiento para respaldar nuestras operaciones y planes de crecimiento. Estas necesidades pueden incluir financiamiento para inversiones en tecnología, contratación de personal, expansión geográfica, marketing y otros fines estratégicos. Evaluamos diversas opciones de financiamiento, como capital propio, préstamos bancarios, inversores privados o financiamiento público, para determinar la mejor solución para nuestras necesidades financieras y objetivos comerciales.
 
 ## Sección 7. Implementación
-David 
 
 ### 7.1 Cronograma:
-
+- Desarrollo de un cronograma detallado y realista que refleje las etapas de desarrollo de software, desde el diseño hasta el lanzamiento.
+- Inclusión de hitos clave que sean realistas y reflejen objetivos importantes en el ciclo de vida del desarrollo.
+- Asegurarse de que el cronograma permita la flexibilidad necesaria para adaptarse a los cambios sin comprometer las fechas de entrega.
 ### 7.2 Hitos Clave:
-
+- Definir hitos claros y medibles que sean alcanzables y contribuyan significativamente al progreso del proyecto.
+- Asegurarse de que cada hito esté alineado con los objetivos generales del proyecto y tenga un propósito claro dentro del marco de trabajo ágil.
 ### 7.3 Recursos Necesarios:
+- Identificar de manera precisa los recursos necesarios, incluyendo personal, tecnología y tiempo.
+- Justificar cada recurso en función de su contribución al proyecto para optimizar el presupuesto y la asignación de recursos.
 
 ## Sección 8. Riesgos y Contingencias
-David 
-### 8.1 Análisis de Riesgos:
 
+### 8.1 Análisis de Riesgos:
+- Realizar una identificación exhaustiva de posibles riesgos, tanto internos como externos, que podrían afectar el proyecto.
+- Evaluar la probabilidad y el impacto potencial de cada riesgo identificado para priorizar la respuesta y mitigación.
 ### 8.2 Estrategias de Contingencia:
+- Desarrollar estrategias de contingencia pertinentes y efectivas para los riesgos que no se pueden evitar.
+- Preparar planes de acción concretos para cada riesgo, detallando las respuestas específicas para mitigar o manejar esos riesgos.
