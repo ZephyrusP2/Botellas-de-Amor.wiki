@@ -23,7 +23,15 @@ En esta sección a través de la proximidad entre los elementos, podemos observa
 
 ![image](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85334763/a601c289-2762-44c5-98ce-bf19ba761b3f)
 
+## Sección de Inicio:
+En esta sección seguimos un diseño minimalista y además a través del tamaño de la letra mostramos cuales son los datos mas relevantes, que serían el numero de botellas y el aporte a la huella plastica.
+
+![image](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85334763/c4f7a778-64e5-40e4-a716-5338ee25023f)
+
 ## Botones:
-En toda la app y página web utilizamos el mismo estilo de botones para que a través de la repetición los usuarios pueden identificar que el elemento es un botón y se puede interactuar con el. Además, por ejemplo en la parte de ini
+En toda la app y página web utilizamos el mismo estilo de botones para que a través de la repetición los usuarios pueden identificar que el elemento es un botón y se puede interactuar con el.
+
+![image](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85334763/52f74ef3-b419-4b7c-8e5f-e7c547bee679)
+
 
 
