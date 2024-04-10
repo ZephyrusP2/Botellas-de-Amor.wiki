@@ -99,16 +99,24 @@ Nuestra visión es ser líderes en el desarrollo de software sostenible a nivel 
 Estos valores fundamentales guían cada paso que damos como empresa, orientándonos hacia un futuro más sostenible y próspero para todos.
 
 ## Sección 3. Análisis del Mercado
-David
+
 
 ### 3.1 Investigación de Mercado:
+- Profundidad en la investigación sobre sostenibilidad y tecnología.
+- Evaluación de tendencias actuales en aplicaciones móviles y web que fomenten la sostenibilidad.
+- Recolección de fuentes fiables y actualizadas sobre las demandas de los consumidores en cuanto a aplicaciones ecológicas.
 
 ### 3.2 Segmentación del Mercado:
-
+- Identificación de segmentos de mercado específicos interesados en sostenibilidad y medio ambiente.
+- Análisis de las necesidades particulares de estos segmentos, como organizaciones sin fines de lucro, empresas de economía verde y usuarios conscientes - del medio ambiente.
 ### 3.3 Clientes Objetivo:
-
+- Empresas que requieran soluciones de problemas con el uso de tecnologías.
+- Preferencias en aplicaciones y expectativas de sostenibilidad.
+- Comprensión de cómo valoran las características ecológicas en el software que utilizan.
 ### 3.4 Análisis de Competencia:
-
+- Identificación de competidores directos e indirectos en el nicho de aplicaciones sostenibles.
+- Evaluación de sus fortalezas y debilidades.
+- Determinación de oportunidades para diferenciar tus aplicaciones, como características únicas de sostenibilidad o asociaciones con organizaciones ecológicas.
 ## Sección 4. Producto o Servicio
 
 ### 4.1 Descripción del Producto/Servicio:
