@@ -19,7 +19,7 @@
 | Control de versiones                              | Si      |                                                 |         |               |                   |
 | Legibilidad del código                            | Si      |                                                 |         |               |                   |
 | Cumplimiento de estándares                        | Si      |                                                 |         |               |                   |
-| Logs y seguimiento                                | No      |                                                 |         |               |                   |
+| Logs y seguimiento                                | No      | No lo vi relevante                              |         |               |                   |
 | Cumplimiento de estándares de codificación segura | Si      |                                                 |         |               |                   |
 | Comentarios no redundantes                        | No      | No hubo comentarios                             |         |               |                   |
 | Facilidad de mantenimiento                        | Si      |                                                 |         |               |                   |
