@@ -18,6 +18,7 @@
   - **[Plan de pruebas](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas)**
   - **[Análisis de usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/An%C3%A1lisis-de-usabilidad)**
 - **[Entregable 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Entregable-2)**
+  - **[Cambios en Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Cambios-en-Arquitectura)**
   - **[Esquema Plan De negocio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio)**
   - **[Reporte De Errores](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reporte-de-errores)**
   - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-2-descripción-del-negocio)**
