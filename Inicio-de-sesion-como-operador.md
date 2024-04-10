@@ -31,7 +31,7 @@
 
 **Tester:** Sergio Cordoba
 
-**Clases/Archivos a verificar:** `admin/src/views/LoginView.jsx`
+**Clases/Archivos a verificar:** `admin/src/views/LoginView.jsx`, `admin/services/admin.js`
 
 | Criterio a verificar                              | Cumple? | Justificación | Cumple? | Justificación | Notas adicionales |
 | ------------------------------------------------- | ------- | ------------- | ------- | ------------- | ----------------- |
