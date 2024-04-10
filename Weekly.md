@@ -275,9 +275,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas                             | Respuestas                                          |
 | ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada?        | Finalice la entrega del documento de Plan de Prueba |
-| ¿Qué harás esta semana?               |                                                     |
-| ¿Tienes algún obstáculo en el camino? |                                                     |
+| ¿Qué hiciste la semana pasada?        | Aprrender un nuevo lenguaje que es reac native |
+| ¿Qué harás esta semana?               | Empezar las tareas del perfil de usuario                                                    |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                    |
 
 ---
 
@@ -334,9 +334,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas                             | Respuestas                                          |
 | ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada?        | Finalice la entrega del documento de Plan de Prueba |
-| ¿Qué harás esta semana?               |                                                     |
-| ¿Tienes algún obstáculo en el camino? |                                                     |
+| ¿Qué hiciste la semana pasada?        | Empece con las tareas asignadas del perfil de usuario |
+| ¿Qué harás esta semana?               | Finalizar las asignaciones                                                    |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                   |
 
 ---
 
@@ -391,9 +391,9 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 
 | Preguntas                             | Respuestas                                          |
 | ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada?        | Finalice la entrega del documento de Plan de Prueba |
-| ¿Qué harás esta semana?               |                                                     |
-| ¿Tienes algún obstáculo en el camino? |                                                     |
+| ¿Qué hiciste la semana pasada?        | Realice la vista de perfil de usuario y a su vez editar y eliminar usuario |
+| ¿Qué harás esta semana?               | Mejorar los bug del perfil de usuario                                                    |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                    |
 
 ---
 
