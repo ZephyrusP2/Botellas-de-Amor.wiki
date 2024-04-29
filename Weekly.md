@@ -623,9 +623,9 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 | Preguntas                             | Respuestas                               |
 | ------------------------------------- | ---------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |     |
-| ¿Qué harás esta semana?               |     |
-| ¿Tienes algún obstáculo en el camino? |     |
+| ¿Qué hiciste la semana pasada?        |  Trabajé en los arreglos necesarios en el backend  |
+| ¿Qué harás esta semana?               |  Haré el CRUD de Facts   |
+| ¿Tienes algún obstáculo en el camino? |  No  |
 
 ---
 
@@ -681,9 +681,9 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 | Preguntas                             | Respuestas                               |
 | ------------------------------------- | ---------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |     |
-| ¿Qué harás esta semana?               |     |
-| ¿Tienes algún obstáculo en el camino? |     |
+| ¿Qué hiciste la semana pasada?        |  Hice el CRUD de Facts   |
+| ¿Qué harás esta semana?               |   Implementar el mapa en la aplicación  |
+| ¿Tienes algún obstáculo en el camino? |  No   |
 
 ---
 
