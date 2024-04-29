@@ -603,9 +603,9 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 | Preguntas                             | Respuestas                                          |
 | ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |       |
-| ¿Qué harás esta semana?               |       |
-| ¿Tienes algún obstáculo en el camino? |       |
+| ¿Qué hiciste la semana pasada?        |    Realice la vista de informacion de la fundacion dentro de la app   |
+| ¿Qué harás esta semana?               |    Seguir con las tareas propuestas   |
+| ¿Tienes algún obstáculo en el camino? |    Ninguno   |
 
 ---
 
@@ -661,9 +661,9 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 | Preguntas                             | Respuestas                                          |
 | ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |       |
-| ¿Qué harás esta semana?               |       |
-| ¿Tienes algún obstáculo en el camino? |       |
+| ¿Qué hiciste la semana pasada?        |   Realice las tareas asignadas    |
+| ¿Qué harás esta semana?               |   Completar las tareas de este sprint 2 y comenzar con las siguientes    |
+| ¿Tienes algún obstáculo en el camino? |   Ninguno    |
 
 ---
 
