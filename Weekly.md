@@ -613,9 +613,9 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 | Preguntas                             | Respuestas                             |
 | ------------------------------------- | -------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |     |
-| ¿Qué harás esta semana?               |     |
-| ¿Tienes algún obstáculo en el camino? |     |
+| ¿Qué hiciste la semana pasada?        |   Comence el CRUD de proyectos  |
+| ¿Qué harás esta semana?               |   Terminar el CRUD de proyectos  |
+| ¿Tienes algún obstáculo en el camino? |   Ninguno  |
 
 ---
 
@@ -671,9 +671,9 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 | Preguntas                             | Respuestas                             |
 | ------------------------------------- | -------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |     |
-| ¿Qué harás esta semana?               |     |
-| ¿Tienes algún obstáculo en el camino? |     |
+| ¿Qué hiciste la semana pasada?        |  Terminar el CRUD de proyecto y terminar el protocolo  |
+| ¿Qué harás esta semana?               |   El CRUD de datos curiosos y las estadisticas  |
+| ¿Tienes algún obstáculo en el camino? |  Ninguno   |
 
 ---
 
