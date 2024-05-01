@@ -18,9 +18,14 @@
   - **[Plan de pruebas](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Plan-de-pruebas)**
   - **[Análisis de usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/An%C3%A1lisis-de-usabilidad)**
 - **[Entregable 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Entregable-2)**
-  - **[Cambios en Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Cambios-en-Arquitectura)**
+  - **[Cambios en Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Cambios-en-Arquitectura#entregable-2)**
   - **[Esquema Plan De negocio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio)**
   - **[Reporte De Errores](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reporte-de-errores)**
-  - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio#sección-2-descripción-del-negocio)**
+  - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprints)**
   - **[Insumo De Prueba De Usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Insumo-De-Prueba-De-Usabilidad)**
-- **[Protocolo](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Protocolo)**
+- **[Entregable 3](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Entregable-3)**
+  - **[Cambios en Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Cambios-en-Arquitectura#entregable-3)**
+  - **[Reporte De Errores](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reporte-de-errores#entregable-3)**
+  - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprints)**
+  - **[Esquema Plan De negocio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio)**
+  - **[Protocolo](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Protocolo)**

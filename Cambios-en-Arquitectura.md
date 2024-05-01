@@ -1,16 +1,18 @@
-## Vista Lógica - Diagrama de Clases de Diseño
+## Entregable 2
+
+### Vista Lógica - Diagrama de Clases de Diseño
 
 <p align="center">
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/75cd70f4-7074-4653-a0d8-cb208f335c14" />
 </p>
 
-## Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
+### Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
 
 <p align="center">
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/f6517d44-7cfe-4141-ba87-bcadf650e2c9" />
 </p>
 
-## Modelo C4
+### Modelo C4
 
 **C1**
 
@@ -29,3 +31,5 @@
 <p align="center">
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/97ac70a8-25d4-478f-80c6-f4ad584a8d90" />
 </p>
+
+## Entregable 3
