@@ -1,1 +1,0 @@
-- [Sprint 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-1)

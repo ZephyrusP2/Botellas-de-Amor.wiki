@@ -8,7 +8,7 @@
   - **[Workflows](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Workflows)**
   - **[Docker](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Docker)**
   - **[Tests](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Tests)**
-- **[Sprints](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprints)**
+- **[Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Ceremonias)**
   - **[Weeklys](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Weekly)**
   - **[Sprint 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-1)**
   - **[Sprint 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-2)**
@@ -21,11 +21,11 @@
   - **[Cambios en Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Cambios-en-Arquitectura#entregable-2)**
   - **[Esquema Plan De negocio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio)**
   - **[Reporte De Errores](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reporte-de-errores)**
-  - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprints)**
+  - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Ceremonias)**
   - **[Insumo De Prueba De Usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Insumo-De-Prueba-De-Usabilidad)**
 - **[Entregable 3](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Entregable-3)**
   - **[Cambios en Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Cambios-en-Arquitectura#entregable-3)**
   - **[Reporte De Errores](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reporte-de-errores#entregable-3)**
-  - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprints)**
+  - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Ceremonias)**
   - **[Esquema Plan De negocio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio)**
   - **[Protocolo](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Protocolo)**

@@ -1,0 +1,3 @@
+- **[Weeklys](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Weekly)**
+- **[Sprint 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-1)**
+- **[Sprint 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-2)**
