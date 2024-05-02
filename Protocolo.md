@@ -16,10 +16,10 @@ Evaluar la usabilidad del panel de administrador para la aplicación de la Funda
 La prueba se realizará en la Universidad Eafit de manera presencial con los participantes en un espacio del bloque 26. Se utilizará el Eye Tracker fijo, diseñado para capturar el comportamiento ocular, y un computador donde los participantes explorarán la aplicación web. En la prueba estarán presentes el representante del Mercalab encargado del Eye Tracker Fijo y la grabación de videos, y un moderador de la prueba que dará indicaciones a los participantes.
 
 ### Logística de la Prueba
-Se necesita el eye tracker fijo y un computador con la aplicación del panel de administración. Estarán presentes el representante del Mercalab encargado del eye tracker y alguien del equipo para dar contexto del proyecto e indicaciones a los participantes. Se realizará en un espacio del bloque 26 el 26 de abril a las 2pm. Habrá un integrante del equipo fuera del lugar de la prueba para recibir a los participantes y retribuirlos al finalizar.
+Se necesita el eye tracker fijo y un computador con la aplicación del panel de administración. Estarán presentes el representante del Mercalab encargado del eye tracker y alguien del equipo para dar contexto del proyecto e indicaciones a los participantes. Se realizará en un espacio del bloque 26 el 3 de mayo a las 8am. Habrá un integrante del equipo fuera del lugar de la prueba para recibir a los participantes y retribuirlos al finalizar.
 
 ### Muestra
-Los participantes deben tener cierta familiaridad con la tecnología, ser mayores de edad, tener disponibilidad el 26 de abril de 2:00 pm a 3:00 pm, y experiencia administrativa, así como conocimiento de Botellas de Amor.
+Los participantes deben tener cierta familiaridad con la tecnología, ser mayores de edad, tener disponibilidad el 3 de mayo de 8:00am a 9:00am, y experiencia administrativa, así como conocimiento básico de Botellas de Amor.
 
 ### Flujo de Actividades de una Sesión
 1. Adecuación del equipo para la prueba.
@@ -38,7 +38,7 @@ El usuario crea un reto con eficacia y eficiencia.
 - ¿Qué información crees que es necesaria para la creación de un reto?
 
 **Tarea #1:**
-Imagina que eres un administrador de Botellas de Amor y tienes que crear un reto para aumentar la variedad de retos. Crea un reto llamado "Depositar 5 plásticos" con una experiencia de 50.
+Imagina que eres un administrador de Botellas de Amor y tienes que crear un reto para aumentar la variedad de retos presentes. Crea un reto llamado "Depositar 5 plásticos" con una experiencia de 50.
 
 **Preguntas posteriores:**
 - ¿Qué elementos mejorarías en el panel de administración para una mejor experiencia?
