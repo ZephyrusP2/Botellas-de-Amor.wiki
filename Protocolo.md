@@ -34,15 +34,15 @@ Los participantes deben tener cierta familiaridad con la tecnología, ser mayore
 El usuario crea un reto con eficacia y eficiencia.
 
 **Preguntas previas:**
-- ¿Qué elementos consideras necesarios para el panel de administración de Botellas de Amor?
+- ¿Qué elementos consideras que deberia tener el panel de administración de Botellas de Amor?
 - ¿Qué información crees que es necesaria para la creación de un reto?
 
 **Tarea #1:**
 Imagina que eres un administrador de Botellas de Amor y tienes que crear un reto para aumentar la variedad de retos presentes. Crea un reto llamado "Depositar 5 plásticos" con una experiencia de 50.
 
 **Preguntas posteriores:**
-- ¿Qué elementos mejorarías en el panel de administración para una mejor experiencia?
-- ¿Verificaste que el reto fue creado correctamente?
+- ¿Qué elementos mejorarías, eliminarias o agregarias en el panel de administración para tener una mejor experiencia usandolo?
+- ¿Fue claro que el reto fue creado correctamente?
 
 **Objetivo específico:** Observar si el usuario completa la tarea correctamente y medir el tiempo.
 
@@ -59,7 +59,7 @@ El usuario edita un proyecto con eficacia y eficiencia.
 Imagina que eres un administrador de Botellas de Amor y tienes que editar el proyecto “Parque infantil” ya que otro administrador se equivocó digitando la ubicación y la meta de toneladas. Edita la ubicación por “El Carmen” y la meta de toneladas por 50 toneladas.
 
 **Preguntas posteriores:**
-- ¿Qué información recuerdas que tenía el proyecto?
+- ¿Qué información le agregarías o quitarías a un proyecto?
 
 **Objetivo específico:** Observar si el usuario completa la tarea correctamente y medir el tiempo.
 
