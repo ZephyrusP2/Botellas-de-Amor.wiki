@@ -169,15 +169,44 @@ Nuestra estrategia de precios se basa en la creación de valor para nuestros cli
 
 
 ## Sección 6. Finanzas
-Manuel
 ### 6.1 Proyecciones Financieras:
 Nuestras proyecciones financieras están basadas en un análisis detallado de nuestros costos operativos, ingresos proyectados y flujos de efectivo. Estas proyecciones nos permiten establecer metas financieras claras y tomar decisiones informadas sobre inversiones y crecimiento. Algunos aspectos destacados de nuestras proyecciones financieras incluyen:
 * Ingresos proyectados: Estimación de los ingresos esperados basados en la demanda de nuestros servicios y el precio de mercado.
 * Costos operativos: Análisis de los costos asociados con el desarrollo de software, marketing, ventas, personal y otros gastos operativos.
 * Flujo de efectivo: Evaluación de los flujos de efectivo entrantes y salientes para garantizar la liquidez y la viabilidad financiera a corto y largo plazo.
 
+
+<< Elabore un presupuesto global para la ejecución del proyecto, considerando una tabla como la que se muestra a continuación. Puede agregar, eliminar o modificar los campos de la tabla a su conveniencia. Desglose cada componente según lo vea necesario.>>
+
+|  RUBROS                               | Fuentes Propias| Otras fuentes | TOTAL |
+|---------------------------------------|----------------|-------|-------|
+| Propio (equipo emprendedor)           |                |       |       |
+| Otras fuentes                         |                |       |       |
+| PERSONAL                              |                |       |       |
+|                                       |                |       |       |
+| EQUIPOS                               |                |       |       |
+|                                       |                |       |       |
+| SOFTWARE                              |                |       |       |
+|                                       |                |       |       |
+| MATERIALES                            |                |       |       |
+|                                       |                |       |       |
+| SALIDAS DE CAMPO                      |                |       |       |
+|                                       |                |       |       |
+| MATERIAL BIBLIOGRÁFICO                |                |       |       |
+|                                       |                |       |       |
+| PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE |         |       |       |
+|                                       |                |       |       |
+| SERVICIOS TÉCNICOS                    |                |       |       |
+|                                       |                |       |       |
+| VIAJES                                |                |       |       |
+|                                       |                |       |       |
+| TOTAL                                 |                |       |       |
+
+
 ### 6.2 Necesidades de Financiamiento:
 Identificamos nuestras necesidades de financiamiento para respaldar nuestras operaciones y planes de crecimiento. Estas necesidades pueden incluir financiamiento para inversiones en tecnología, contratación de personal, expansión geográfica, marketing y otros fines estratégicos. Evaluamos diversas opciones de financiamiento, como capital propio, préstamos bancarios, inversores privados o financiamiento público, para determinar la mejor solución para nuestras necesidades financieras y objetivos comerciales.
+
+<< Indique qué recursos considera deben ser financiados y liste posibles fuentes con las que cree puede adquirir los recursos (créditos, aportes de socios, venta de porcentaje de la compañia, etc >>
 
 ## Sección 7. Implementación
 
@@ -185,9 +214,15 @@ Identificamos nuestras necesidades de financiamiento para respaldar nuestras ope
 - Desarrollo de un cronograma detallado y realista que refleje las etapas de desarrollo de software, desde el diseño hasta el lanzamiento.
 - Inclusión de hitos clave que sean realistas y reflejen objetivos importantes en el ciclo de vida del desarrollo.
 - Asegurarse de que el cronograma permita la flexibilidad necesaria para adaptarse a los cambios sin comprometer las fechas de entrega.
+
+<< Elabore un cronograma pensando en “la realidad”, es decir, proyectando la construcción y puesta en marcha del proyecto de emprendimiento independiente de los tiempos académicos >>
+
+
 ### 7.2 Hitos Clave:
 - Definir hitos claros y medibles que sean alcanzables y contribuyan significativamente al progreso del proyecto.
 - Asegurarse de que cada hito esté alineado con los objetivos generales del proyecto y tenga un propósito claro dentro del marco de trabajo ágil.
+<< Mencione momentos que resulten decisivos y que deben procurar cumplirse en el instante planeado para garantizar el éxito del proyecto >>
+
 ### 7.3 Recursos Necesarios:
 - Identificar de manera precisa los recursos necesarios, incluyendo personal, tecnología y tiempo.
 - Justificar cada recurso en función de su contribución al proyecto para optimizar el presupuesto y la asignación de recursos.
