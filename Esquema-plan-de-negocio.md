@@ -24,22 +24,36 @@ Nicolas Tovar Almanza | ntovara@eafit.edu.co | COO
 </div>
 
 ### 1.3 Productos/Servicios:
+### Servicios y Productos de la Empresa de Software
 
-Desarrollamos aplicaciones móviles y web personalizadas para organizaciones, ofreciendo una amplia gama de servicios que incluyen:
+#### Desarrollo de Software Personalizado
+Desarrollamos soluciones tecnologicas para nuestros clientes, ofreciendo una amplia gama de servicios que incluyen:
 
-- Análisis de necesidades: Evaluamos detalladamente las necesidades específicas de cada cliente, comprendiendo sus objetivos y valores fundamentales, para ofrecer soluciones innovadoras y personalizadas que se alineen perfectamente con su misión.
+- **Análisis de Necesidades:** Evaluamos detalladamente las necesidades específicas de cada cliente, comprendiendo sus objetivos y valores fundamentales, para ofrecer soluciones innovadoras y personalizadas que se alineen perfectamente con su misión.
+  
+- **Diseño Atractivo y Funcional:** Creamos diseños atractivos y funcionales que no solo sean visualmente atractivos, sino también intuitivos y fáciles de usar para los usuarios finales. Nos aseguramos de que el diseño refleje la identidad de la organización y se adapte a las necesidades específicas del proyecto.
 
-- Diseño atractivo y funcional: Creamos diseños atractivos y funcionales que no solo sean visualmente atractivos, sino también intuitivos y fáciles de usar para los usuarios finales. Nos aseguramos de que el diseño refleje la identidad de la organización y se adapte a las necesidades específicas del proyecto.
+- **Desarrollo con Metodologías Ágiles:** Utilizamos metodologías ágiles como Scrum para garantizar entregas rápidas y eficientes. Esto nos permite adaptarnos a los cambios en los requisitos del proyecto y mantener una comunicación constante con nuestros clientes para asegurar su satisfacción.
 
-- Análisis de UX: Realizamos un análisis exhaustivo de la experiencia del usuario (UX) para garantizar que la aplicación sea fácil de usar, accesible y cumpla con las expectativas de los usuarios. Nos enfocamos en la usabilidad, la accesibilidad y la satisfacción del usuario para crear una experiencia de usuario óptima.
+- **Implementación en Diferentes Plataformas:** Desarrollamos aplicaciones para diversas plataformas como iOS, Android y web, asegurando una amplia cobertura de usuarios y una experiencia consistente en todas las plataformas.
 
-- Desarrollo con metodologías ágiles: Utilizamos metodologías ágiles como Scrum para garantizar entregas rápidas y eficientes. Esto nos permite adaptarnos a los cambios en los requisitos del proyecto y mantener una comunicación constante con nuestros clientes para asegurar su satisfacción.
+#### Soporte Técnico y Resolución de Problemas
 
-- Implementación en diferentes plataformas: Desarrollamos aplicaciones para diversas plataformas como iOS, Android y web, asegurando una amplia cobertura de usuarios y una experiencia consistente en todas las plataformas.
+- **Mantenimiento y Soporte Continuo:** Ofrecemos servicios de mantenimiento y soporte continuo para garantizar el funcionamiento óptimo de las aplicaciones a lo largo del tiempo. Esto incluye actualizaciones regulares, corrección de errores y soporte técnico para resolver cualquier problema que pueda surgir.
 
-- Mantenimiento y soporte continuo: Ofrecemos servicios de mantenimiento y soporte continuo para garantizar el funcionamiento óptimo de las aplicaciones a lo largo del tiempo. Esto incluye actualizaciones regulares, corrección de errores y soporte técnico para resolver cualquier problema que pueda surgir.
+- **Análisis de UX:** Realizamos un análisis exhaustivo de la experiencia del usuario (UX) para garantizar que la aplicación sea fácil de usar, accesible y cumpla con las expectativas de los usuarios. Nos enfocamos en la usabilidad, la accesibilidad y la satisfacción del usuario para crear una experiencia de usuario óptima.
 
-- Testing y garantía de calidad: Realizamos pruebas exhaustivas para garantizar la calidad y funcionalidad de las aplicaciones. Nuestro equipo de testing se asegura de que todas las funcionalidades estén correctamente implementadas y que la aplicación funcione de manera fluida y sin problemas para los usuarios finales.
+- **Testing y Garantía de Calidad:** Realizamos pruebas exhaustivas para garantizar la calidad y funcionalidad de las aplicaciones. Nuestro equipo de testing se asegura de que todas las funcionalidades estén correctamente implementadas y que la aplicación funcione de manera fluida y sin problemas para los usuarios finales.
+
+#### Otros Servicios Adicionales
+
+- **Consultoría en Tecnología:** Brindamos servicios de consultoría en tecnología para ayudar a las organizaciones a tomar decisiones informadas sobre sus estrategias tecnológicas. Esto incluye asesoramiento en la selección de tecnologías adecuadas, planificación de proyectos y optimización de procesos.
+
+- **Integración de Sistemas:** Nos especializamos en la integración de sistemas para garantizar la interoperabilidad y la comunicación efectiva entre diferentes aplicaciones y plataformas. Esto incluye integración de API, sistemas de terceros y servicios en la nube.
+
+- **Desarrollo de Prototipos Rápidos:** Ofrecemos servicios de desarrollo de prototipos rápidos para validar conceptos y obtener retroalimentación temprana de los usuarios. Esto ayuda a reducir el tiempo de desarrollo y minimizar los riesgos asociados con nuevos proyectos.
+
+Con estos servicios y productos, nuestra empresa de software está comprometida a proporcionar soluciones de software innovadoras, funcionales y de alta calidad que satisfagan las necesidades específicas de nuestros clientes y mejoren su eficiencia y productividad.
 
 ### 1.4 Mercado Objetivo:
 
