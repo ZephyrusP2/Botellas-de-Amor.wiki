@@ -176,6 +176,8 @@ Nuestras proyecciones financieras están basadas en un análisis detallado de nu
 * Flujo de efectivo: Evaluación de los flujos de efectivo entrantes y salientes para garantizar la liquidez y la viabilidad financiera a corto y largo plazo.
 
 
+# **NICOLAS  **
+
 << Elabore un presupuesto global para la ejecución del proyecto, considerando una tabla como la que se muestra a continuación. Puede agregar, eliminar o modificar los campos de la tabla a su conveniencia. Desglose cada componente según lo vea necesario.>>
 
 |  RUBROS                               | Fuentes Propias| Otras fuentes | TOTAL |
@@ -206,9 +208,12 @@ Nuestras proyecciones financieras están basadas en un análisis detallado de nu
 ### 6.2 Necesidades de Financiamiento:
 Identificamos nuestras necesidades de financiamiento para respaldar nuestras operaciones y planes de crecimiento. Estas necesidades pueden incluir financiamiento para inversiones en tecnología, contratación de personal, expansión geográfica, marketing y otros fines estratégicos. Evaluamos diversas opciones de financiamiento, como capital propio, préstamos bancarios, inversores privados o financiamiento público, para determinar la mejor solución para nuestras necesidades financieras y objetivos comerciales.
 
+# **NICOLAS  ** 
+
 << Indique qué recursos considera deben ser financiados y liste posibles fuentes con las que cree puede adquirir los recursos (créditos, aportes de socios, venta de porcentaje de la compañia, etc >>
 
 ## Sección 7. Implementación
+# **NICOLAS  **
 
 ### 7.1 Cronograma:
 - Desarrollo de un cronograma detallado y realista que refleje las etapas de desarrollo de software, desde el diseño hasta el lanzamiento.
@@ -217,11 +222,14 @@ Identificamos nuestras necesidades de financiamiento para respaldar nuestras ope
 
 << Elabore un cronograma pensando en “la realidad”, es decir, proyectando la construcción y puesta en marcha del proyecto de emprendimiento independiente de los tiempos académicos >>
 
+# **DAVID**
 
 ### 7.2 Hitos Clave:
 - Definir hitos claros y medibles que sean alcanzables y contribuyan significativamente al progreso del proyecto.
 - Asegurarse de que cada hito esté alineado con los objetivos generales del proyecto y tenga un propósito claro dentro del marco de trabajo ágil.
 << Mencione momentos que resulten decisivos y que deben procurar cumplirse en el instante planeado para garantizar el éxito del proyecto >>
+
+# **DAVID **
 
 ### 7.3 Recursos Necesarios:
 - Identificar de manera precisa los recursos necesarios, incluyendo personal, tecnología y tiempo.
@@ -229,9 +237,13 @@ Identificamos nuestras necesidades de financiamiento para respaldar nuestras ope
 
 ## Sección 8. Riesgos y Contingencias
 
+# **DAVID **
 ### 8.1 Análisis de Riesgos:
 - Realizar una identificación exhaustiva de posibles riesgos, tanto internos como externos, que podrían afectar el proyecto.
 - Evaluar la probabilidad y el impacto potencial de cada riesgo identificado para priorizar la respuesta y mitigación.
+
+# **DAVID **
+
 ### 8.2 Estrategias de Contingencia:
 - Desarrollar estrategias de contingencia pertinentes y efectivas para los riesgos que no se pueden evitar.
 - Preparar planes de acción concretos para cada riesgo, detallando las respuestas específicas para mitigar o manejar esos riesgos.
