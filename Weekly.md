@@ -593,9 +593,9 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 | Preguntas                             | Respuestas                           |
 | ------------------------------------- | ------------------------------------ |
-| ¿Qué hiciste la semana pasada?        |    |
-| ¿Qué harás esta semana?               |    |
-| ¿Tienes algún obstáculo en el camino? |    |
+| ¿Qué hiciste la semana pasada?        |  Estuve revisando las historias de usuario asignadas   |
+| ¿Qué harás esta semana?               |  Corregir los bugs de la aplicacion como mensajes de mis historias de usuario pasadas |
+| ¿Tienes algún obstáculo en el camino? |  Entender los errores y preguntar que fue lo sucedido   |
 
 ---
 
@@ -651,9 +651,9 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 | Preguntas                             | Respuestas                           |
 | ------------------------------------- | ------------------------------------ |
-| ¿Qué hiciste la semana pasada?        |    |
-| ¿Qué harás esta semana?               |    |
-| ¿Tienes algún obstáculo en el camino? |    |
+| ¿Qué hiciste la semana pasada?        |  Terminacion de los bugs de la aplicacion correspondientes |
+| ¿Qué harás esta semana?               |  Completar las tareas faltantes asignadas    |
+| ¿Tienes algún obstáculo en el camino? |  Ninguno |
 
 ---
 
@@ -672,7 +672,7 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 | Preguntas                             | Respuestas                             |
 | ------------------------------------- | -------------------------------------- |
 | ¿Qué hiciste la semana pasada?        |  Terminar el CRUD de proyecto y terminar el protocolo  |
-| ¿Qué harás esta semana?               |   El CRUD de datos curiosos y las estadisticas  |
+| ¿Qué harás esta semana?               |  El CRUD de datos curiosos y las estadisticas  |
 | ¿Tienes algún obstáculo en el camino? |  Ninguno   |
 
 ---
