@@ -1,4 +1,4 @@
-## Entregable 2
+## Entregable 3
 
 ### Vista Lógica - Diagrama de Clases de Diseño
 
@@ -32,4 +32,3 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/97ac70a8-25d4-478f-80c6-f4ad584a8d90" />
 </p>
 
-## Entregable 3
