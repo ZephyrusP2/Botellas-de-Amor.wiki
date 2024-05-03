@@ -1,4 +1,3 @@
-## Entregable 3
 
 ### Vista Lógica - Diagrama de Clases de Diseño
 
