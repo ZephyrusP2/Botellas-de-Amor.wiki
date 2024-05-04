@@ -633,9 +633,9 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 | Preguntas                             | Respuestas                                |
 | ------------------------------------- | ----------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |        |
-| ¿Qué harás esta semana?               |        |
-| ¿Tienes algún obstáculo en el camino? |        |
+| ¿Qué hiciste la semana pasada?        | Estadísticas del usuario       |
+| ¿Qué harás esta semana?               | Estadísticas del panel de administrador       |
+| ¿Tienes algún obstáculo en el camino? | No       |
 
 ## Semana 13
 
@@ -691,9 +691,9 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 | Preguntas                             | Respuestas                                |
 | ------------------------------------- | ----------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |        |
-| ¿Qué harás esta semana?               |        |
-| ¿Tienes algún obstáculo en el camino? |        |
+| ¿Qué hiciste la semana pasada?        | Estadísticas del panel de administrador       |
+| ¿Qué harás esta semana?               | Casos de prueba para cada historia de usuario de este sprint       |
+| ¿Tienes algún obstáculo en el camino? | No       |
 
 
 
