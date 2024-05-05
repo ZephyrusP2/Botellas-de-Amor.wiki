@@ -240,28 +240,51 @@ Identificamos nuestras necesidades de financiamiento para respaldar nuestras ope
 
 << Elabore un cronograma pensando en “la realidad”, es decir, proyectando la construcción y puesta en marcha del proyecto de emprendimiento independiente de los tiempos académicos >>
 
-# **DAVID**
 
 ### 7.2 Hitos Clave:
-- Definir hitos claros y medibles que sean alcanzables y contribuyan significativamente al progreso del proyecto.
-- Asegurarse de que cada hito esté alineado con los objetivos generales del proyecto y tenga un propósito claro dentro del marco de trabajo ágil.
-<< Mencione momentos que resulten decisivos y que deben procurar cumplirse en el instante planeado para garantizar el éxito del proyecto >>
-
-# **DAVID**
+- Definición de Requerimientos: Establecer los requisitos del proyecto en colaboración con el cliente para garantizar una comprensión clara de las expectativas y objetivos.
+- Diseño de Prototipo: Desarrollar un prototipo inicial para obtener retroalimentación temprana del cliente y validar el enfoque de diseño y funcionalidad.
+- Inicio del Desarrollo: Comenzar la fase de desarrollo del software utilizando metodologías ágiles para garantizar entregas rápidas y adaptabilidad a los cambios.
+- Prueba de Concepto: Realizar pruebas exhaustivas del concepto para asegurar su viabilidad y funcionalidad antes de avanzar a etapas de desarrollo más avanzadas.
+- Implementación Piloto: Lanzar una versión piloto del software para evaluación y retroalimentación por parte de usuarios reales y ajustes finales antes del lanzamiento completo.
+- Lanzamiento Oficial: Desplegar la versión final del software, acompañada de estrategias de marketing y promoción para maximizar su impacto y alcance.
+- Evaluación Post-Lanzamiento: Realizar una evaluación exhaustiva después del lanzamiento para recopilar comentarios, identificar áreas de mejora y ajustar la estrategia según sea necesario.
 
 ### 7.3 Recursos Necesarios:
-- Identificar de manera precisa los recursos necesarios, incluyendo personal, tecnología y tiempo.
-- Justificar cada recurso en función de su contribución al proyecto para optimizar el presupuesto y la asignación de recursos.
+- Personal:
+Desarrolladores de software con experiencia en el desarrollo de aplicaciones móviles y web.
+Diseñadores gráficos para crear interfaces atractivas y funcionales.
+Gerentes de proyecto para coordinar las actividades del equipo y garantizar el cumplimiento de los plazos.
+Personal de pruebas y calidad para realizar pruebas exhaustivas y garantizar la calidad del software.
+- Tecnología:
+Equipos informáticos y dispositivos móviles para el desarrollo y prueba de aplicaciones.
+Software de desarrollo, como entornos de desarrollo integrados (IDE), herramientas de diseño gráfico y suites de pruebas.
+Plataformas de alojamiento web y servidores para implementación y hosting de aplicaciones.
+- Tiempo:
+Asignación de tiempo suficiente para cada fase del proyecto, incluyendo diseño, desarrollo, pruebas y lanzamiento.
+Programación de reuniones regulares con el cliente para revisar el progreso y recopilar retroalimentación.
+- Presupuesto:
+Fondos suficientes para cubrir los costos operativos, salarios del personal, licencias de software y otros gastos relacionados con el proyecto.
+Establecimiento de un presupuesto para actividades de marketing y promoción para el lanzamiento del producto.
+- Formación y Capacitación:
+Capacitación continua para el personal en nuevas tecnologías, metodologías de desarrollo y prácticas de gestión de proyectos.
+Programas de formación para clientes y usuarios finales sobre el uso y funcionamiento del software.
+- Apoyo Externo:
+Posibilidad de contar con servicios externos, como consultores especializados en tecnología, en caso de necesidad.
+Acceso a recursos adicionales, como bibliotecas de código abierto y comunidades en línea, para resolver problemas técnicos y obtener soporte adicional si es necesario.
+- Infraestructura:
+Espacio de trabajo adecuado para el equipo, equipado con computadoras, software y otras herramientas necesarias.
+Acceso a internet de alta velocidad y sistemas de comunicación eficientes para facilitar la colaboración y el intercambio de información dentro del equipo y con el cliente.
 
 ## Sección 8. Riesgos y Contingencias
 
-# **DAVID**
 ### 8.1 Análisis de Riesgos:
-- Realizar una identificación exhaustiva de posibles riesgos, tanto internos como externos, que podrían afectar el proyecto.
-- Evaluar la probabilidad y el impacto potencial de cada riesgo identificado para priorizar la respuesta y mitigación.
+- Cambios en los Requerimientos: La falta de claridad en los requisitos del cliente podría llevar a cambios frecuentes, lo que podría afectar el cronograma y el presupuesto del proyecto.
+- Problemas de Comunicación: La comunicación ineficaz con el cliente o dentro del equipo podría resultar en malentendidos, retrasos en la entrega y falta de alineación en los objetivos.
+- Problemas de Calidad: Errores de desarrollo o falta de pruebas adecuadas podrían resultar en un producto final de baja calidad, lo que afectaría la satisfacción del cliente y la reputación de la fundación.
 
-# **DAVID**
 
 ### 8.2 Estrategias de Contingencia:
-- Desarrollar estrategias de contingencia pertinentes y efectivas para los riesgos que no se pueden evitar.
-- Preparar planes de acción concretos para cada riesgo, detallando las respuestas específicas para mitigar o manejar esos riesgos.
+- Revisiones Constantes de Requerimientos: Mantener una comunicación abierta y revisar regularmente los requisitos con el cliente para identificar y abordar cualquier cambio o ajuste necesario.
+- Mejora de la Comunicación: Establecer canales de comunicación claros y fomentar una cultura de transparencia y colaboración dentro del equipo y con el cliente para evitar malentendidos y resolver problemas de manera proactiva.
+- Implementación de Procesos de Control de Calidad: Establecer procesos rigurosos de control de calidad, incluidas pruebas exhaustivas y revisiones periódicas, para garantizar la calidad del producto final y mitigar riesgos relacionados con problemas de calidad.
