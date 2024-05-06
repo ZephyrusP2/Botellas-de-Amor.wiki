@@ -4,7 +4,7 @@
 
 **Tester:** Sergio Cordoba
 
-**Clases/Archivos a verificar:** `app\src\templates\Info.jsx` 
+**Clases/Archivos a verificar:** `app\src\templates\Conocenos.jsx` 
 
 | Criterio a verificar                              | Cumple? | Justificación | Cumple? | Justificación | Notas adicionales |
 | ------------------------------------------------- | ------- | ------------- | ------- | ------------- | ----------------- |
