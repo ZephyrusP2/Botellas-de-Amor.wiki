@@ -23,4 +23,4 @@
 | Cumplimiento de estándares de codificación segura |     Si           |               |      Si          |               |                   |
 | Comentarios no redundantes                        |     No    |     No los hay          |     No    |         No hay      |                   |
 | Facilidad de mantenimiento                        |       Si         |               |     Si           |               |                   |
-| Manejo de excepciones y errores de usuario        |       Si         |               |         |     Si                 |                   |
+| Manejo de excepciones y errores de usuario        |       Si         |               |     Si           |     |                   |
