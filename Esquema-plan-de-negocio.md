@@ -194,33 +194,20 @@ Nuestras proyecciones financieras están basadas en un análisis detallado de nu
 * Flujo de efectivo: Evaluación de los flujos de efectivo entrantes y salientes para garantizar la liquidez y la viabilidad financiera a corto y largo plazo.
 
 
-# **NICOLAS**
+| Rubro                     | Descripción                                                                                                                                                                                                                                                                                                                                                                                               | Fuentes Propias  | Otras Fuentes | TOTAL        |
+|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|---------------|--------------|
+| PERSONAL                  | Salarios del equipo de desarrollo                                                                                                                                                                                                                                                                                                                                                                       | $ 90,000,000    | $ 10,000,000  | $ 100,000,000 |
+| EQUIPOS                   | Equipos de cómputo, dispositivos móviles, licencias de software                                                                                                                                                                                                                                                                                                                                         | $ 60,000,000    | $ 40,000,000  | $ 100,000,000 |
+| SOFTWARE                  | herramientas de desarrollo                                                                                                                                                                                                                                                                                                                                                       | $ 30,000,000    | $ 20,000,000  | $ 50,000,000  |
+| MATERIALES                |  papeleria                                                                                                                                                                                                                                                                                                                                                                                                         | $ 3,000,000     | $ -           | $ 3,000,000   |
+| SALIDAS DE CAMPO          | Gastos de transporte, alojamiento, alimentación                                                                                                                                                                                                                                                                                                                                                         | $ 9,000,000     | $ -           | $ 9,000,000   |
+| MATERIAL BIBLIOGRÁFICO    | Libros, revistas, suscripciones a recursos educativos                                                                                                                                                                                                                                                                                                                                                   | $ 2,000,000     | $ -           | $ 2,000,000   |
+| PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE | Costos asociados a la protección intelectual (patentes, registro de software)                                                                                                                                                                                                                                                                                                                           | $ 10,000,000    | $ -           | $ 10,000,000  |
+| SERVICIOS TÉCNICOS        | Servicios de consultoría, auditorías de calidad, servicios de soporte técnico                                                                                                                                                                                                                                                                                                                           | $ 20,000,000    | $ -           | $ 20,000,000  |
+| VIAJES                    | Costos asociados a viajes de negocio, conferencias, reuniones con clientes                                                                                                                                                                                                                                                                                                                              | $ 15,000,000    | $ 8,000,000   | $ 23,000,000  |
+| **TOTAL**                 |                                                                                                                                                                                                                                                                                                                                                                                                           | **$ 239,000,000** | **$ 78,000,000** | **$ 317,000,000** |
 
-<< Elabore un presupuesto global para la ejecución del proyecto, considerando una tabla como la que se muestra a continuación. Puede agregar, eliminar o modificar los campos de la tabla a su conveniencia. Desglose cada componente según lo vea necesario.>>
 
-|  RUBROS                               | Fuentes Propias| Otras fuentes | TOTAL |
-|---------------------------------------|----------------|-------|-------|
-| Propio (equipo emprendedor)           |                |       |       |
-| Otras fuentes                         |                |       |       |
-| PERSONAL                              |                |       |       |
-|                                       |                |       |       |
-| EQUIPOS                               |                |       |       |
-|                                       |                |       |       |
-| SOFTWARE                              |                |       |       |
-|                                       |                |       |       |
-| MATERIALES                            |                |       |       |
-|                                       |                |       |       |
-| SALIDAS DE CAMPO                      |                |       |       |
-|                                       |                |       |       |
-| MATERIAL BIBLIOGRÁFICO                |                |       |       |
-|                                       |                |       |       |
-| PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE |         |       |       |
-|                                       |                |       |       |
-| SERVICIOS TÉCNICOS                    |                |       |       |
-|                                       |                |       |       |
-| VIAJES                                |                |       |       |
-|                                       |                |       |       |
-| TOTAL                                 |                |       |       |
 
 
 ### 6.2 Necesidades de Financiamiento:
