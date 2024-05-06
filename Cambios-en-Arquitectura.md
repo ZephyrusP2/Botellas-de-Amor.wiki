@@ -31,3 +31,16 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/97ac70a8-25d4-478f-80c6-f4ad584a8d90" />
 </p>
 
+## Entregable 3
+
+### Vista Lógica - Diagrama de Clases de Diseño
+
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/76dd344c-0425-4725-9255-6065f0f92ffb" />
+</p>
+
+### Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)
+
+<p align="center">
+  <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/c32004d8-a934-4d21-a9d9-7aafe11fb7c7" />
+</p>
