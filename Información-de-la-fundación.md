@@ -12,9 +12,9 @@
 | Métodos pequeños                                  |     Si    |               |  Si       |               |                   |
 | Comentarios adecuados                             |   Si      |               |  Si       |               |                   |
 | No duplicación de código                          |     Si    |               |    Si     |               |                   |
-| Manejo de excepciones                             |         |               |         |               |                   |
-| Manejo de recursos                                |         |               |         |               |                   |
-| Consistencia de estilo                            |         |               |         |               |                   |
+| Manejo de excepciones                             |       Si  |               |      Si        |               |                   |
+| Manejo de recursos                                |       Si  |               |     Si         |               |                   |
+| Consistencia de estilo                            |         Si|               |     Si         |               |                   |
 | Documentación de funciones                        |     No    |       Las funciones son fáciles de entender        |  No       |       No se evidencia        |                   |
 | Control de versiones                              |    Si     |               |     Si    |               |                   |
 | Legibilidad del código                            |    Si     |               |      Si   |               |                   |
