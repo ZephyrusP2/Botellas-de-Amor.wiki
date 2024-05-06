@@ -246,14 +246,15 @@ Identificamos nuestras necesidades de financiamiento para respaldar nuestras ope
   - Crowdfunding para campañas de marketing y promoción específicas.
 
 ## Sección 7. Implementación
-# **NICOLAS**
 
 ### 7.1 Cronograma:
 - Desarrollo de un cronograma detallado y realista que refleje las etapas de desarrollo de software, desde el diseño hasta el lanzamiento.
 - Inclusión de hitos clave que sean realistas y reflejen objetivos importantes en el ciclo de vida del desarrollo.
 - Asegurarse de que el cronograma permita la flexibilidad necesaria para adaptarse a los cambios sin comprometer las fechas de entrega.
 
-<< Elabore un cronograma pensando en “la realidad”, es decir, proyectando la construcción y puesta en marcha del proyecto de emprendimiento independiente de los tiempos académicos >>
+
+![cronograma](https://github.com/ZephyrusP2/Botellas-de-Amor/assets/140737499/a40b4d3c-1c6d-49c3-856c-7e4a10fcaf0a)
+
 
 
 ### 7.2 Hitos Clave:
