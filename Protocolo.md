@@ -46,7 +46,7 @@ Imagina que eres un administrador de Botellas de Amor y tienes que crear un reto
 
 **Objetivo específico:** Observar si el usuario completa la tarea correctamente y medir el tiempo.
 
-**Criterio de validez:** Al menos 4 de 5 usuarios completan la tarea correctamente en menos de 40 segundos.
+**Criterio de validez:** Al menos 4 de 5 usuarios completan la tarea correctamente en menos de 50 segundos.
 
 
 ### **Hipótesis #2**
