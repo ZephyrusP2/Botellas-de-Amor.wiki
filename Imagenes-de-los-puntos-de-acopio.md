@@ -10,7 +10,7 @@
 | ------------------------------------------------- | ------- | ---------------------------- | ------- | ------------- | ----------------- |
 | Nombres descriptivos                              | Si      |                              | Si        |               |                   |
 | Métodos pequeños                                  | Si      |                              | Si        |               |                   |
-| Comentarios adecuados                             | No      | El código se explica solo    | No        |               |                   |
+| Comentarios adecuados                             | No      | El código se explica solo    | No        | No se evidencia              |                   |
 | No duplicación de código                          | Si      |                              | Si        |               |                   |
 | Manejo de excepciones                             | Si      |                              | Si        |               |                   |
 | Manejo de recursos                                | Si      |                              | Si        |               |                   |
