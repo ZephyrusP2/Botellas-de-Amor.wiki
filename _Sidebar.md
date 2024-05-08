@@ -29,3 +29,4 @@
   - **[Evidencia Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Ceremonias)**
   - **[Esquema Plan De negocio](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Esquema-plan-de-negocio)**
   - **[Protocolo](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Protocolo)**
+- **[Análisis de resultados - prueba usabilidad](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/An%C3%A1lisis-de-resultados)**
