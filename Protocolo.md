@@ -71,7 +71,7 @@ El usuario tendrá un alto nivel de satisfacción frente a la aplicación del pa
 
 **Objetivo específico:** Observar los resultados del SUS.
 
-**Criterio de validez:** El puntaje del SUS es mayor a 67%.
+**Criterio de validez:** El puntaje del SUS es mayor a 68.
 
 
 ### **Hipótesis #4**
