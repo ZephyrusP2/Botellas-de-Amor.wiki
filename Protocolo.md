@@ -79,7 +79,7 @@ El usuario percibe adecuada y rápidamente los iconos de crear y editar.
 
 **Objetivo específico:** Observar el tiempo que tomo para la primera fijación.
 
-**Criterio de validez:** Los elementos marcados son vistos en menos de 5 segundos por 4 de 5 usuarios.
+**Criterio de validez:** Los elementos marcados son vistos en menos de 10 segundos en promedio.
 
 ### Fuentes
 - [Usability Test Checklist](https://www.nngroup.com/articles/usability-test-checklist/)
