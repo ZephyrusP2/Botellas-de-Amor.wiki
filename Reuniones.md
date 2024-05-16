@@ -1,4 +1,24 @@
-# Reportes Semanales 📋
+## Enlaces a las Actas de Reunión
+
+- [Acta de Reunión - Semana 3](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-3)
+- [Acta de Reunión - Semana 4](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-4)
+- [Acta de Reunión - Semana 5](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-5)
+- [Retrospectiva Sprint 0](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Retrospectiva-Sprint-0)
+- [Planeación Sprint 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Planeaci%C3%B3n-Sprint-1)
+- [Acta de Reunión - Semana 7](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-7)
+- [Acta de Reunión - Semana 8](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-8)
+- [Acta de Reunión - Semana 9](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-9)
+- [Acta de Reunión - Semana 10](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-10)
+- [Retrospectiva Sprint 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Retrospectiva-Sprint-1)
+- [Planeación Sprint 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Planeaci%C3%B3n-Sprint-2)
+- [Acta de Reunión - Semana 11](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-11)
+- [Acta de Reunión - Semana 12](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-12)
+- [Acta de Reunión - Semana 13](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-13)
+- [Acta de Reunión - Semana 14](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-14)
+- [Retrospectiva Sprint 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Retrospectiva-de-Sprint-2)
+- [Planeación Sprint 3](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Planeaci%C3%B3n-Sprint-3)
+- [Acta de Reunión - Semana 15](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-15)
+- [Acta de Reunión - Semana 16](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-16)
 
 La sección proporciona un registro conciso de las discusiones, decisiones y acciones de cada semana. Garantiza transparencia, responsabilidad y una fácil referencia para los miembros del equipo y las partes interesadas, fomentando una comunicación efectiva y un seguimiento del progreso.
 
@@ -237,26 +257,31 @@ La sección proporciona un registro conciso de las discusiones, decisiones y acc
 # Retrospectiva de Sprint 0️⃣
 
 ## 1. Establecer el objetivo de la reunión
+
 El objetivo de esta reunión es conocer cuáles fueron los errores que se cometieron en este sprint 0 y cómo podemos mejorar esto para poder aplicarlo en nuestro próximo sprint.
 
 ## 2. Recopile comentarios del equipo
 
 ### ¿Qué salió bien en el último sprint?
-* El buen trabajo en equipo
-* La comunicación 
-* El desarrollo de las tareas 
-* La gestión de las historias de usuario
+
+- El buen trabajo en equipo
+- La comunicación
+- El desarrollo de las tareas
+- La gestión de las historias de usuario
 
 ### ¿Qué salió mal?
-* Nada
+
+- Nada
 
 ### ¿Qué aprendimos?
-* El manejo del tiempo
-* El trabajo en equipo
-* El desarrollo de las historias de usuario
+
+- El manejo del tiempo
+- El trabajo en equipo
+- El desarrollo de las historias de usuario
 
 ### ¿Qué deberíamos hacer diferente la próxima vez?
-* Nada, todo salió bien
+
+- Nada, todo salió bien
 
 # Sprint 1 📅
 
@@ -283,11 +308,11 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 **David Gonzalez Tamayo**
 
-| Preguntas                             | Respuestas                                          |
-| ------------------------------------- | --------------------------------------------------- |
+| Preguntas                             | Respuestas                                     |
+| ------------------------------------- | ---------------------------------------------- |
 | ¿Qué hiciste la semana pasada?        | Aprrender un nuevo lenguaje que es reac native |
-| ¿Qué harás esta semana?               | Empezar las tareas del perfil de usuario                                                    |
-| ¿Tienes algún obstáculo en el camino? | Ninguno                                                    |
+| ¿Qué harás esta semana?               | Empezar las tareas del perfil de usuario       |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                        |
 
 ---
 
@@ -342,11 +367,11 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 **David Gonzalez Tamayo**
 
-| Preguntas                             | Respuestas                                          |
-| ------------------------------------- | --------------------------------------------------- |
+| Preguntas                             | Respuestas                                            |
+| ------------------------------------- | ----------------------------------------------------- |
 | ¿Qué hiciste la semana pasada?        | Empece con las tareas asignadas del perfil de usuario |
-| ¿Qué harás esta semana?               | Finalizar las asignaciones                                                    |
-| ¿Tienes algún obstáculo en el camino? | Ninguno                                                   |
+| ¿Qué harás esta semana?               | Finalizar las asignaciones                            |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                               |
 
 ---
 
@@ -399,11 +424,11 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 **David Gonzalez Tamayo**
 
-| Preguntas                             | Respuestas                                          |
-| ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada?        | Realice la vista de perfil de usuario y a su vez editar y eliminar usuario |
-| ¿Qué harás esta semana?               | Mejorar los bug del perfil de usuario y terminar una tarea del sprint pasado                                                    |
-| ¿Tienes algún obstáculo en el camino? | Ninguno                                                    |
+| Preguntas                             | Respuestas                                                                   |
+| ------------------------------------- | ---------------------------------------------------------------------------- |
+| ¿Qué hiciste la semana pasada?        | Realice la vista de perfil de usuario y a su vez editar y eliminar usuario   |
+| ¿Qué harás esta semana?               | Mejorar los bug del perfil de usuario y terminar una tarea del sprint pasado |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                                      |
 
 ---
 
@@ -435,7 +460,6 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 | ¿Qué harás esta semana?               | El CRUD de los retos y de la botella interactiva |
 | ¿Tienes algún obstáculo en el camino? | No                                               |
 
-
 ## Semana 10
 
 **Manuel Arango Gómez**
@@ -448,74 +472,79 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 ---
 
 **Nicolas Tovar Almanza**
-| Preguntas                             | Respuestas                                     |
+| Preguntas | Respuestas |
 | ------------------------------------- | ---------------------------------------------- |
 | ¿Qué hiciste la semana pasada? | Termine mis historias de usuario asignadas |
 | ¿Qué harás esta semana? | Estaré en la entrega del sprint 1 |
 | ¿Tienes algún obstáculo en el camino? | Ninguno |
+
 ---
 
 **David Gonzalez Tamayo**
 
-| Preguntas                             | Respuestas                                          |
-| ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada? | Termine mis historias de usuario asignadas |
-| ¿Qué harás esta semana? | Estaré en la entrega del sprint 1 |
-| ¿Tienes algún obstáculo en el camino? | Ninguno |
+| Preguntas                             | Respuestas                                 |
+| ------------------------------------- | ------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Termine mis historias de usuario asignadas |
+| ¿Qué harás esta semana?               | Estaré en la entrega del sprint 1          |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                    |
 
 ---
 
 **Miguel Jaramillo Arenas**
 
-| Preguntas                             | Respuestas                      |
-| ------------------------------------- | ------------------------------- |
-| ¿Qué hiciste la semana pasada? | Termine mis historias de usuario asignadas |
-| ¿Qué harás esta semana? | Estaré en la entrega del sprint 1 |
-| ¿Tienes algún obstáculo en el camino? | Ninguno |
+| Preguntas                             | Respuestas                                 |
+| ------------------------------------- | ------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Termine mis historias de usuario asignadas |
+| ¿Qué harás esta semana?               | Estaré en la entrega del sprint 1          |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                    |
+
 ---
 
 **Miguel Sosa Villegas**
 
-| Preguntas                             | Respuestas                                                        |
-| ------------------------------------- | ----------------------------------------------------------------- |
-| ¿Qué hiciste la semana pasada? | Termine mis historias de usuario asignadas |
-| ¿Qué harás esta semana? | Estaré en la entrega del sprint 1 |
-| ¿Tienes algún obstáculo en el camino? | Ninguno |
+| Preguntas                             | Respuestas                                 |
+| ------------------------------------- | ------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Termine mis historias de usuario asignadas |
+| ¿Qué harás esta semana?               | Estaré en la entrega del sprint 1          |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                    |
+
 ---
 
 **Sergio Cordoba**
 
-| Preguntas                             | Respuestas                                       |
-| ------------------------------------- | ------------------------------------------------ |
-| ¿Qué hiciste la semana pasada? | Termine mis historias de usuario asignadas |
-| ¿Qué harás esta semana? | Estaré en la entrega del sprint 1 |
-| ¿Tienes algún obstáculo en el camino? | Ninguno |
+| Preguntas                             | Respuestas                                 |
+| ------------------------------------- | ------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Termine mis historias de usuario asignadas |
+| ¿Qué harás esta semana?               | Estaré en la entrega del sprint 1          |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                    |
 
 # Retrospectiva de Sprint 1️⃣
 
 ## 1. Establecer el objetivo de la reunión
+
 El objetivo de esta reunión es conocer cuáles fueron los errores que se cometieron en este sprint 1 y cómo podemos mejorar esto para poder aplicarlo en nuestro próximo sprint.
 
 ## 2. Recopile comentarios del equipo
 
 ### ¿Qué salió bien en el último sprint?
-* Ser organizados con las tareas
-* Asignación de las historias de usuario
-* Manejo de ramas para el desarrollo del sistema
 
+- Ser organizados con las tareas
+- Asignación de las historias de usuario
+- Manejo de ramas para el desarrollo del sistema
 
 ### ¿Qué salió mal?
-* Hubo problemas al momento de manejar tantas ramas y hacer merge
-* Gestión del tiempo
 
+- Hubo problemas al momento de manejar tantas ramas y hacer merge
+- Gestión del tiempo
 
 ### ¿Qué aprendimos?
-* A gestionar la forma en la que 7 personas programaríamos en el mismo desarrollo
-* A como trabajar con tantas ramas
+
+- A gestionar la forma en la que 7 personas programaríamos en el mismo desarrollo
+- A como trabajar con tantas ramas
 
 ### ¿Qué deberíamos hacer diferente la próxima vez?
-* Mejorar el uso de las ramas
 
+- Mejorar el uso de las ramas
 
 # Sprint 2 📅
 
@@ -532,51 +561,51 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 
 **Nicolas Tovar Almanza**
 
-| Preguntas                             | Respuestas                        |
-| ------------------------------------- | --------------------------------- |
-| ¿Qué hiciste la semana pasada? | Estuve en la presentación del sprint 1 |
-| ¿Qué harás esta semana? | Comenzare con la realización de las historias de usuarios asignadas para el sprint 2 |
-| ¿Tienes algún obstáculo en el camino? | Ninguno |
+| Preguntas                             | Respuestas                                                                           |
+| ------------------------------------- | ------------------------------------------------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Estuve en la presentación del sprint 1                                               |
+| ¿Qué harás esta semana?               | Comenzare con la realización de las historias de usuarios asignadas para el sprint 2 |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                                              |
 
 ---
 
 **David Gonzalez Tamayo**
 
-| Preguntas                             | Respuestas                                          |
-| ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada? | Estuve en la presentación del sprint 1 |
-| ¿Qué harás esta semana? | Comenzare con la realización de las historias de usuarios asignadas para el sprint 2 |
-| ¿Tienes algún obstáculo en el camino? | Ninguno |
+| Preguntas                             | Respuestas                                                                           |
+| ------------------------------------- | ------------------------------------------------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Estuve en la presentación del sprint 1                                               |
+| ¿Qué harás esta semana?               | Comenzare con la realización de las historias de usuarios asignadas para el sprint 2 |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                                              |
+
 ---
 
 **Miguel Jaramillo Arenas**
 
-| Preguntas                             | Respuestas                          |
-| ------------------------------------- | ----------------------------------- |
-| ¿Qué hiciste la semana pasada? | Estuve en la presentación del sprint 1 |
-| ¿Qué harás esta semana? | Comenzare con la realización de las historias de usuarios asignadas para el sprint 2 |
-| ¿Tienes algún obstáculo en el camino? | Ninguno |
+| Preguntas                             | Respuestas                                                                           |
+| ------------------------------------- | ------------------------------------------------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Estuve en la presentación del sprint 1                                               |
+| ¿Qué harás esta semana?               | Comenzare con la realización de las historias de usuarios asignadas para el sprint 2 |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                                              |
 
 ---
 
 **Miguel Sosa Villegas**
 
-| Preguntas                             | Respuestas                                               |
-| ------------------------------------- | -------------------------------------------------------- |
-| ¿Qué hiciste la semana pasada? | Estuve en la presentación del sprint 1 |
-| ¿Qué harás esta semana? | Comenzare con la realización de las historias de usuarios asignadas para el sprint 2 |
-| ¿Tienes algún obstáculo en el camino? | Ninguno |
+| Preguntas                             | Respuestas                                                                           |
+| ------------------------------------- | ------------------------------------------------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Estuve en la presentación del sprint 1                                               |
+| ¿Qué harás esta semana?               | Comenzare con la realización de las historias de usuarios asignadas para el sprint 2 |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                                              |
+
 ---
 
 **Sergio Cordoba**
 
-| Preguntas                             | Respuestas                                          |
-| ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada? | Estuve en la presentación del sprint 1 |
-| ¿Qué harás esta semana? | Comenzare con la realización de las historias de usuarios asignadas para el sprint 2 |
-| ¿Tienes algún obstáculo en el camino? | Ninguno |
-
-
+| Preguntas                             | Respuestas                                                                           |
+| ------------------------------------- | ------------------------------------------------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Estuve en la presentación del sprint 1                                               |
+| ¿Qué harás esta semana?               | Comenzare con la realización de las historias de usuarios asignadas para el sprint 2 |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                                              |
 
 ## Semana 12
 
@@ -584,58 +613,58 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 | Preguntas | Respuestas |
 |-----------|-----------|
 | ¿Qué hiciste la semana pasada? | Comencé el desarrollo del panel de análisis de datos para los usuarios |
-| ¿Qué harás esta semana? | Corregiré algunos bugs y errores y comenzare con la siguiente historia de usuario  |
+| ¿Qué harás esta semana? | Corregiré algunos bugs y errores y comenzare con la siguiente historia de usuario |
 | ¿Tienes algún obstáculo en el camino? | Ninguno |
 
 ---
 
 **Nicolas Tovar Almanza**
 
-| Preguntas                             | Respuestas                           |
-| ------------------------------------- | ------------------------------------ |
-| ¿Qué hiciste la semana pasada?        |  Estuve revisando las historias de usuario asignadas   |
-| ¿Qué harás esta semana?               |  Corregir los bugs de la aplicacion como mensajes de mis historias de usuario pasadas |
-| ¿Tienes algún obstáculo en el camino? |  Entender los errores y preguntar que fue lo sucedido   |
+| Preguntas                             | Respuestas                                                                           |
+| ------------------------------------- | ------------------------------------------------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Estuve revisando las historias de usuario asignadas                                  |
+| ¿Qué harás esta semana?               | Corregir los bugs de la aplicacion como mensajes de mis historias de usuario pasadas |
+| ¿Tienes algún obstáculo en el camino? | Entender los errores y preguntar que fue lo sucedido                                 |
 
 ---
 
 **David Gonzalez Tamayo**
 
-| Preguntas                             | Respuestas                                          |
-| ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |    Realice la vista de informacion de la fundacion dentro de la app   |
-| ¿Qué harás esta semana?               |    Seguir con las tareas propuestas   |
-| ¿Tienes algún obstáculo en el camino? |    Ninguno   |
+| Preguntas                             | Respuestas                                                       |
+| ------------------------------------- | ---------------------------------------------------------------- |
+| ¿Qué hiciste la semana pasada?        | Realice la vista de informacion de la fundacion dentro de la app |
+| ¿Qué harás esta semana?               | Seguir con las tareas propuestas                                 |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                          |
 
 ---
 
 **Miguel Jaramillo Arenas**
 
-| Preguntas                             | Respuestas                             |
-| ------------------------------------- | -------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |   Comence el CRUD de proyectos  |
-| ¿Qué harás esta semana?               |   Terminar el CRUD de proyectos  |
-| ¿Tienes algún obstáculo en el camino? |   Ninguno  |
+| Preguntas                             | Respuestas                    |
+| ------------------------------------- | ----------------------------- |
+| ¿Qué hiciste la semana pasada?        | Comence el CRUD de proyectos  |
+| ¿Qué harás esta semana?               | Terminar el CRUD de proyectos |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                       |
 
 ---
 
 **Miguel Sosa Villegas**
 
-| Preguntas                             | Respuestas                               |
-| ------------------------------------- | ---------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |  Trabajé en los arreglos necesarios en el backend  |
-| ¿Qué harás esta semana?               |  Haré el CRUD de Facts   |
-| ¿Tienes algún obstáculo en el camino? |  No  |
+| Preguntas                             | Respuestas                                       |
+| ------------------------------------- | ------------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Trabajé en los arreglos necesarios en el backend |
+| ¿Qué harás esta semana?               | Haré el CRUD de Facts                            |
+| ¿Tienes algún obstáculo en el camino? | No                                               |
 
 ---
 
 **Sergio Cordoba**
 
-| Preguntas                             | Respuestas                                |
-| ------------------------------------- | ----------------------------------------- |
-| ¿Qué hiciste la semana pasada?        | Estadísticas del usuario       |
-| ¿Qué harás esta semana?               | Estadísticas del panel de administrador       |
-| ¿Tienes algún obstáculo en el camino? | No       |
+| Preguntas                             | Respuestas                              |
+| ------------------------------------- | --------------------------------------- |
+| ¿Qué hiciste la semana pasada?        | Estadísticas del usuario                |
+| ¿Qué harás esta semana?               | Estadísticas del panel de administrador |
+| ¿Tienes algún obstáculo en el camino? | No                                      |
 
 ## Semana 13
 
@@ -647,75 +676,78 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 | ¿Tienes algún obstáculo en el camino? | Ninguno |
 
 ---
+
 **Nicolas Tovar Almanza**
 
-| Preguntas                             | Respuestas                           |
-| ------------------------------------- | ------------------------------------ |
-| ¿Qué hiciste la semana pasada?        |  Terminacion de los bugs de la aplicacion correspondientes |
-| ¿Qué harás esta semana?               |  Completar las tareas faltantes asignadas    |
-| ¿Tienes algún obstáculo en el camino? |  Ninguno |
+| Preguntas                             | Respuestas                                                |
+| ------------------------------------- | --------------------------------------------------------- |
+| ¿Qué hiciste la semana pasada?        | Terminacion de los bugs de la aplicacion correspondientes |
+| ¿Qué harás esta semana?               | Completar las tareas faltantes asignadas                  |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                   |
 
 ---
 
 **David Gonzalez Tamayo**
 
-| Preguntas                             | Respuestas                                          |
-| ------------------------------------- | --------------------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |   Realice las tareas asignadas    |
-| ¿Qué harás esta semana?               |   Completar las tareas de este sprint 2 y comenzar con las siguientes    |
-| ¿Tienes algún obstáculo en el camino? |   Ninguno    |
+| Preguntas                             | Respuestas                                                          |
+| ------------------------------------- | ------------------------------------------------------------------- |
+| ¿Qué hiciste la semana pasada?        | Realice las tareas asignadas                                        |
+| ¿Qué harás esta semana?               | Completar las tareas de este sprint 2 y comenzar con las siguientes |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                                             |
 
 ---
 
 **Miguel Jaramillo Arenas**
 
-| Preguntas                             | Respuestas                             |
-| ------------------------------------- | -------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |  Terminar el CRUD de proyecto y terminar el protocolo  |
-| ¿Qué harás esta semana?               |  El CRUD de datos curiosos y las estadisticas  |
-| ¿Tienes algún obstáculo en el camino? |  Ninguno   |
+| Preguntas                             | Respuestas                                           |
+| ------------------------------------- | ---------------------------------------------------- |
+| ¿Qué hiciste la semana pasada?        | Terminar el CRUD de proyecto y terminar el protocolo |
+| ¿Qué harás esta semana?               | El CRUD de datos curiosos y las estadisticas         |
+| ¿Tienes algún obstáculo en el camino? | Ninguno                                              |
 
 ---
 
 **Miguel Sosa Villegas**
 
-| Preguntas                             | Respuestas                               |
-| ------------------------------------- | ---------------------------------------- |
-| ¿Qué hiciste la semana pasada?        |  Hice el CRUD de Facts   |
-| ¿Qué harás esta semana?               |   Implementar el mapa en la aplicación  |
-| ¿Tienes algún obstáculo en el camino? |  No   |
+| Preguntas                             | Respuestas                           |
+| ------------------------------------- | ------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Hice el CRUD de Facts                |
+| ¿Qué harás esta semana?               | Implementar el mapa en la aplicación |
+| ¿Tienes algún obstáculo en el camino? | No                                   |
 
 ---
 
 **Sergio Cordoba**
 
-| Preguntas                             | Respuestas                                |
-| ------------------------------------- | ----------------------------------------- |
-| ¿Qué hiciste la semana pasada?        | Estadísticas del panel de administrador       |
-| ¿Qué harás esta semana?               | Casos de prueba para cada historia de usuario de este sprint       |
-| ¿Tienes algún obstáculo en el camino? | No       |
-
-
+| Preguntas                             | Respuestas                                                   |
+| ------------------------------------- | ------------------------------------------------------------ |
+| ¿Qué hiciste la semana pasada?        | Estadísticas del panel de administrador                      |
+| ¿Qué harás esta semana?               | Casos de prueba para cada historia de usuario de este sprint |
+| ¿Tienes algún obstáculo en el camino? | No                                                           |
 
 # Retrospectiva de Sprint 2️⃣
 
 ## 1. Establecer el objetivo de la reunión
+
 El objetivo de esta reunión es conocer cuáles fueron los errores que se cometieron en este sprint 2 y cómo podemos mejorar esto para poder aplicarlo en nuestro próximo sprint.
 
 ## 2. Recopile comentarios del equipo
 
 ### ¿Qué salió bien en el último sprint?
-* La gestión del tiempo
-* La delegación de historias de usuario
-* La elaboración de ramas de trabajo
+
+- La gestión del tiempo
+- La delegación de historias de usuario
+- La elaboración de ramas de trabajo
 
 ### ¿Qué salió mal?
-* Nada
+
+- Nada
 
 ### ¿Qué aprendimos?
-* Conocimos mejor a como trabajar todos juntos dentro de ramas iguales y/o diferentes
 
+- Conocimos mejor a como trabajar todos juntos dentro de ramas iguales y/o diferentes
 
 ### ¿Qué deberíamos hacer diferente la próxima vez?
-* la administración del tiempo para las historias de usuario
-* El que finalizo sus tareas ayudar a los que no han terminado
+
+- la administración del tiempo para las historias de usuario
+- El que finalizo sus tareas ayudar a los que no han terminado

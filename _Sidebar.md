@@ -8,10 +8,7 @@
   - **[Workflows](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Workflows)**
   - **[Docker](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Docker)**
   - **[Tests](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Tests)**
-- **[Ceremonias](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Ceremonias)**
-  - **[Weeklys](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Weekly)**
-  - **[Sprint 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-1)**
-  - **[Sprint 2](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Sprint-2)**
+- **[Reuniones](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Reuniones)**
 - **[Entregable 1](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Entregable-1)**
   - **[Definición del producto](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Definici%C3%B3n-del-producto)**
   - **[Arquitectura](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Arquitectura)**
