@@ -1,8 +1,6 @@
-## Planning
+## Yo como operador de recolección deseo iniciar sesión en el sistema
 
-### Yo como operador de recolección deseo iniciar sesión en el sistema
-
-#### Criterios de aceptación
+### Criterios de aceptación
 
 <div align="center">
 
@@ -13,13 +11,13 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Crear la página de inicio de sesión
 - [ ] Crear la página de registro de botellas
 - [ ] Hacer la lógica de inicio de sesión
 
-#### Estimación
+### Estimación
 
 **Estimado:** 3
 
@@ -27,9 +25,9 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/5577b8f7-6dd2-4629-964c-15a113268e42" alt="Screenshot from 2024-04-08 10-40-59">
 </p>
 
-### Yo como operador de recolección deseo registrar la cantidad y el peso de las botellas entregadas por un usuario
+## Yo como operador de recolección deseo registrar la cantidad y el peso de las botellas entregadas por un usuario
 
-#### Criterios de aceptación
+### Criterios de aceptación
 
 <div align="center">
 
@@ -40,12 +38,12 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Crear la página de registro de botellas
 - [ ] Hacer la lógica de registro de botellas
 
-#### Estimación
+### Estimación
 
 **Estimado:** 5
 
@@ -53,9 +51,9 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/1c822aa7-b1d7-4d00-947d-8377e372f584" alt="Screenshot from 2024-04-08 10-42-47">
 </p>
 
-### Yo como usuario quiero poder registrarme e iniciar sesión en la aplicación
+## Yo como usuario quiero poder registrarme e iniciar sesión en la aplicación
 
-#### Criterios de aceptación
+### Criterios de aceptación
 
 <div align="center">
 
@@ -66,14 +64,14 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Crear la pantalla de registro
 - [ ] Crear la pantalla de inicio de sesión
 - [ ] Hacer la lógica de registro
 - [ ] Hacer la lógica de inicio de sesión
 
-#### Estimación
+### Estimación
 
 **Estimado:** 8
 
@@ -81,9 +79,9 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/2e952ec9-ee59-49d2-9e2e-1ae9e18cb7e8" alt="Screenshot from 2024-04-08 10-43-54">
 </p>
 
-### Yo como administrador deseo poder iniciar sesión en el sistema
+## Yo como administrador deseo poder iniciar sesión en el sistema
 
-#### Criterios de aceptación
+### Criterios de aceptación
 
 <div align="center">
 
@@ -94,14 +92,14 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Crear la página de inicio de sesión
 - [ ] Crear la página de proyectos
 - [ ] Hacer la lógica de inicio de sesión
 - [ ] Hacer la lógica de cierre de sesión
 
-#### Estimación
+### Estimación
 
 **Estimado:** 5
 
@@ -109,9 +107,9 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/bcd42f0f-d171-4c9b-bd3b-7b902c442ce6" alt="Screenshot from 2024-04-08 10-42-47">
 </p>
 
-### Yo como usuario deseo ver cual es mi aporte a la huella de carbono
+## Yo como usuario deseo ver cual es mi aporte a la huella de carbono
 
-#### Criterios de aceptación
+### Criterios de aceptación
 
 <div align="center">
 
@@ -121,12 +119,12 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Hacer la lógica de cálculo de la huella de carbono
 - [ ] Mostrar la huella de carbono en la pantalla de inicio
 
-#### Estimación
+### Estimación
 
 **Estimado:** 3
 
@@ -134,9 +132,9 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/559f7249-37e5-4a6f-a1a2-11dbae2606bd" alt="Screenshot from 2024-04-08 10-45-20">
 </p>
 
-### Yo como administrador deseo crear, actualizar, visualizar y eliminar puntos de acopio
+## Yo como administrador deseo crear, actualizar, visualizar y eliminar puntos de acopio
 
-#### Criterios de aceptación
+### Criterios de aceptación
 
 <div align="center">
 
@@ -150,7 +148,7 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Crear la página de puntos de acopio
 - [ ] Hacer la lógica de creación de puntos de acopio
@@ -161,7 +159,7 @@
 - [ ] Crear la página de actualización de puntos de acopio
 - [ ] Crear la página de visualización de puntos de acopio
 
-#### Estimación
+### Estimación
 
 **Estimado:** 13
 
@@ -169,9 +167,9 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/aa86b2b0-14cd-40bc-814c-3c2486a55307" alt="Screenshot from 2024-04-08 10-46-16">
 </p>
 
-### Yo como usuario deseo editar o eliminar mi cuenta
+## Yo como usuario deseo editar o eliminar mi cuenta
 
-#### Criterios de aceptación
+### Criterios de aceptación
 
 <div align="center">
 
@@ -182,14 +180,14 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Crear la pantalla de perfil
 - [ ] Crear la pantalla de edición de cuenta
 - [ ] Crear la lógica de edición de cuenta
 - [ ] Crear la lógica de eliminación de cuenta
 
-#### Estimación
+### Estimación
 
 **Estimado:** 8
 
@@ -197,9 +195,9 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/811f594f-e9fe-4530-9449-cbd07ea718ae" alt="Screenshot from 2024-04-08 10-47-19">
 </p>
 
-### Yo como administrador deseo crear, actualizar, visualizar y eliminar retos para los usuarios
+## Yo como administrador deseo crear, actualizar, visualizar y eliminar retos para los usuarios
 
-#### Criterios de aceptación
+### Criterios de aceptación
 
 <div align="center">
 
@@ -213,7 +211,7 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Crear la página de retos
 - [ ] Hacer la lógica de creación de retos
@@ -224,7 +222,7 @@
 - [ ] Crear la página de actualización de retos
 - [ ] Crear la página de visualización de retos
 
-#### Estimación
+### Estimación
 
 **Estimado:** 8
 
@@ -232,11 +230,11 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/d401828d-cce7-46d1-97d4-b8a725563189" alt="Screenshot from 2024-04-08 10-49-50">
 </p>
 
-### Yo como administrador deseo poder gestionar los demás usuarios dentro del sistema
+## Yo como administrador deseo poder gestionar los demás usuarios dentro del sistema
 
 <div align="center">
 
-#### Criterios de aceptación
+### Criterios de aceptación
 
 |          **Condición/Acción**           |          **Resultado esperado**           |
 | :-------------------------------------: | :---------------------------------------: |
@@ -248,7 +246,7 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Crear la página de usuarios
 - [ ] Hacer la lógica de creación de usuarios
@@ -259,7 +257,7 @@
 - [ ] Crear la página de actualización de usuarios
 - [ ] Crear la página de visualización de usuarios
 
-#### Estimación
+### Estimación
 
 **Estimado:** 13
 
@@ -267,9 +265,9 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/23460ccf-3193-450a-ad55-91741d89aa45" alt="Screenshot from 2024-04-08 10-54-15">
 </p>
 
-### Yo como usuario deseo poder ver y completar mis retos
+## Yo como usuario deseo poder ver y completar mis retos
 
-#### Criterios de aceptación
+### Criterios de aceptación
 
 <div align="center">
 
@@ -280,7 +278,7 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Hacer la lógica de visualización de retos
 - [ ] Hacer la lógica de completar retos
@@ -288,7 +286,7 @@
 - [ ] Mostrar el nivel en la pantalla de inicio
 - [ ] Mostrar los retos en la pantalla de inicio
 
-#### Estimación
+### Estimación
 
 **Estimado:** 8
 
@@ -296,9 +294,9 @@
   <img src="https://github.com/ZephyrusP2/Botellas-de-Amor/assets/85181687/47659187-dad0-41f1-80ba-be0307b9f268" alt="Screenshot from 2024-04-08 10-57-26">
 </p>
 
-### Yo como usuario deseo interactuar con la botella de la aplicación
+## Yo como usuario deseo interactuar con la botella de la aplicación
 
-#### Criterios de aceptación
+### Criterios de aceptación
 
 <div align="center">
 
@@ -310,7 +308,7 @@
 
 </div>
 
-#### Tareas
+### Tareas
 
 - [ ] Hacer la lógica de mostrar datos curiosos
 - [ ] Hacer la lógica de llenado de la botella
@@ -319,7 +317,7 @@
 - [ ] Mostrar el mensaje de felicitación en la pantalla de inicio
 - [ ] Mostrar el dato curioso en la pantalla de inicio
 
-#### Estimación
+### Estimación
 
 **Estimado:** 13
 
@@ -339,23 +337,23 @@ El objetivo de esta reunión es conocer cuáles fueron los errores que se cometi
 - Los documentos fueron entregados demasiado tarde
 - No gusto trabajar con tantas branches
 
-### ¿Qué salió bien en el último sprint?
+## ¿Qué salió bien en el último sprint?
 
 - La asignación de Historias de usuario
 - El proyecto motiva mucho
 
-### ¿Qué salió mal?
+## ¿Qué salió mal?
 
 - Trabajar varias branches dentro de una misma historia de usuario y en general
 - Los datos para los modelos cambiaron a medida que nos reuníamos con el cliente
 
-### ¿Qué aprendimos?
+## ¿Qué aprendimos?
 
 - Aprendimos nuevos frameworks y tecnologías
 - Aprendimos a trabajar con muchas branches y a trabajar en equipo
 - Aprendimos a solucionar conflictos entre ramas
 
-### ¿Qué deberíamos hacer diferente la próxima vez?
+## ¿Qué deberíamos hacer diferente la próxima vez?
 
 - La asignación de las historias de usuario
 - Las buenas practicas de programación
