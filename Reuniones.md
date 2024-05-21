@@ -19,3 +19,4 @@
 - [Planeación Sprint 3](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Planeaci%C3%B3n-Sprint-3)
 - [Acta de Reunión - Semana 15](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-15)
 - [Acta de Reunión - Semana 16](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n---Semana-16)
+- [Acta de Reunión - Semana 17](https://github.com/ZephyrusP2/Botellas-de-Amor/wiki/Acta-de-Reuni%C3%B3n-%E2%80%90-Semana-17)
